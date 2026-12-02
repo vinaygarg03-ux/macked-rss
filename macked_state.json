@@ -326,12 +326,12 @@
     "rev": 1
   },
   "https://macked.app/cherry-studio.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Cherry Studio是一款兼容Windows、Mac和Linux系统的桌面客户端，支持多个主流大语言模型（LLM）服务商。它不仅集成了OpenAI、Gemini、Anthropic等云服务，还支持Ollama和LM Studio本地模型的部署。用户可以使用内置的300多个预配置AI助手，或自定义创建专属助手，与多模型同时对话，获取多样化的观点。同时，该应用支持多种文档格式的处理，包括文本、图片、Office和PDF，具备WebDAV文件管理和数据备份功能。Cherry Studio还提供全局搜索、话题管理、AI驱动翻译等实用工具，并确保优质的使用体验，支持明暗主题及透明窗口，无需额外配置即可开箱即用。喜欢Cherry Studio的用户可以通过小星星或赞助开发者来支持其开发。",
     "summary_en": "Cherry Studio is a Windows, Mac, and Linux-compatible desktop client that supports multiple major language model (LLM) providers. It not only integrates cloud services such as OpenAI, Gemini, Anthropic, but also supports the deployment of Ollama and LM Studio native models. Users can use the built-in 300 + preconfigured AI assistants, or custom create a dedicated assistant to talk to multiple models at the same time and get diverse perspectives. At the same time, the app supports a variety of document formats, including text, pictures, Office, and PDF, with WebDAV file management and data backup capabilities. Cherry Studio also provides useful tools such as global search, topic management, AI-driven translation, and ensures a quality experience with light and dark themes and transparent windows that can be used out of the box without additional configuration. Users who like Cherry Studio can support its development through Little Star or sponsored developers.",
     "tagline_en": "Customize your own AI assistant",
-    "title": "Cherry Studio 2.2.5",
-    "rev": 5
+    "title": "Cherry Studio 2.2.6",
+    "rev": 6
   },
   "https://macked.app/codexisland-ai-mac.html": {
     "pubDate": "Mon, 19 Oct 2026 10:35:01 +0000",
@@ -670,8 +670,9 @@
   "https://macked.app/crisp-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
     "summary": "Crisp 是一款适用于 macOS 的轻量原生菜单栏显示器管理工具，将外接屏幕缩放、亮度、音量、色彩和多屏布局控制集中在同一面板。它支持清晰的 HiDPI 显示，可为 1440p 及以上显示器自动配置缩放，并在面板完整刷新率下调整界面大小，改善文字模糊或过小的问题。通过 DDC 可调节兼容显示器的硬件背光与扬声器音量，不支持硬件调光时可使用软件调暗，亮度按键也能跟随指针或控制指定屏幕。Extra Brightness 可调用兼容 XDR 与 HDR 屏幕的额外亮度空间。用户能够保存包含分辨率、亮度、排列、图像调整及 HDR 状态的预设，一键切换工作环境，还可管理显示器输入源、断开与重新连接屏幕、创建 HiDPI 虚拟显示器。软件提供 ICC 配置切换、伽马与对比度调整，并支持快捷指令和 crispctl 命令行自动化。",
-    "summary_en": null,
-    "tagline_en": null
+    "summary_en": "Crisp is a lightweight, native menu bar display management tool for macOS that centralizes controls for external screen scaling, brightness, volume, color, and multi-screen layout in a single panel. It supports crisp HiDPI displays, automatically configures scaling for 1440p and higher monitors, and resizes the interface at the panel's full refresh rate to improve issues with blurry or tiny text. The hardware backlight and speaker volume of compatible displays can be adjusted via DDC. When hardware dimming is not supported, software dimming can be used. The brightness key can also follow the cursor or control a specified screen. Extra Brightness can access additional brightness headroom for XDR- and HDR-compatible screens. Users can save presets that include resolution, brightness, arrangement, image adjustments, and HDR status, switch between work environments with a single click, manage display input sources, disconnect and reconnect screens, and create HiDPI virtual displays. The software offers ICC profile switching, gamma and contrast adjustments, and supports shortcuts and crispctl command-line automation.",
+    "tagline_en": "Mac Display Brightness and Resolution Switching Control",
+    "title": "Crisp 1.8.1"
   },
   "https://macked.app/doctabs-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
@@ -688,11 +689,12 @@
     "rev": 2
   },
   "https://macked.app/openclip-mac.html": {
-    "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "OpenClip 是一款面向 macOS 的原生悬浮操作栏工具，专为减少在不同应用之间切换而设计。用户只需选中文本并通过快捷键唤出操作栏，即可快速复制、计算、格式化、转换文本，执行自定义脚本，或调用适合当前场景的扩展。它支持语法修正、内容总结、翻译、拼写检查和行内数学计算，并会在原生风格的浮动卡片中即时呈现结果。OpenClip 提供命令面板和超过 100 个官方扩展，能够从任意应用中触发快捷操作，也允许用户使用 JavaScript、AppleScript 和 Shell 创建专属工作流。软件兼容 macOS 14 Sonoma 及更高版本，采用 MIT 许可证开源，完全免费并强调零跟踪，适合需要高频处理文字、数字和自动化任务的写作者、开发者、研究人员及日常办公用户。",
     "summary_en": "OpenClip is a native floating action bar tool for macOS, designed to reduce switching between different applications. Users simply select text and use a shortcut to bring up the action bar to quickly copy, calculate, format, or convert text, run custom scripts, or invoke extensions suitable for the current context. It supports grammar correction, content summarization, translation, spell checking, and inline mathematical calculations, and instantly presents results in a native-style floating card. OpenClip offers a command panel and over 100 official extensions, enabling quick actions to be triggered from any application. It also allows users to create custom workflows using JavaScript, AppleScript, and Shell. The software is compatible with macOS 14 Sonoma and later versions, is open source under the MIT License, is completely free, and emphasizes zero tracking. It is suitable for writers, developers, researchers, and everyday office users who need to process text, numbers, and automated tasks frequently.",
     "tagline_en": "PopClip, an open-source alternative to the macOS floating productivity tool",
-    "title": "OpenClip 1.10.0"
+    "title": "OpenClip 1.11.0",
+    "rev": 1
   },
   "https://macked.app/wailbrew-homebrew.html": {
     "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
@@ -758,12 +760,12 @@
     "rev": 3
   },
   "https://macked.app/fanbar-mac.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "FanBar 是一款原生 macOS 菜单栏温度监测与风扇控制工具，支持 macOS 11 Big Sur 及更高版本，适用于能够通过 AppleSMC 提供可读取风扇数据的 Apple Silicon 和 Intel Mac。软件可在菜单栏显示 CPU 温度、平均风扇转速或两者组合，并通过最近十分钟的滚动图表呈现温度变化，在硬件支持时读取 GPU、SSD 和电池温度。日常使用可保持 macOS 自动散热管理，批准已签名的控制服务后，可设置固定转速，或选择静音、均衡、性能和极限散热预设。每种预设均有独立可编辑的温度与转速曲线，支持以 CPU、GPU 或 SSD 温度作为调节依据，也可在指定时间后恢复系统控制。软件提供高温通知、硬件转速范围限制及异常情况下尝试恢复自动控制的保护机制。macOS 14 及更高版本还可添加桌面小组件查看散热状态，小组件刷新由系统调度。",
     "summary_en": "FanBar is a native macOS menu bar temperature monitoring and fan control tool that supports macOS 11 Big Sur and later for Apple Silicon and Intel Macs that can provide readable fan data via AppleSMC. The software displays the CPU temperature, average fan speed, or a combination of the two in the menu bar, and presents the temperature change through a scrolling chart for the last ten minutes, reading the GPU, SSD, and battery temperature when the hardware supports it. Everyday use keeps macOS under automatic thermal management, and after approving a signed control service, you can set a fixed speed, or choose mute, equalize, performance, and extreme thermal presets. Each preset has an independently editable temperature and speed curve that supports CPU, GPU or SSD temperature as the basis for adjustment, and can also restore system control after a specified time. The software provides protection against high-temperature notifications, hardware rpm limits, and attempts to restore automatic control in the event of an abnormality. macOS 14 and later also adds a desktop widget to view the heat dissipation status, and the widget refresh is scheduled by the system.",
     "tagline_en": "Mac Fan Control Tool",
-    "title": "FanBar 0.11.1",
-    "rev": 5
+    "title": "FanBar 0.11.2",
+    "rev": 6
   },
   "https://macked.app/scroll-reverser-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
@@ -773,12 +775,12 @@
     "title": "Scroll Reverser 2.1.1"
   },
   "https://macked.app/wallpapermachine-mac.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "WallpaperMachine是一款面向苹果芯片Mac的原生动态壁纸应用，可在macOS 15 Sequoia及更高版本上运行Wallpaper Engine的场景壁纸、视频壁纸与网页壁纸。应用内置Steam创意工坊浏览与下载，无需登录即可浏览海量内容，下载需Steam账号拥有Wallpaper Engine，场景壁纸还需自购安装中的共享资源。界面分为发现、已安装与设置三个标签页，选中壁纸后按下播放即可应用到桌面。每台显示器可独立设置壁纸或镜像另一台，并分别配置缩放、帧率与音量。开启音频响应后，为声音设计的壁纸会跟随Mac当前播放内容律动，媒体集成可让带音乐展示的壁纸显示正在播放的歌曲。电池供电时可选择保持运行、按自定义渲染比例与帧率降载，或直接暂停。视频与场景壁纸还能实验性地用于锁屏动画。",
     "summary_en": "WallpaperMachine is a native live wallpaper app for Macs with Apple silicon. It can run Wallpaper Engine's scene wallpapers, video wallpapers, and web wallpapers on macOS 15 Sequoia and later versions. The app features built-in browsing and downloading from the Steam Workshop, allowing you to browse a vast amount of content without logging in. To download, you need a Steam account with Wallpaper Engine. For scene wallpapers, you also need to purchase the shared resources separately during installation. The interface is divided into three tabs: Discover, Installed, and Settings. After selecting a wallpaper, press Play to apply it to the desktop. Each monitor can have its wallpaper set independently or mirrored from another monitor, and zoom, frame rate, and volume can be configured separately. After enabling audio response, wallpapers designed for sound will move in sync with the content currently playing on the Mac. Media integration allows wallpapers with music displays to show the song that is currently playing. When running on battery power, you can choose to keep running, reduce the load according to the custom rendering scale and frame rate, or pause directly. Videos and scene wallpapers can also be used experimentally for lock screen animations.",
     "tagline_en": "Native Dynamic Wallpaper Tool for macOS",
-    "title": "WallpaperMachine 1.16.0",
-    "rev": 2
+    "title": "WallpaperMachine 1.18.0",
+    "rev": 3
   },
   "https://macked.app/notchi-mac.html": {
     "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
@@ -839,8 +841,9 @@
   "https://macked.app/smile-mate-ai-agent-companion-mac-crack.html": {
     "pubDate": "Thu, 22 Oct 2026 11:15:05 +0000",
     "summary": "Smile Mate 是一款面向 macOS 的 AI 工作流桌面管理工具，可与用户现有的聊天助手、编程代理和创作类 AI 配合使用，将提示词、剪贴板历史、图片、文件、OCR 文本、Skills、MCP 服务及 Codex 插件集中到统一界面。软件支持通过全局快捷键快速搜索、复制或插入素材，让 AI 在执行编程、设计、研究整理和内容创作任务时获得更完整的上下文。内置快捷启动器可配置多达 18 个操作，用键盘或鼠标迅速调用应用、提示词、Skills 与常用文本，并提供常驻桌面的便捷入口。截图工具覆盖窗口、屏幕、区域及滚动截取，配有箭头、形状、文字、步骤标记和像素化等标注能力，截图历史仍可继续编辑。剪贴板支持分组、批量管理、动态快捷键及截图联动，OCR 能识别和翻译画面文字并保存为提示词。",
-    "summary_en": null,
-    "tagline_en": null
+    "summary_en": "Smile Mate is an AI workflow desktop management tool for macOS that works with users' existing chat assistants, programming agents, and creative AI to centralize prompts, clipboard history, images, files, OCR text, Skills, MCP services, and Codex plugins into a single interface. The software supports quick searching, copying, or inserting of assets via global hotkeys, providing AI with more complete context when performing tasks such as programming, design, research organization, and content creation. The built-in quick launcher can be configured with up to 18 actions, allowing you to quickly access applications, prompts, Skills, and frequently used text using the keyboard or mouse, and provides a convenient, always-on desktop shortcut. The screenshot tool covers windows, screens, areas, and scrolling captures, and comes with annotation features such as arrows, shapes, text, step markers, and pixelation. The screenshot history can still be edited. The clipboard supports grouping, batch management, dynamic hotkeys, and screenshot linkage. OCR can recognize and translate on-screen text and save it as a prompt.",
+    "tagline_en": "Mac Prompt Manager",
+    "title": "Smile Mate 3.6.2"
   },
   "https://macked.app/markdown-notes-smolpad-mac-crack.html": {
     "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
@@ -1044,11 +1047,12 @@
     "tagline_en": null
   },
   "https://macked.app/phosphene-mac.html": {
-    "pubDate": "Fri, 23 Oct 2026 11:06:19 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Phosphene 是一款面向 macOS 的开源视频壁纸工具，通过菜单栏应用与系统壁纸扩展，将用户导入的视频加入系统设置的壁纸面板，让桌面和真实锁屏都能使用自定义动态背景，而不是用浮动窗口模拟壁纸。软件支持 MP4、MOV 及其他 AVFoundation 可读取的视频格式，提供素材库管理、视频信息查看与可选优化，并通过帧精确的无缝循环减少衔接时的卡顿。用户可以为不同显示器和桌面空间选择壁纸，在菜单栏预览当前画面、暂停播放、切换显示器或设置登录启动。播放策略会结合温度、电量、供电状态、游戏模式及锁屏和空闲状态降低负载或暂停渲染，桌面被窗口完全遮挡时也能停止渲染。可选的低分辨率、低帧率视频版本支持按策略自动切换，仅锁屏播放模式则提供平滑过渡。软件要求 macOS 26 或更新版本，兼容 Apple Silicon 与 Intel；由于依赖苹果私有壁纸框架，系统大版本更新可能影响兼容性。",
     "summary_en": "Phosphene is an open-source video wallpaper tool for macOS. Through a menu bar app and a system wallpaper extension, it adds user-imported videos to the wallpaper panel in System Settings, allowing custom dynamic backgrounds to be used on both the desktop and the actual lock screen, rather than simulating wallpapers with floating windows. The software supports MP4, MOV, and other video formats readable by AVFoundation, offering media library management, video information viewing, and optional optimization. It also reduces stuttering during transitions through frame-accurate seamless looping. Users can select wallpapers for different monitors and desktop spaces, preview the current image in the menu bar, pause playback, switch monitors, or set login startup. The playback policy reduces the load or pauses rendering based on temperature, battery level, power status, game mode, and lock screen and idle states. Rendering can also be stopped when the desktop is completely obscured by windows. Optional low-resolution, low-frame-rate video versions support automatic switching based on policies, while the lock-screen-only playback mode provides a smooth transition. The software requires macOS 26 or later and is compatible with Apple Silicon and Intel. Since it relies on Apple's proprietary wallpaper framework, major system updates may affect compatibility.",
     "tagline_en": "Mac Custom Live Wallpaper",
-    "title": "Phosphene 1.11.6"
+    "title": "Phosphene 1.12.0",
+    "rev": 1
   },
   "https://macked.app/bing-wallpaper.html": {
     "pubDate": "Fri, 20 Nov 2026 08:24:02 +0000",
@@ -1213,12 +1217,12 @@
     "rev": 3
   },
   "https://macked.app/hamhub-crack.html": {
-    "pubDate": "Sun, 22 Nov 2026 15:42:32 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "HamHub – 你的私人影音专家是一款面向多设备家庭影音管理与播放的 macOS 应用，能够把云盘、媒体服务器和本地/网络资源统一整合到一个清晰的资料库中，帮助用户把零散的视频文件整理成可检索、可续播、可同步的私人影视中心。它支持阿里云盘、百度云盘、Google Drive、WebDAV、SMB，以及 Plex、Emby、Jellyfin、IPTV、FTP/FTPS 等多种来源，还能自动识别电影、电视剧、综艺等结构，智能生成封面、详情与剧集分类。应用内置高兼容播放器，支持 4K、杜比视界、HDR、Dolby Atmos、ISO 蓝光原盘、多音轨与丰富字幕格式，并提供画中画、连续播放、手势控制、倍速等观影体验。收藏、观看进度和播放记录可在 iPhone、iPad、Mac、Apple TV 间同步，适合希望高效管理私人影音库的用户。",
     "summary_en": "HamHub – Your personal audio-visual expert is a multi-device home audio-visual management and playback macOS app that unifies cloud drives, media servers, and local/network resources into a single, clear repository that helps users organize scattered video files into a searchable, renewable, and synchronized private film and television center. It supports Alibaba Drive, Baidu Drive, Google Drive, WebDAV, SMB, Plex, Emby, Jellyfin, IPTV, FTP/FTPS and other sources. It can also automatically identify movies, TV series, variety shows and other structures, and intelligently generate covers, details and episodes. The app has a built-in highly compatible player that supports 4K, Dolby Vision, HDR, Dolby Atmos, ISO Blu-ray Disc, multi-track and rich subtitle formats, and provides a picture-in-picture, continuous playback, gesture control, and speed-doubling viewing experience. Collections, viewing progress, and playback records sync across iPhone, iPad, Mac, and Apple TV for users who want to efficiently manage their private library.",
     "tagline_en": "Mac Net Drive with IPTV Video Player",
-    "title": "HamHub 1.7.5",
-    "rev": 3
+    "title": "HamHub 1.7.7",
+    "rev": 4
   },
   "https://macked.app/screens-5-mac-crack.html": {
     "pubDate": "Tue, 01 Dec 2026 10:43:50 +0000",
@@ -1545,12 +1549,12 @@
     "rev": 1
   },
   "https://macked.app/vitals-mac-crack.html": {
-    "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Vitals 是一款面向 macOS 的系统资源监控工具，可作为日常使用中的活动监视器替代方案，将应用及其辅助进程合并统计，直观呈现每个应用的 CPU、内存、能耗、磁盘和网络占用，帮助定位卡顿、发热与电量消耗的来源。软件支持自定义菜单栏读数与图表，保存最长一年的本地历史记录，并在应用持续高负载、内存增长或磁盘与网络活动异常时发送通知。针对开发场景，Vitals 按项目整理开发服务器及端口，标记闲置服务，展示 Docker 容器资源用量，追踪编程智能体会话及其启动的子进程，同时提供 AI 方案剩余额度、重置时间与令牌用量信息。内置 MCP 服务和命令行工具，可供 Claude、Codex、Cursor 或脚本查询系统状态。它还整合独立应用音量、温度与风扇、电池健康、蓝牙设备电量、GPU 和神经网络引擎监控。",
     "summary_en": "Vitals is a system resource monitoring tool for macOS that can be used as an alternative to activity monitors in daily use, combining the statistics of applications and their auxiliary processes to visually present the CPU, memory, energy consumption, disk, and network occupancy of each application, helping to locate sources of stuttering, heating, and power consumption. The software supports custom menu bar readings and charts, saves local history for up to a year, and sends notifications when applications continue to experience high loads, memory growth, or disk and network activity anomalies. For development scenarios, Vitals organizes development servers and ports by project, marks idle services, displays Docker container resource usage, tracks programming agent sessions and their launched subprocesses, and provides information on AI program balance, reset time, and token usage. Built-in MCP services and command-line tools for Claude, Codex, Cursor, or script queries for system status. It also integrates independent application volume, temperature and fan, battery health, Bluetooth device power, GPU and neural network engine monitoring.",
     "tagline_en": "macOS Activity Monitor Alternative",
-    "title": "Vitals 1.14.1",
-    "rev": 9
+    "title": "Vitals 1.15",
+    "rev": 10
   },
   "https://macked.app/actionclip-mac-crack.html": {
     "pubDate": "Sat, 31 Oct 2026 15:15:51 +0000",
@@ -1634,12 +1638,12 @@
     "rev": 1
   },
   "https://macked.app/adrafinil-mac.html": {
-    "pubDate": "Thu, 12 Nov 2026 09:45:44 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Adrafinil 是一款面向 macOS 的菜单栏常驻工具，专为需要长时间运行 AI 编程代理的用户设计，可以在 Claude Code、Codex、Cursor、Gemini CLI、Devin、Aider、Hermes、OpenCode、Cline、Pi 等代理执行任务期间保持 Mac 唤醒，即使合上显示屏也能继续工作，并在任务结束后自动释放保持唤醒状态。软件通过钩子机制追踪不同代理和会话，支持多个代理同时运行、按会话获取与释放、定时保持唤醒以及手动让系统进入睡眠。它还提供命令行和 MCP 访问方式，方便接入自定义工作流，并通过特权辅助程序实现合盖运行控制。针对无人值守场景，Adrafinil 内置温度保护、废弃会话自动清理和保持唤醒超时机制，可减少设备长时间运行带来的风险；同时支持运行中代理进程检测、合盖音频确认、开盖后的活动与温度摘要，以及卸载时移除相关钩子。",
-    "title": "Adrafinil 1.14.2",
+    "title": "Adrafinil 1.15.0",
     "summary_en": "Adrafinil is a menu bar resident tool for macOS. It is designed for users who need to run AI programming agents for a long time. It can keep the Mac awake during the task execution of Claude Code, Codex, Cursor, Gemini CLI, Devin, Aider, Hermes, OpenCode, Cline, Pi and other agents. Even if the display is closed, it can continue to work and automatically release and keep awake after the task is over. The software keeps track of different agents and sessions through the hook mechanism, supports multiple agents to run at the same time, get and release by session, keep awake at regular intervals, and manually put the system to sleep. It also provides command-line and MCP access, facilitates access to custom workflows, and implements lid-closing operation control through a privileged auxiliary program. For unattended scenarios, Adrafinil has built-in temperature protection, automatic cleaning of abandoned sessions, and a wake-up timeout mechanism to reduce the risk of equipment running for a long time. At the same time, Adrafinil supports proxy process detection, lid closure audio confirmation, activity and temperature summary after lid opening, and removal of relevant hooks during uninstallation.",
     "tagline_en": "Wake On Mac Tool for AI Agents",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/systemeq-for-mac-mac.html": {
     "pubDate": "Fri, 06 Nov 2026 09:58:03 +0000",
@@ -2554,11 +2558,12 @@
     "tagline_en": "Professional video editing software"
   },
   "https://macked.app/frset-clipboard-tools-mac-crack.html": {
-    "pubDate": "Sun, 08 Nov 2026 09:22:34 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Frset – Clipboard & Tools 是一款面向 macOS 的本地优先剪贴板管理器与效率工具箱，将剪贴板历史、截图、快速搜索、Markdown 笔记、日历事件、开发者工具、AI 提示与系统监控整合到同一个轻量工作区。它可以按文本、图片、链接、文件、代码等类型整理复制内容，支持 Markdown 预览、代码高亮、行号显示、多标签管理与浮动面板，方便反复调用常用素材。应用还提供圆角截图、置顶标注、取色、二维码生成、JSON 格式化、时间戳转换、变量命名、Base64 与 URL 编解码、图片压缩等高频功能，许多结果可直接回写剪贴板，减少在多个小工具之间切换。Frset 注重本地处理与隐私体验，界面动效流畅，菜单栏可查看 CPU、内存、SSD、网速和日程信息，适合开发者、内容创作者和重度 Mac 用户提升日常操作效率。",
-    "title": "Frset 1.3.17",
+    "title": "Frset 1.3.18",
     "summary_en": "Frset – Clipboard & Tools is a local priority clipboard manager and productivity toolkit for macOS that combines clipboard history, screenshots, quick searches, Markdown notes, calendar events, developer tools, AI tips, and system monitoring into one lightweight workspace. It can organize and copy content by text, image, link, file, code and other types, supports Markdown preview, code highlighting, line number display, multi-label management and floating panel, and is convenient for repeated calls to commonly used materials. The application also provides rounded corner screenshots, sticky annotations, color pickup, QR code generation, JSON formatting, timestamp conversion, variable naming, Base64 and URL codecs, image compression, and other high-frequency functions. Many results can be written directly back to the clipboard, reducing switching between multiple gadgets. Frset pays attention to local processing and privacy experience, the interface is smooth, and the menu bar can view CPU, memory, SSD, network speed and schedule information, which is suitable for developers, content creators and heavy Mac users to improve daily operation efficiency.",
-    "tagline_en": "Mac Everyday Tools One-Stop Integration"
+    "tagline_en": "Mac Everyday Tools One-Stop Integration",
+    "rev": 1
   },
   "https://macked.app/xcal-calendar-reminders-crack.html": {
     "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
@@ -2721,12 +2726,12 @@
     "tagline_en": "macOS26 Launchpad Replacement Tool"
   },
   "https://macked.app/structured-daily-planner-mac-crack.html": {
-    "pubDate": "Mon, 16 Nov 2026 10:19:42 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Structured是一款帮助用户掌控日常生活的应用程序，通过清晰的视觉时间线将日历、待办事项、日常安排和习惯汇聚在一起，已经吸引了超过150万活跃用户，使他们感到更加平静、集中精力，并能高效完成每日任务。该应用完美适合工作、学习、旅行和忙碌的ADHD思维，只需几分钟便可完成规划并保持全天专注。用户可以直观地组织日常和每周任务，随时捕捉创意并稍后整理，支持在iPhone、iPad、Apple Watch和Mac之间同步，能够将大型项目拆分为笔记和子任务，还配备番茄专注计时器、实时活动和互动小部件，帮助用户保持进度。用户还可以通过颜色编码和数百种图标个性化他们的日程安排，并享受到诸如VoiceOver、语音控制、友好的字体和多语言等无障碍功能。",
-    "title": "Structured 4.6.9",
+    "title": "Structured 5.0.0",
     "summary_en": "Structured, an app that helps users stay in control of their daily lives by bringing together calendars, to-dos, routines, and habits through a clear visual timeline, has attracted more than 1.5 million active users, making them feel calmer, more focused, and able to efficiently complete their daily tasks. Perfect for work, study, travel, and busy ADHD thinking, the app takes just a few minutes to plan and stay focused throughout the day. Users can intuitively organize daily and weekly tasks, capture ideas at any time and organize them later, sync between iPhones, iPads, Apple Watches, and Macs, split large projects into notes and subtasks, and have a pomodoro focus timer, real-time activities, and interactive widgets to help keep users on track. Users can also personalize their schedule with color coding and hundreds of icons, and enjoy accessibility features like VoiceOver, voice control, friendly fonts, and multilingualism.",
     "tagline_en": "Intelligent scheduling planning tool",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/bob-pro-for-mac-crack.html": {
     "pubDate": "Wed, 18 Nov 2026 08:54:51 +0000",
@@ -2793,11 +2798,12 @@
     "tagline_en": "Mac Menu Bar Script Plugin"
   },
   "https://macked.app/screendrop-mac.html": {
-    "pubDate": "Tue, 10 Nov 2026 17:29:14 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Screendrop 是一款面向 macOS 的原生截图、屏幕录制与视频分享工具，可捕获整块显示器、指定窗口或自由选区，并支持全局快捷键、延时拍摄、PNG 与 JPEG 格式、保存位置及捕获后自动流程配置。软件提供可自定义的悬浮预览栈，用户能直接复制、压缩、保存、置顶、预览、标注、上传或删除内容，也能通过设备端 OCR 提取屏幕文字而不保存图片。内置非破坏性标注编辑器，涵盖形状、箭头、文本、裁剪、智能遮挡、像素化、模糊、背景、边框、水印和透视效果。录屏时可将屏幕、摄像头、麦克风、系统音频、鼠标点击及按键数据分轨保存，并借助提词器与设备端语音识别跟随讲稿。录制完成后可编辑片段、速度、平滑缩放、光标、点击效果、字幕、摄像头布局及社交媒体画幅，还能根据转录文本删减视频。",
-    "title": "Screendrop 0.38.0",
+    "title": "Screendrop 0.41.0",
     "summary_en": "Screendrop is a native screenshot, screen recording, and video sharing tool for macOS that captures entire displays, designated windows, or free zones, and supports global shortcuts, time-lapse shooting, PNG and JPEG formats, save locations, and automatic post-capture process configuration. The software provides a customizable floating preview stack that allows users to directly copy, compress, save, pin, preview, callout, upload, or delete content, as well as extract screen text without saving images via device-side OCR. Built-in non-destructive callout editor covering Shapes, Arrows, Text, Crop, Smart Masking, Pixelate, Blur, Background, Borders, Watermark, and Perspective. When recording, the screen, camera, microphone, system audio, mouse click and key data can be saved separately, and the speech can be followed by speech recognition on the prompt and device side. After recording, edit clips, speed, smooth zoom, cursor, click effects, subtitles, camera layout, social media frames, and cut video based on transcribed text.",
-    "tagline_en": "Mac Native Screen Recording Software"
+    "tagline_en": "Mac Native Screen Recording Software",
+    "rev": 1
   },
   "https://macked.app/hotkeyclash-mac.html": {
     "pubDate": "Fri, 27 Nov 2026 08:36:54 +0000",
@@ -2955,19 +2961,20 @@
     "tagline_en": "Mac native offline AI speech transcription tool"
   },
   "https://macked.app/mindnode-mac-crack.html": {
-    "pubDate": "Wed, 11 Nov 2026 11:23:49 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "MindNode: Mind Map & Outline是一款专为Apple生态设计的思维导图与大纲整理应用，由IdeasOnCanvas GmbH开发，支持iPhone、iPad、Mac、Apple Vision Pro和Apple Watch全平台无缝运行。MindNode提供无限画布让用户自由捕捉和可视化所有想法，利用独特的节点井功能激发创意，非常适合头脑风暴、问题解决或项目规划等场景。用户可以通过大纲视图以线性结构组织和重构思路，特别适用于起草、研究、制定议程或学习过程，还能在思维导图和大纲视图之间自由切换，满足不同创作流程需求。全新架构让实时协作变得前所未有简单，团队成员可共同构建下一项伟大创意，并随时掌握最新动态，实时查看共享文档的内容丰富程度。所有文档直接在应用内管理并安全存储于iCloud，支持自动同步，即使离线状态下的修改也会在稍后无缝合并。",
-    "title": "MindNode 2026.7.2",
+    "title": "MindNode 2026.8",
     "summary_en": "MindNode: Mind Map & Outline is a mind mapping and outlining app designed for the Apple ecosystem, developed by IdeasOnCanvas GmbH, that supports seamless operation across the iPhone, iPad, Mac, Apple Vision Pro, and Apple Watch platforms. MindNode provides an infinite canvas for users to freely capture and visualize all ideas, using the unique node well function to stimulate creativity, which is ideal for scenarios such as brainstorming, problem solving or project planning. The outline view allows users to organize and refactor ideas in a linear structure, which is particularly suitable for drafting, researching, setting agendas or learning processes, and freely switching between mind maps and outline views to meet the needs of different creative processes. The new architecture makes real-time collaboration easier than ever, allowing team members to build the next great idea together, stay up to date, and see the richness of shared documents in real time. All documents are managed directly in-app and securely stored in iCloud, enabling automatic synchronization and seamlessly merging of changes later, even when offline.",
-    "tagline_en": "Mind Maps & Outlines"
+    "tagline_en": "Mind Maps & Outlines",
+    "rev": 1
   },
   "https://macked.app/bluebird-focus-timer-crack.html": {
-    "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Bluebird是一款用于学习和工作的时间管理应用，结合了基于番茄工作法的专注计时器和待办事项列表，旨在帮助用户克服拖延、保持专注并取得进展。它的主要功能包括灵活的专注计时器、简单而强大的任务管理工具，支持记录时间、背景声音提供、干扰阻止功能，以及主屏幕和锁屏上的小部件。另外，Bluebird支持动态岛上的实时活动，能在iPhone、iPad、Apple Watch和Mac之间通过iCloud进行同步，并确保无障碍使用(如VoiceOver和动态类型)。还具备完整的专注支持、SharePlay功能以及Siri快捷指令和自动化。应用坚持严格的隐私政策，不收集用户数据，适合希望提高专注力的学生、远程工作者或任何希望合理利用时间的人士。Bluebird也提供Apple Watch版本，可以无需iPhone随时保持专注，同时提供即时同步、震动提醒等功能。",
-    "title": "Bluebird 3.15.2",
+    "title": "Bluebird 3.15.3",
     "summary_en": "Bluebird is a time management app for learning and working that combines a pomodoro-based focus timer and to-do list to help users overcome procrastination, stay focused, and make progress. Its main features include a flexible focus timer, a simple yet powerful task management tool that supports recording time, background sound provisioning, interference blocking, and widgets on the home screen and lock screen. In addition, Bluebird supports live activity on Dynamic Island, syncs via iCloud between iPhone, iPad, Apple Watch, and Mac, and ensures accessibility (like VoiceOver and Dynamic Type). It also has full focus support, SharePlay features, Siri shortcuts, and automation. The app adheres to a strict privacy policy and does not collect user data, making it suitable for students, remote workers, or anyone who wants to use their time wisely. Bluebird also offers an Apple Watch version that keeps you focused without your iPhone, while providing instant sync, vibration alerts, and more.",
     "tagline_en": "Learning Work Focus Timing Tool",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/clocker-mac-crack.html": {
     "pubDate": "Wed, 11 Nov 2026 11:23:49 +0000",
@@ -3036,11 +3043,12 @@
     "rev": 1
   },
   "https://macked.app/mac-sai-mac.html": {
-    "pubDate": "Thu, 12 Nov 2026 09:45:44 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Mac Sai 是一款面向 macOS 的开源清理、优化与安全扫描工具，使用 Swift 6 和 SwiftUI 构建，并通过 Apple 公证，适合希望在透明代码与本机界面中管理系统状态的用户。它将智能扫描、系统垃圾清理、恶意软件检测、浏览器隐私清理、启动项管理、维护任务、应用卸载、更新检查、磁盘空间可视化、大文件查找、重复文件检测和安全粉碎整合在同一应用中。软件强调无遥测、无广告、无订阅干扰，默认采用先移入废纸篓、受保护路径拦截、删除前符号链接复核、干运行预览和操作日志等安全策略，降低误删风险。菜单栏监控组件可实时显示 CPU、内存、磁盘、电池、网络、交换空间和保护状态，让用户无需打开主窗口也能快速查看 Mac 健康情况。",
-    "title": "Mac Sai 1.32.0",
+    "title": "Mac Sai 1.33.1",
     "summary_en": "Mac Sai is an open-source cleanup, optimization, and security scanning tool for macOS, built with Swift 6 and SwiftUI and notarized by Apple. It is ideal for users who want to manage their system status with transparent code and a native interface. It integrates smart scanning, system junk cleanup, malware detection, browser privacy cleanup, startup item management, maintenance tasks, app uninstallation, update checks, disk space visualization, large file search, duplicate file detection, and secure file shredding into a single application. The software emphasizes no telemetry, no ads, and no subscription interruptions. By default, it adopts security policies such as moving files to the Trash first, blocking protected paths, reviewing symbolic links before deletion, providing dry run previews, and maintaining operation logs to reduce the risk of accidental deletion. The menu bar monitoring component displays the CPU, memory, disk, battery, network, swap space, and protection status in real time, allowing users to quickly check the health of their Mac without opening the main window.",
-    "tagline_en": "Open-source Mac cleanup and optimization tool"
+    "tagline_en": "Open-source Mac cleanup and optimization tool",
+    "rev": 1
   },
   "https://macked.app/look-launcher-mac.html": {
     "pubDate": "Thu, 12 Nov 2026 09:45:44 +0000",
@@ -3572,11 +3580,12 @@
     "tagline_en": "Surge Module Conversion Management Tool"
   },
   "https://macked.app/pika.html": {
-    "pubDate": "Wed, 18 Nov 2026 08:54:51 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Pika 是一个开源的 macOS 拾色器应用程序，它可以帮助用户轻松地从任何屏幕上选择颜色，并将其转换为 RGB、HEX、CSS 等常见的颜色格式。 手动输入颜色的 RGB、HEX、CSS 等格式来精确选择颜色。",
-    "title": "Pika 2.0.3",
+    "title": "Pika 2.1.1",
     "summary_en": "Pika is an open-source macOS color picker application that helps users easily select colors from any screen and convert them to common color formats such as RGB, HEX, and CSS. Manually enter the RGB, HEX, CSS, and other formats of the color to select the color precisely.",
-    "tagline_en": "Menu Bar Screen Color Picker"
+    "tagline_en": "Menu Bar Screen Color Picker",
+    "rev": 1
   },
   "https://macked.app/openless-voice-input-ai-mac.html": {
     "pubDate": "Wed, 18 Nov 2026 08:54:51 +0000",
@@ -3674,12 +3683,12 @@
     "tagline_en": "Automated Mac App Screenshots"
   },
   "https://macked.app/motty-ssh-mac.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Motty 是一款支持 macOS 的原生 SSH 客户端，将终端、SFTP 文件管理、端口转发、VNC 与 RDP 远程桌面以及 AI 助手整合在同一窗口，适合服务器维护、远程开发和多主机管理。软件采用 Go 与 Viva 框架构建，不依赖 Electron 或内嵌浏览器，支持 Apple 芯片与 Intel Mac。终端提供多标签、横向与纵向分屏、历史搜索、会话录制、输入广播和两百多种配色，并可在旁侧查看远程主机的处理器、内存、磁盘与网络状态。文件面板支持递归传输、断点续传、权限调整和远程文本编辑，还能跟随终端目录。主机可按分组与标签整理，并从 OpenSSH、PuTTY、MobaXterm 等工具导入连接配置。内置 AI 助手可结合终端上下文答疑，经审批执行命令，并通过可选 MCP 接口向外部智能体提供工具。",
-    "title": "Motty 1.1.94",
+    "title": "Motty 1.2.0",
     "summary_en": "Motty is a native SSH client for macOS that integrates a terminal, SFTP file management, port forwarding, VNC and RDP remote desktops, and an AI assistant into a single window. It is ideal for server maintenance, remote development, and multi-host management. The software is built using the Go and Viva frameworks, does not rely on Electron or an embedded browser, and supports Apple silicon and Intel Macs. The terminal offers multiple tabs, horizontal and vertical split screens, history search, session recording, input broadcasting, and over 200 color schemes. It also allows you to view the processor, memory, disk, and network status of the remote host in the sidebar. The file panel supports recursive transfer, breakpoint resume, permission adjustment, and remote text editing, and can also follow the terminal directory. Hosts can be organized by groups and tags, and connection configurations can be imported from tools such as OpenSSH, PuTTY, and MobaXterm. The built-in AI assistant can answer questions based on the terminal context, execute commands after approval, and provide tools to external agents through an optional MCP interface.",
     "tagline_en": "Native SSH Client for Mac",
-    "rev": 3
+    "rev": 4
   },
   "https://macked.app/edgemark-mac.html": {
     "pubDate": "Thu, 19 Nov 2026 11:10:17 +0000",
@@ -4127,11 +4136,12 @@
     "tagline_en": "A powerful and versatile decompression tool for macOS"
   },
   "https://macked.app/movie-thumbnails-maker-mac-crack.html": {
-    "pubDate": "Mon, 23 Nov 2026 08:11:24 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Movie Thumbnails Maker是一款Mac上专为电影爱好者和内容创作者设计的强大缩略图生成工具，它支持AVI、WMV、RM、MPG、TS、MKV、MOV、FLV、MP4、RMVB、ASF、3GP、M4V、SWF等多种视频格式，通过一键操作即可快速从视频中批量截取精彩帧并生成精美电影概览图或GIF，支持自定义背景色、边框色、水印、元数据显示、网格宽高尺寸间距、时间戳标注、源图裁剪、视频起始结束节点设置、快速/精准寻址模式、实时视频播放预览等灵活参数，一次性处理多个电影文件并输出BMP、PNG、TIFF、JPEG、GIF等多种图像格式，让你轻松制作出专业级电影海报式缩略图集，无需猜测剧情内容即可第一时间直观把握最新影片精华，是影迷、视频博主和媒体整理者的高效一站式解决方案。",
-    "title": "Movie Thumbnails Maker 5.10.0",
+    "title": "Movie Thumbnails Maker 5.10.2",
     "summary_en": "Movie Thumbnails Maker is a powerful thumbnail generation tool for Mac designed for movie enthusiasts and content creators. It supports various video formats such as AVI, WMV, RM, MPG, TS, MKV, MOV, FLV, MP4, RMVB, ASF, 3GP, M4V, SWF, etc. With just one click, it can quickly extract multiple exciting frames from videos and generate beautiful movie overview images or GIFs. It supports customizing background colors, border colors, watermarks, metadata display, and network features. Flexible parameters such as grid cell size spacing, timestamp annotation, source image cropping, video start and end point settings, quick/precise addressing mode, and real-time video playback preview allow you to process multiple movie files at once and output various image formats such as BMP, PNG, TIFF, JPEG, and GIF. This enables you to easily create professional-grade movie poster-style thumbnail sets, giving you an immediate and intuitive grasp of the latest movie highlights without having to guess the plot content. It is a must-have tool for movie fans. An efficient one-stop solution for video creators, vloggers, and media organizers.",
-    "tagline_en": "Video Movie Thumbnail Creator"
+    "tagline_en": "Video Movie Thumbnail Creator",
+    "rev": 1
   },
   "https://macked.app/folders-pro-folders-file-manager-mac-crack.html": {
     "pubDate": "Mon, 23 Nov 2026 08:11:24 +0000",
@@ -4255,11 +4265,12 @@
     "tagline_en": "Brightness Adjustment for Mac External Displays"
   },
   "https://macked.app/yesplaymusic.html": {
-    "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "YesPlayMusic 是一款高颜值的第三方网易云音乐播放器，支持Windows、macOS和Linux平台，使用Vue.js全家桶开发，提供网易云账号登录、MV播放、歌词显示、私人FM和每日推荐等功能。该应用不包含社交功能，支持海外用户直接播放，并能通过UnblockNeteaseMusic替换变灰歌曲链接。YesPlayMusic提供每日自动签到、自动切换明暗模式、Touch Bar支持、自定义快捷键等特色功能。用户可通过Homebrew和Scoop轻松安装，并且项目还提供Docker和Vercel的部署选项，开源许可基于MIT协议，适合个人学习研究使用。 YesPlayMusic 是一款高颜值的第三方网易云播放器，支持多平台（包括 Windows、macOS 和 Linux）并提供丰富的功能。它还能无缝访问网易云音乐资源，给用户提供便捷的音乐播放体验。",
-    "title": "YesPlayMusic 3.0.0",
+    "title": "YesPlayMusic 3.1.1",
     "summary_en": "YesPlayMusic is a visually appealing third-party NetEase Cloud Music player that supports Windows, macOS, and Linux platforms. It is developed using the Vue.js full-stack framework and offers features such as NetEase Cloud account login, music video playback, lyric display, private FM, and daily recommendations. The app does not include social features, supports direct playback for users outside China, and can replace grayed-out song links through UnblockNeteaseMusic. YesPlayMusic offers special features such as daily automatic check-in, automatic switching between light and dark modes, Touch Bar support, and custom keyboard shortcuts. Users can easily install it via Homebrew and Scoop, and the project also offers deployment options for Docker and Vercel. The open-source license is based on the MIT license, making it suitable for personal study and research. YesPlayMusic is a visually appealing third-party NetEase Cloud Music player that supports multiple platforms (including Windows, macOS, and Linux) and offers a wide range of features. It also provides seamless access to NetEase Cloud Music resources, offering users a convenient music playback experience.",
-    "tagline_en": "Third-party NetEase Cloud Music Player"
+    "tagline_en": "Third-party NetEase Cloud Music Player",
+    "rev": 1
   },
   "https://macked.app/typeflux-voice-assistant-mac.html": {
     "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
@@ -4350,11 +4361,12 @@
     "tagline_en": "macOS To-Do List Management"
   },
   "https://macked.app/status-trio-mac.html": {
-    "pubDate": "Wed, 25 Nov 2026 10:59:50 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Status Trio 是一款原生 macOS 系统状态工具，将 Wi-Fi、电池与音量整合为一个紧凑图标，可放置在菜单栏、程序坞，或同时显示，减少多个状态图标占用的空间。图标能够呈现无线信号、电池电量、充电状态、音量及静音信息，中间区域还可切换为正在播放的蓝牙设备、当前输入法、电量百分比或功率。点击后展开状态面板，可查看附近无线网络与连接详情、管理已配对蓝牙设备、切换音频输入输出，并调整扬声器和麦克风音量。电池详情提供适配器功率、电压、电流、循环次数等信息，也可按需显示估算功率流向与 CPU 能耗影响。软件支持调整图标尺寸、符号比例、圆环粗细、状态颜色，以及面板分区的显示顺序，并提供全局快捷键、登录启动和简繁中文等十二种界面语言。系统状态在本地读取，匿名使用统计由用户选择开启；无线网络切换仍需通过系统设置完成，软件不读取或保存 Wi-Fi 密码。",
-    "title": "Status Trio 1.10.5",
+    "title": "Status Trio 1.10.6",
     "summary_en": "Status Trio is a native macOS system status tool that combines Wi-Fi, battery, and volume into a single, compact icon that can be placed in the menu bar, Dock, or both, reducing the space taken up by multiple status icons. The icon can display information about the wireless signal, battery level, charging status, volume, and mute status. The central area can also be switched to show the currently playing Bluetooth device, the current input method, the battery percentage, or the power level. Click to expand the status panel to view nearby wireless networks and connection details, manage paired Bluetooth devices, switch audio input and output, and adjust speaker and microphone volume. The battery details provide information such as adapter power, voltage, current, and number of cycles, and can also display estimated power flow and CPU power consumption impact as needed. The software supports adjusting icon sizes, symbol proportions, ring thicknesses, status colors, and the display order of panel sections. It also provides global hotkeys, login startup, and twelve interface languages, including Simplified and Traditional Chinese. The system status is read locally, and anonymous usage statistics can be enabled by the user. Wireless network switching still needs to be done through system settings, and the software does not read or save Wi-Fi passwords.",
-    "tagline_en": "iPhoneduo Style Menu Bar Status Tool"
+    "tagline_en": "iPhoneduo Style Menu Bar Status Tool",
+    "rev": 1
   },
   "https://macked.app/launchingpad-mac.html": {
     "pubDate": "Wed, 25 Nov 2026 10:59:50 +0000",
@@ -4463,11 +4475,12 @@
     "tagline_en": "Mac Compressed File Manager"
   },
   "https://macked.app/menuist-rightmenu-master-crack.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Menuist原名RightMenu Master是一款强大的Finder右键菜单增强工具，旨在提高Mac用户的效率。它不仅扩展了右键菜单的功能，还提供了菜单栏收藏夹导航，便于文件管理。用户可以轻松创建新文件、快速预览代码、复制文件路径或通过二维码分享文件。内置的功能包括快速访问常用文件夹和文件夹历史，提升文件和文件夹的导航速度。Menuist还提供快速删除、粘贴图像和自定义文件夹图标颜色等功能，使操作更加灵活高效。这款高度可配置的Finder扩展增强了Finder的右键菜单和工具栏，使文件操作如移动、复制和创建新文档变得更快速、更便利。Menuist是每位Mac用户必备的应用程序。 Menuist/RightMenu Master是一款强大的 Finder 右键菜单增强工具，旨在提高 Mac 用户的工作效率。它不仅扩展了右键菜单的功能，还提供了菜单栏的快捷导航，以便于更方便的文件管理。",
-    "title": "Menuist/RightMenu Master 4.13.0",
+    "title": "Menuist/RightMenu Master 4.13.1",
     "summary_en": "Menuist, formerly known as RightMenu Master, is a powerful Finder right-click menu enhancement tool designed to improve the efficiency of Mac users. It not only extends the functionality of the right-click menu, but also provides menu bar favorites navigation for easy file management. Users can easily create new files, quickly preview code, copy file paths, or share files via QR codes. Built-in features include quick access to frequently used folders and folder history, improving the speed of navigating files and folders. Menuist also offers features such as quick deletion, image pasting, and custom folder icon colors, making operations more flexible and efficient. This highly configurable Finder extension enhances Finder's right-click menu and toolbar, making file operations such as moving, copying, and creating new documents faster and more convenient. Menuist is a must-have application for every Mac user. Menuist/RightMenu Master is a powerful Finder right-click menu enhancement tool designed to improve the productivity of Mac users. It not only expands the functionality of the right-click menu, but also provides quick navigation of the menu bar for more convenient file management.",
-    "tagline_en": "Finder Right-Click Menu Enhancement"
+    "tagline_en": "Finder Right-Click Menu Enhancement",
+    "rev": 1
   },
   "https://macked.app/keyclicker-mac-crack.html": {
     "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
@@ -4526,11 +4539,12 @@
     "tagline_en": "macOS Application Update Management Tool"
   },
   "https://macked.app/canape-music-mac-crack.html": {
-    "pubDate": "Fri, 27 Nov 2026 10:50:03 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "Canapé 是一款面向 macOS 的音乐播放控制与桌面展示工具，可将 Now Playing 小组件放在桌面或锁定屏幕上，Canape让你无需离开当前工作就能控制 Spotify 和 Apple Music。桌面播放器支持跳过歌曲、拖动进度、收藏曲目及自定义显示按钮，还能通过双指手势调整组件尺寸、切换歌曲，或将小组件收纳到屏幕两侧。外观提供透明、半透明和着色玻璃效果，可搭配不同壁纸；歌曲播放时，Canapé 会自动跟随对应音乐应用，并显示逐音节同步的歌词。播放器还可切换音频输出与 AirPods 模式，并支持动态专辑封面、Last.fm、Discord 和锁定屏幕壁纸等体验。用户可以从菜单栏管理桌面、状态栏和 Now Playing 功能的开关；使用 Classic 背景时，软件 CPU 占用可低至 0%。Canapé 适用于 macOS 26.4 或更新版本。",
-    "title": "Canapé 1.0.1",
+    "title": "Canapé 1.1.0",
     "summary_en": "Canapé is a music playback control and desktop display tool for macOS. It allows you to place the Now Playing widget on your desktop or lock screen. With Canapé, you can control Spotify and Apple Music without leaving your current task. The desktop player supports skipping songs, dragging the progress bar, adding tracks to favorites, and customizing display buttons. You can also use two-finger gestures to resize the widget, switch songs, or tuck the widget away to either side of the screen. The interface offers transparent, translucent, and tinted glass effects that can be paired with different wallpapers. When a song is playing, Canapé automatically follows the corresponding music app and displays lyrics synchronized syllable by syllable. The player can also switch between audio output and AirPods mode, and supports features such as dynamic album covers, Last.fm, Discord, and lock screen wallpapers. Users can manage the desktop, status bar, and Now Playing feature switches from the menu bar; When using the Classic background, the software's CPU usage can be as low as 0%. Canapé is compatible with macOS 26.4 or later.",
-    "tagline_en": "Mac Transparent Glass Music Component"
+    "tagline_en": "Mac Transparent Glass Music Component",
+    "rev": 1
   },
   "https://macked.app/charm-mac-crack.html": {
     "pubDate": "Fri, 27 Nov 2026 10:50:03 +0000",
@@ -4638,11 +4652,12 @@
     "tagline_en": "Kitty Animation System Monitoring Tool"
   },
   "https://macked.app/dynamicisland.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
     "summary": "DynamicIsland是一款为MacBook的缺口设计的互动控制中心，提供先进的系统监控、音乐控制、定时器和小部件等功能，结合美观的动画和智能布局。主要特性包括实时统计监控CPU、内存、GPU和网络的性能，音乐控制功能支持Apple Music、Spotify和YouTube Music，提供动态的专辑封面和播放控制。还有简约模式以最小化界面，只保留音乐控制等基本功能，以及智能引导和多种用户配置文件以进行个性化设置。用户可以通过命令行轻松安装并进行权限配置，享受流畅的用户体验。应用采用MIT许可，欢迎社区贡献和反馈。 DynamicIsland 是一款用于将 MacBook 顶部的异型屏幕切口转变为一个强大的互动控制中心的应用。它提供高级系统监控、音乐控制、计时器、部件等功能，并附带优美的动画和智能布局，提升用户体验。",
-    "title": "DynamicIsland 3.0.0",
+    "title": "DynamicIsland 3.1.0",
     "summary_en": "DynamicIsland is an interactive control center designed for the MacBook notch, offering advanced system monitoring, music controls, timers, widgets, and more, all combined with beautiful animations and an intelligent layout. Key features include real-time statistics for monitoring the performance of the CPU, memory, GPU, and network, as well as music control functionality that supports Apple Music, Spotify, and YouTube Music, providing dynamic album covers and playback controls. There is also a minimalist mode to minimize the interface, retaining only basic functions such as music controls, as well as smart guidance and multiple user profiles for personalization. Users can easily install and configure permissions via the command line, enjoying a seamless user experience. The app is licensed under the MIT License, and community contributions and feedback are welcome. DynamicIsland is an app that transforms the notch at the top of the MacBook screen into a powerful interactive control center. It offers advanced system monitoring, music controls, timers, widgets, and more, all enhanced by elegant animations and an intelligent layout to improve the user experience.",
-    "tagline_en": "MacBook Dynamic Island Control Center"
+    "tagline_en": "MacBook Dynamic Island Control Center",
+    "rev": 1
   },
   "https://macked.app/lx-music-desktop.html": {
     "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
@@ -4910,5 +4925,61 @@
     "title": "MacPulse 1.4.0",
     "summary_en": "MacPulse is a system monitoring tool designed specifically for macOS Sonoma, Sequoia, and Tahoe. It completely reimagines the traditional Activity Monitor, helping users gain a deeper understanding of their Mac's operating status through its innovative Insights Engine, which provides explanations in English only. The software can automatically analyze system patterns, providing clear and easy-to-understand summaries and actionable recommendations, so that users are no longer bothered by technical jargon, but instead receive clear guidance on \"what happened\" and \"what should be done.\" MacPulse supports recording high-resolution performance sessions, capturing comprehensive metrics such as CPU, GPU, memory, temperature, fan speed, and FPS at 1-second intervals during intensive tasks like gaming, rendering, or debugging, followed by detailed post-analysis. Seven modules are integrated into a visually appealing and unified dashboard, including CPU monitoring with differentiation between P-cores and E-cores, memory composition and pressure display, network monitoring with IP addresses and notifications, disk monitoring with SMART health support, temperature and fan control, battery health and Bluetooth device battery level tracking, as well as GPU utilization and unified memory monitoring.",
     "tagline_en": "Mac Native System Performance Monitor"
+  },
+  "https://macked.app/bettercmdtab-mac.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "BetterCmdTab 是一款面向 macOS 13.0 及更高版本的开源应用与窗口切换工具，可扩展系统原生 Command Tab 的操作能力，让用户通过经典列表、图标网格或实时窗口预览快速定位目标。软件支持按名称首字母跳转、模糊搜索、应用启动、前台应用窗口循环、多显示器跟随、反向切换及纯键盘导航，并能将浏览器、Finder、终端等应用的标签页展开选择。用户可以直接执行关闭、最小化、最大化、隐藏、退出和强制退出操作，也能用快捷键把窗口平铺到屏幕边缘或角落、居中显示或移动至另一台显示器。它提供最近使用、字母、启动顺序和窗口活跃时间等排序方式，可按空间、当前应用、最小化状态及自定义规则过滤内容，并支持固定常用项目、设置应用专属快捷键、恢复最近退出的应用、显示未读角标与音频播放状态。",
+    "title": "BetterCmdTab 26.8",
+    "summary_en": "BetterCmdTab is an open-source app and window switcher for macOS 13.0 and later. It extends the functionality of the system's native Command Tab, allowing users to quickly locate their targets through a classic list, icon grid, or real-time window preview. The software supports jumping by the first letter of a name, fuzzy search, application launch, cycling through foreground application windows, multi-monitor following, reverse switching, and pure keyboard navigation. It can also expand and select tabs in applications such as browsers, Finder, and terminals. Users can directly perform operations such as closing, minimizing, maximizing, hiding, exiting, and force quitting. They can also use keyboard shortcuts to tile windows to the edges or corners of the screen, center them, or move them to another monitor. It offers sorting options such as most recently used, alphabetical order, launch order, and window active time. You can filter content by space, current application, minimized status, and custom rules. It also supports pinning frequently used items, setting application-specific shortcuts, restoring recently closed applications, displaying unread badges, and showing audio playback status.",
+    "tagline_en": "macOS App Switcher"
+  },
+  "https://macked.app/ztools-utools-mac.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "ZTools是一款高性能且高度可扩展的跨平台应用启动器与插件生态系统，作为uTools的开源实现，它完美支持macOS和Windows系统，采用Electron 38+Vue 3+TypeScript+Vite技术栈，结合LMDB高效数据库和WebContentsView架构实现极速响应，通过Option+Z/Alt+Z全局快捷键唤起，支持拼音/正则/历史记录/固定应用的智能搜索启动、本地应用快速定位、剪贴板历史管理（含图片跨平台原生支持）、6种主题色与明暗模式自由切换、插件市场在线安装升级、插件数据隔离存储、应用内一键热更新、分离窗口插件运行、自定义全局快捷键等核心功能，同时提供完备的插件开发接口（UI插件+无界面插件、数据库/剪贴板/Shell/窗口/通知等丰富API、热重载开发体验），让用户和开发者都能打造个性化生产力工具，是追求高效启动、强大扩展性和优雅体验的Mac与Windows…",
+    "title": "ZTools 3.3.0",
+    "summary_en": "ZTools is a high-performance and highly scalable cross-platform application launcher and plugin ecosystem. As an open-source implementation of uTools, it fully supports macOS and Windows systems. It uses the Electron 38 + Vue 3 + TypeScript + Vite tech stack, combined with the efficient LMDB database and WebContentsView architecture to achieve ultra-fast responsiveness. It can be launched via the global shortcut Option+Z/Alt+Z. It supports intelligent search and launch of applications using Pinyin, regular expressions, history, and pinned applications. It features core functionalities such as quick positioning, clipboard history management (including cross-platform native support for images), free switching between 6 theme colors and light/dark modes, online installation and updates from the plugin marketplace, isolated storage of plugin data, one-click hot updates within the app, separate window plugin operation, and customizable global hotkeys. Additionally, it provides comprehensive plugin development interfaces (UI plugins + non-UI plugins, rich interfaces for databases, clipboard, Shell, windows, notifications, etc.). API, hot reload development experience), allowing both users and developers to create personalized productivity tools. It is the Mac and Windows platform that pursues efficient startup, powerful scalability, and an elegant experience...",
+    "tagline_en": "Open-source alternative to uTools"
+  },
+  "https://macked.app/noty-mac.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "Noty 是一款专为 macOS 设计的边缘驻留式便签与任务记录工具，支持 macOS 15 或更高版本及 Apple 芯片。它平时以贴在屏幕边缘的细窄色条呈现，指针靠近时自动展开为层叠便签，点击标签即可在原位置打开完整编辑界面，不需要寻找窗口或 Dock 图标。软件支持多显示器独立便签面板、Markdown 实时样式、复选框任务、搜索全部笔记、归档、置顶、撤销删除和自定义快捷键，还能调整字体、便签尺寸、唤醒距离及标签顺序。笔记仅保存在本机，正文采用 AES-GCM 256 位加密并存储于 SQLite 文件，可导出 Markdown、纯文本、合并文档或保留颜色日期和归档状态的 stickies 归档。应用体积约 1.6 MB，无需账户、同步服务或辅助功能权限，并通过公开 XML 请求检查更新，适合重视隐私、希望快速记录且不想让便签遮挡工作区的 Mac 用户。",
+    "title": "Noty 1.10.0",
+    "summary_en": "Noty is an edge-docked note and task-tracking tool designed for macOS, supporting macOS 15 or later and Apple silicon. It usually appears as a narrow colored bar attached to the edge of the screen. When the cursor approaches, it automatically expands into layered sticky notes. Clicking on a note opens the full editing interface in its original position, eliminating the need to search for a window or Dock icon. The software supports independent note panels for multiple monitors, real-time Markdown styling, checkbox tasks, searching all notes, archiving, pinning, undoing deletions, and custom keyboard shortcuts. It also allows for adjustments to font, note size, wake-up distance, and tag order. Notes are only saved locally. The body text is encrypted using AES-GCM 256-bit encryption and stored in an SQLite file. It can be exported as Markdown, plain text, merged documents, or as stickies archives that retain color, date, and archive status. The app is approximately 1.6 MB in size, requires no account, sync service, or accessibility permissions, and checks for updates via public XML requests. It is suitable for Mac users who value privacy, want to take quick notes, and do not want sticky notes to obstruct their workspace.",
+    "tagline_en": "macOS Screen Edge Note-Taking App"
+  },
+  "https://macked.app/vimr-mac.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "VimR 是一款使用 Swift 编写的 macOS Neovim 图形界面编辑器，将 Neovim 编辑核心与桌面软件的便捷操作结合，适合偏好 Vim 编辑方式、同时需要图形化文件浏览和项目管理的用户。软件提供 Markdown 预览和通用 HTML 预览，其中 HTML 预览在重新加载时可保留滚动位置，方便持续查看页面内容。内置模糊文件查找功能，采用类似 Xcode 快速打开的交互方式，配合简洁的文件浏览器与类似 JetBrains IDE 的灵活工作区模型，帮助用户定位文件、组织项目与切换工作内容。触控板支持双指滚动和捏合缩放，字体连字可在偏好设置中手动开启，也提供命令行工具，便于衔接终端操作。VimR 采用模块化架构，包含可独立使用的 Neovim 嵌入视图、同步与异步 API、标签栏及工作区管理组件，以 MIT 许可证开源。",
+    "title": "VimR 0.68.0-20261201.222947",
+    "summary_en": "VimR is a macOS Neovim graphical interface editor written in Swift. It combines the Neovim editing core with the convenient operation of desktop software, making it suitable for users who prefer the Vim editing style and also require graphical file browsing and project management. The software offers Markdown previews and general HTML previews. The HTML preview retains the scroll position when reloaded, making it convenient to continuously view page content. With a built-in fuzzy file search feature, it uses an interaction method similar to Xcode's Quick Open, combined with a simple file browser and a flexible workspace model similar to JetBrains IDEs, to help users locate files, organize projects, and switch between tasks. The trackpad supports two-finger scrolling and pinch-to-zoom. Font ligatures can be manually enabled in the preferences. A command-line tool is also provided for easy integration with terminal operations. VimR features a modular architecture that includes a standalone Neovim embedded view, synchronous and asynchronous APIs, a tab bar, and workspace management components, and is open-source under the MIT license.",
+    "tagline_en": "MacNeovim Graphical Interface"
+  },
+  "https://macked.app/kaset-youtube-music.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "Kaset是一款原生macOS的YouTube Music客户端，使用Swift和SwiftUI开发。其主要特点包括提供类苹果音乐的用户界面，结合液态玻璃播放器条和简洁的侧边导航。同时，Kaset支持YouTube Music Premium，允许用户通过现有订阅播放受DRM保护的内容。它具备系统集成功能，如在控制中心显示当前播放内容、媒体键支持和Dock菜单控制。此外，Kaset还提供触觉反馈，提升用户在强触触控板上的操作体验，并能在新曲目播放时及时通知用户。即使关闭窗口，音乐仍会继续播放，退出应用时自动停止。使用键盘快捷键可以完全控制播放、导航等操作；用户还能发现新发布的音乐、排行榜及不同风格和情绪的音乐，还可以浏览和收听包含进度跟踪的播客。Kaset支持浏览用户的播放列表、喜欢的歌曲及订阅的播客，并通过强大的搜索功能快速找到歌曲、专辑、艺术家、播放列表和播客。",
+    "title": "Kaset 0.15.0",
+    "summary_en": "Kaset is a native macOS YouTube Music client developed using Swift and SwiftUI. Its main features include an Apple Music-like user interface, combined with a liquid glass player bar and a streamlined side navigation. At the same time, Kaset supports YouTube Music Premium, allowing users to play DRM-protected content through their existing subscriptions. It features system integration capabilities, such as displaying currently playing content in the Control Center, media key support, and Dock menu controls. In addition, Kaset also provides haptic feedback to enhance the user experience on the Force Touch trackpad and can promptly notify users when a new track starts playing. Even if the window is closed, the music will continue to play and will automatically stop when the app is exited. Keyboard shortcuts provide full control over playback, navigation, and other operations; Users can also discover newly released music, charts, and music of different styles and moods, as well as browse and listen to podcasts with progress tracking. Kaset allows users to browse their playlists, favorite songs, and subscribed podcasts, and quickly find songs, albums, artists, playlists, and podcasts through its powerful search function.",
+    "tagline_en": "Native YouTube Music Player for macOS"
+  },
+  "https://macked.app/atoll-mac-notch.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "Atoll旨在将MacBook的缺口转化为一个专注的指令界面，提供媒体控制、系统信息及其他多种快捷实用功能。Atoll通过原生SwiftUI动画在需要时扩展界面，同时保持整洁。当用户需要共享信息时，可以很方便地使用此工具，避免了全屏共享导致的视觉混乱。该应用支持多种模式，包括简约模式和标准模式，用户可以根据需要查看日历提醒、设置计时器以及管理设备状态等功能。Atoll需要macOS 14.0或更高版本，支持诸如音乐控制、系统监控和生产力工具等多种功能，且提供灵活的定制选项，非常适合追求高效工作的用户。 Atoll 是一款专为 macOS 设计的应用程序，将 MacBook 的刘海区域转换为一个专注的命令界面，提供媒体控制、系统信息和快速实用工具。它在需要时展开，使用响应式的原生 SwiftUI 动画，从而不干扰用户的日常工作。",
+    "title": "Atoll 3.1.0",
+    "summary_en": "Atoll aims to transform the MacBook's notch into a dedicated command interface, offering media controls, system information, and a variety of other quick and useful features. Atoll expands the interface when needed while keeping it tidy through native SwiftUI animations. When users need to share information, they can easily use this tool, avoiding the visual clutter caused by full-screen sharing. The app supports multiple modes, including Minimalist Mode and Standard Mode, allowing users to view calendar reminders, set timers, and manage device status, among other features, as needed. Atoll requires macOS 14.0 or later and supports a variety of features such as music control, system monitoring, and productivity tools. It also offers flexible customization options, making it ideal for users who strive for efficient work. Atoll is an application designed specifically for macOS that transforms the MacBook's notch area into a dedicated command interface, providing media controls, system information, and quick utilities. It expands when needed, using responsive, native SwiftUI animations, so as not to interfere with the user's daily work.",
+    "tagline_en": "Open-Source Dynamic Island Control Panel"
+  },
+  "https://macked.app/devknife-mac-crack.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "DevKnife 是一款面向开发者的原生 macOS 工具箱，把日常编码、调试、数据处理与网络排查中高频使用的小工具集中到一个轻量应用内。它覆盖 JSON 编辑与格式化、JSON/YAML/TOML/XML/CSV 转换、Base64/URL/HTML 编解码、JWT 解析、时间检查、正则测试、Markdown 与 HTML 编辑、文本对比、哈希计算、密码与测试数据生成、HTTP 请求调试、IP 定位、WHOIS 查询、网速测试、颜色拾取、SVG 编辑、Tailwind 色板、图片测距量角等场景。所有操作都在本机完成，有助于保护数据隐私并减少浏览器标签、在线工具和零散脚本之间的切换。界面强调快速进入、专注操作和单项任务清晰完成，适合希望在 Mac 上建立稳定开发辅助流程的工程师、前端开发者、后端开发者与技术创作者。",
+    "title": "DevKnife 1.20.0",
+    "summary_en": "DevKnife is a native macOS toolbox for developers that brings together frequently used tools for everyday coding, debugging, data processing, and network troubleshooting into a single, lightweight application. It covers scenarios such as JSON editing and formatting, JSON/YAML/TOML/XML/CSV conversion, Base64/URL/HTML encoding and decoding, JWT parsing, time checks, regular expression testing, Markdown and HTML editing, text comparison, hash calculation, password and test data generation, HTTP request debugging, IP geolocation, WHOIS queries, internet speed tests, color picking, SVG editing, Tailwind color palettes, and image distance and angle measurements. All operations are performed natively, helping to protect data privacy and reduce switching between browser tabs, online tools, and disparate scripts. The interface emphasizes quick access, focused operations, and the clear completion of individual tasks, making it suitable for engineers, front-end developers, back-end developers, and technical creators who want to establish a stable development support workflow on Mac.",
+    "tagline_en": "Developer Local Toolbox"
+  },
+  "https://macked.app/audiofix-video-volume-booster-mac-crack.html": {
+    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "summary": "AudioFix 是一款面向 macOS 视频创作者的音频修复与音量增强工具，可在导入视频后自动清理声音并将整体响度提升至适合播放和分享的水平，也允许手动调整增益。软件提供现场音乐、声音平滑、轻度与强力风噪消除、轻度与强力嘶声抑制，以及多档综合音频修复等十二种滤镜，适合处理人声偏小、环境噪声、录音底噪和户外风声等常见问题。用户可以长按比较按钮试听处理前后的差异，也能临时旁路滤镜，单独判断音量变化带来的效果。除声音增强外，它还支持从视频提取音频、彻底移除原声、生成视频与音频淡入淡出效果，并可将视频内容转写为文本。导出时能够选择 MOV 或 MP4 格式，保存与原视频相同分辨率的新文件，或通过压缩减小文件体积以便上传和分享；原始素材不会被覆盖，Apple 照片中已有的裁剪与效果也可得到保留。",
+    "title": "AudioFix 4.1",
+    "summary_en": "AudioFix is an audio repair and volume enhancement tool for macOS video creators. It automatically cleans up audio and boosts overall loudness to a level suitable for playback and sharing after importing videos, and also allows for manual gain adjustments. The software offers twelve filters, including live music, sound smoothing, light and strong wind noise reduction, light and strong hiss suppression, and multi-level comprehensive audio restoration. These filters are suitable for addressing common issues such as low vocal volume, ambient noise, recording background noise, and outdoor wind noise. Users can long-press the comparison button to listen to the difference before and after processing, and they can also temporarily bypass the filter to evaluate the effect of volume changes separately. In addition to sound enhancement, it also supports extracting audio from videos, completely removing the original soundtrack, generating video and audio fade-in/fade-out effects, and transcribing video content into text. When exporting, you can choose MOV or MP4 format, save a new file with the same resolution as the original video, or reduce the file size through compression for easy uploading and sharing. The original footage will not be overwritten, and existing crops and effects from Apple Photos will also be retained.",
+    "tagline_en": "macOS Video Volume Boost"
   }
 }
