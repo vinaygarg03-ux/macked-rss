@@ -137,12 +137,12 @@
     "title": "Vinyls 3.3"
   },
   "https://macked.app/bytemail-mac-crack.html": {
-    "pubDate": "Sat, 28 Nov 2026 15:06:21 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "bytemail是一款面向Mac的原生邮件客户端，使用SwiftUI与AppKit构建，不捆绑浏览器内核，支持Gmail、iCloud、Outlook、Microsoft 365、Yahoo、Fastmail及其他IMAP邮箱，将多个账户整合到一个快速统一收件箱中。软件提供对话式与经典邮件视图、跨账户即时搜索、附件搜索、智能标签、未读筛选、规则自动归档、稍后处理、定时发送、撤回发送、邮件提醒和多账户签名等功能。它直接连接邮箱服务商，凭据保存在macOS钥匙串，邮件、联系人和使用数据不会经过bytemail服务器。跟踪像素与链接追踪参数会被清理，外部图片可按需加载，并能识别仿冒域名、品牌冒充和可疑链接。软件还支持本地摘要、智能回复与Rewrite，并通过MCP连接Claude、Codex、Cursor等AI应用，在用户确认后处理指定账户内容。",
     "summary_en": "bytemail is a native Mac email client built with SwiftUI and AppKit, with no bundled browser engine. It supports Gmail, iCloud, Outlook, Microsoft 365, Yahoo, Fastmail and other IMAP accounts in one fast unified inbox. Features include conversation and classic views, instant cross-account and attachment search, smart labels, rule-based archiving, snooze, scheduled send, undo send, reminders and per-account signatures. It connects directly to your mail provider, keeps credentials in the macOS Keychain, and sends no mail, contacts or usage data through bytemail servers. Tracking pixels and tracking link parameters are stripped, and it flags spoofed domains and suspicious links. It also offers local summaries, smart replies and Rewrite, and connects to AI apps such as Claude, Codex and Cursor through MCP.",
     "tagline_en": "AI-enhanced native Mac email client",
-    "title": "ByteMail 1.9.73",
-    "rev": 14
+    "title": "ByteMail 1.9.82",
+    "rev": 15
   },
   "https://macked.app/macrest-mac-crack.html": {
     "pubDate": "Sun, 18 Oct 2026 12:03:42 +0000",
@@ -348,12 +348,12 @@
     "rev": 2
   },
   "https://macked.app/opendisk-disk-clean-mac.html": {
-    "pubDate": "Fri, 04 Dec 2026 13:53:29 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "OpenDisk是一款面向macOS的开源磁盘空间分析工具，以交互式旭日图直观呈现磁盘、文件夹与文件的层级占用情况。软件支持扫描完整磁盘或指定目录，扫描过程中会实时流式显示结果，用户可以将鼠标悬停在图表切片上查看精确大小，点击切片深入浏览对应文件夹，并通过面包屑导航和类似Finder的可排序列表快速返回或切换位置。OpenDisk针对APFS卷组、firmlink、可清除空间、系统卷以及外接磁盘进行了适配，帮助扫描结果与macOS显示的已用空间保持一致；内置即时搜索，即使面对包含数百万文件的磁盘也能边输入边返回结果。增量重扫会复用上次扫描数据并重放文件系统事件，大幅缩短重复分析时间；清理收集器支持拖入文件和文件夹，集中查看可释放空间并一次性删除，用户还可通过可清除空间明细了解缓存等可回收存储。",
     "summary_en": "OpenDisk is an open source disk space analysis tool for macOS that visualizes the hierarchical occupancy of disks, folders, and files with interactive sunrises. The software supports scanning the full disk or specifying a directory, and the results are streamed in real time during the scanning process. The user can hover the mouse over the chart slice to see the exact size, click the slice to explore the corresponding folder in depth, and quickly return or switch locations through breadcrumb navigation and sortable lists similar to Finder. OpenDisk adapts to APFS volume groups, firmlinks, clearable space, system volumes, and external disks to help keep scan results consistent with the used space displayed by macOS; built-in instant search allows you to enter and return results even on disks containing millions of files. Incremental rescan will reuse the last scan data and replay the file system events, greatly reducing the repetition analysis time; The cleanup collector supports dragging in files and folders, centralized viewing of free space and one-time deletion, and users can also learn about reclaimable storage such as cache through clearable space details.",
     "tagline_en": "Open Source Disk Cleaner",
-    "title": "OpenDisk 1.5.8",
-    "rev": 1
+    "title": "OpenDisk 1.5.9",
+    "rev": 2
   },
   "https://macked.app/mewnotch.html": {
     "pubDate": "Mon, 19 Oct 2026 10:35:01 +0000",
@@ -449,11 +449,12 @@
     "title": "PDF Buddy 1.3"
   },
   "https://macked.app/netcatty-mac.html": {
-    "pubDate": "Tue, 20 Oct 2026 14:08:19 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Netcatty 是一款适用于 macOS 的开源 SSH 客户端与终端管理工具，将远程连接、SFTP 文件管理、本地终端和 AI 运维助手整合在同一工作空间，适合开发者、系统管理员及 DevOps 工程师管理多台服务器。内置 Catty Agent 可通过自然语言执行命令、检查服务器状态、分析日志，并协调多主机任务，辅助服务部署与集群配置。终端支持水平和垂直分屏、多标签及会话恢复，方便并排查看部署进度、日志与资源信息。主机库提供网格、列表、树状视图与快速搜索，便于整理主机和分组。SFTP 双栏浏览器支持拖放上传下载，配合内置编辑器可直接修改远程文件。监控视图集中展示 CPU、内存、磁盘、网络与延迟，并在可用时显示 GPU 信息。软件还支持自定义主题、终端关键词高亮、可见屏幕文本保存及多种终端内联图像协议，macOS 版本兼容 Intel 与 Apple 芯片。",
     "summary_en": "Netcatty is an open-source SSH client and terminal management tool for macOS that integrates remote connections, SFTP file management, local terminals, and an AI operations assistant into a single workspace. It is ideal for developers, system administrators, and DevOps engineers managing multiple servers. The built-in Catty Agent can execute commands using natural language, check server status, analyze logs, and coordinate multi-host tasks to assist with service deployment and cluster configuration. The terminal supports horizontal and vertical split screens, multiple tabs, and session recovery, making it easy to view deployment progress, logs, and resource information side by side. The host library offers grid, list, and tree views, along with quick search functionality, making it easy to organize hosts and groups. The SFTP dual-pane browser supports drag-and-drop upload and download, and can directly modify remote files in conjunction with the built-in editor. The monitoring view centrally displays CPU, memory, disk, network, and latency, and shows GPU information when available. The software also supports custom themes, terminal keyword highlighting, saving of visible screen text, and various terminal inline image protocols. The macOS version is compatible with both Intel and Apple chips.",
     "tagline_en": "Open Source SSH Client",
-    "title": "Netcatty 1.1.93"
+    "title": "Netcatty 1.2.2",
+    "rev": 1
   },
   "https://macked.app/dayflow-mac.html": {
     "pubDate": "Thu, 19 Nov 2026 11:10:17 +0000",
@@ -489,12 +490,12 @@
     "tagline_en": null
   },
   "https://macked.app/tinycast-mac.html": {
-    "pubDate": "Fri, 27 Nov 2026 08:36:54 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Tinycast是一款面向日常高频操作的原生macOS启动器，按下全局快捷键即可从任意界面唤出悬浮面板，把应用启动、文件检索、剪贴板、计算换算、窗口管理与系统控制集中到同一入口。软件以SwiftUI与AppKit实现，零第三方依赖，不采用Electron，也不采集遥测数据，内存占用通常控制在100MB以内。启动器支持模糊搜索与收藏置顶，可查看正在运行的应用并退出单个或全部应用；还可为指定应用绑定专属热键，按一次即可在聚焦与隐藏之间切换。文件搜索直接复用系统Spotlight，在用户选定的文件夹中打开文件与文件夹，不自建索引。词典功能读取本机词典，可对输入词条即时释义。剪贴板历史同时覆盖文本与图片，支持搜索并把内容粘贴回刚才使用的应用。计算器可在面板内完成数学运算、单位换算以及实时货币与加密货币换算。",
     "summary_en": "Tinycast is a native macOS launcher for daily high-frequency operations. Press the global shortcut key to call up the hover panel from any interface, and centralize the application launch, file retrieval, clipboard, calculation conversion, window management and system control into the same portal. The software is implemented with SwiftUI and AppKit. Zero third-party dependencies, no Electron, and no telemetry data are collected. The memory occupancy is usually controlled within 100MB. The launcher supports fuzzy search and favorite sticky. You can view running apps and exit single or all apps. You can also bind a dedicated hotkey for a specific app. Press it once to switch between focusing and hiding. File search directly reuses the system Spotlight, opening files and folders in the folder selected by the user without indexing them yourself. The dictionary function reads the native dictionary and instantly interprets the input entries. Clipboard history overwrites both text and images, allowing you to search and paste back into the app you just used. The calculator performs mathematical operations, unit conversions, and real-time currency-to-cryptocurrency conversions within the panel.",
     "tagline_en": "Native lightweight all-purpose starter",
-    "title": "Tinycast 0.17.0",
-    "rev": 3
+    "title": "Tinycast 0.19.1",
+    "rev": 4
   },
   "https://macked.app/losslesscut-mac.html": {
     "pubDate": "Tue, 20 Oct 2026 14:08:19 +0000",
@@ -574,12 +575,12 @@
     "rev": 2
   },
   "https://macked.app/verso-writer-mac-crack.html": {
-    "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Verso Writer 是一款面向 macOS 的原生轻量级文字处理器，强调快速启动、专注写作和可靠的文档兼容性。它可打开并保存 DOCX、Markdown、RTF、ODT、TXT 等常见格式，适合在 Microsoft Word、Google Docs、LibreOffice、GitHub 等工作流之间协作使用。软件提供简洁工具栏、优雅页面排版、专注模式、无纸模式、多种页面外观、目录、批注、修订、脚注、页眉页脚、表格、图片、查找替换和字数统计等写作与排版能力。Markdown 文件可用富文本方式可视化编辑并保留结构，代码块支持语法高亮；BibTeX 与 CSL JSON 引用管理可生成多种格式参考文献。应用采用 SwiftUI 与 AppKit 构建，不依赖 Electron、网页视图或云端账户，界面支持多语言，适合需要低负担、隐私友好、功能完整的 Mac 写作者。",
     "summary_en": "Verso Writer is a native lightweight word processor for macOS that emphasizes fast startup, focused writing, and reliable document compatibility. It opens and saves DOCX, Markdown, RTF, ODT, TXT and other common formats for collaboration between Microsoft Word, Google Docs, LibreOffice, GitHub and other workflows. The software provides compact toolbars, elegant page layout, focus mode, paperless mode, a variety of page appearance, table of contents, annotations, revisions, footnotes, header and footer, tables, images, find replacements and word count and other writing and typesetting capabilities. Markdown files can be visually edited and preserved in rich text, and code blocks support syntax highlighting; BibTeX and CSL JSON reference management can generate references in multiple formats. The app is built with SwiftUI and AppKit. It does not rely on Electron, web view or cloud account. The interface supports multiple languages. It is suitable for Mac writers who need low burden, privacy-friendly, and full-featured.",
     "tagline_en": "Native Lightweight Word Processor",
-    "title": "Verso 1.0.75",
-    "rev": 7
+    "title": "Verso 1.0.76",
+    "rev": 8
   },
   "https://macked.app/kommand-shortcut-manager-2-2-crack.html": {
     "pubDate": "Tue, 20 Oct 2026 14:08:19 +0000",
@@ -602,12 +603,12 @@
     "tagline_en": null
   },
   "https://macked.app/litpads-custom-soundboard-mac-crack.html": {
-    "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "LitPads 是一款面向音乐人、DJ、播客制作人、直播主、剧场与现场活动音控、内容创作者的自定义音效板应用，可在 Mac、iPhone 与 iPad 上创建多块音效板，导入自己的音频文件并以超低延迟触发播放。它支持一次性触发、循环、切换、按住播放等模式，每个 Pad 可独立调整音量、声像、淡入淡出、EQ、变调、剪辑范围与混响，并提供多声部叠放播放，适合现场演出、节目串场、舞台提示音、教堂与剧场 cue、TikTok/Reels 素材制作以及 OBS、Twitch、YouTube Live、Discord、Zoom 等直播工作流。Mac 端可配合虚拟音频驱动进行音频路由，MIDI 控制、轨道串联、自动压低、全局淡出、cue 列表和 iCloud 同步等功能让复杂演出流程更易管理。",
     "summary_en": "LitPads is a custom soundboard app for musicians, DJs, podcasters, live streamers, theater and live event voice controls, and content creators that creates multiple soundboards on Mac, iPhone, and iPad, imports your own audio files, and triggers playback with ultra-low latency. It supports one-time triggering, looping, switching, press-and-hold playback and other modes. Each Pad can independently adjust the volume, audio, fade, EQ, tone change, clip range and reverb, and provide multi-voice playback. It is suitable for live performances, program crossovers, stage prompts, church and theater cue, TikTok/Reels material production, and live workflows such as OBS, Twitch, YouTube Live, Discord, and Zoom. The Mac side can be used with virtual audio drivers for audio routing. Functions such as MIDI control, track serialization, automatic depression, global fade-out, cue list, and iCloud synchronization make complex performance processes easier to manage.",
     "tagline_en": "Mac Live Audio Routing Tool",
-    "title": "LitPads SoundBoard 1.9.13",
-    "rev": 5
+    "title": "LitPads SoundBoard 1.9.14",
+    "rev": 6
   },
   "https://macked.app/cooldock-mac-crack.html": {
     "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
@@ -618,12 +619,12 @@
     "rev": 7
   },
   "https://macked.app/telunkey-mac-crack.html": {
-    "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "TelunKey 是一款采用 Swift 开发的原生 macOS 键盘窗口切换工具，面向频繁在多个应用、窗口与桌面之间切换的工作场景，将应用激活和目标窗口选择整合到一轮按键操作中。软件支持左侧与右侧 Command、左侧与右侧 Option 独立触发，也可使用 Space 触发，方便按照个人习惯配置操作方式。触发后直接展示可操作目标，并将窗口按键盘布局映射到键位区域，用户通过按键即可确认目标，减少反复切换应用与鼠标查找窗口的操作，尤其适合 Chrome 多窗口浏览及大量窗口并行工作的场景。TelunKey 注重低延迟响应与轻量后台运行，通过按需更新窗口信息和轻量缓存减少重复计算与无效唤醒。核心数据保留在本机，默认不进行行为分析，也不依赖云端服务。软件最低支持 macOS 14.0 Sonoma，可通过 Homebrew 安装与更新，也支持应用内检查更新；",
     "summary_en": "TelunKey is a native macOS keyboard window switching tool developed with Swift that integrates application activation and target window selection into a single keystroke operation for work scenarios that frequently switch between multiple applications, windows, and desktops. The software supports independent triggering of left and right Command and left and right Option, and can also be triggered using Space, which is convenient to configure the operation according to personal habits. After triggering, the actionable target is directly displayed, and the window keyboard layout is mapped to the key position area. The user can confirm the target by pressing the key, reducing the repeated switching between the application and the mouse to find the window. Especially suitable for Chrome multi-window browsing and the scene where a large number of windows work in parallel. TelunKey focuses on low latency response and lightweight background operation, reducing double counting and invalid wake-up by updating window information on demand and lightweight cache. Core data remains on-premises, with no behavioral analysis by default, and no reliance on cloud services. The software supports at least macOS 14.0 Sonoma, which can be installed and updated through Homebrew, and in-app check for updates;",
     "tagline_en": "Mac Window Switcher",
-    "title": "TelunKey 2.1.23",
-    "rev": 7
+    "title": "TelunKey 2.1.34",
+    "rev": 8
   },
   "https://macked.app/peakhour-internet-monitor-mac-crack.html": {
     "pubDate": "Sun, 22 Nov 2026 15:42:32 +0000",
@@ -785,12 +786,12 @@
     "rev": 3
   },
   "https://macked.app/notchi-mac.html": {
-    "pubDate": "Fri, 04 Dec 2026 13:53:29 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Notchi 是一款将 Mac 刘海区域转化为快捷输入与智能任务入口的原生 macOS 工具，用户只需把鼠标移到刘海附近并输入自然语言，即可记录随手想法、创建带时间的提醒事项、向 AI 提问，或调用编码代理处理项目任务。软件能够识别输入意图，把普通内容存入备忘录，将“明天上午九点给妈妈打电话”一类语句直接转换为系统提醒，并支持联网搜索、来源引用、剪贴板截图识别和精确数学运算。面对开发工作，用户可以指定项目文件夹并描述需求，由本机的 Codex 或 Claude CLI 在后台执行，刘海闭合后仍会显示当前步骤与耗时，任务完成时发送系统通知。Notchi 采用与 macOS 风格协调的 Liquid Glass 材质，通过背景模糊、边缘光效与弹性动画让面板和屏幕边框自然衔接。输入分类在本机完成，问题会使用用户选择的服务商密钥直接发送至对应平台，不经过开发者服务器；",
     "summary_en": "Notchi is a native macOS tool that transforms the Mac notch area into a shortcut for input and an intelligent task portal. Users simply move their mouse near the notch and enter natural language to jot down ideas, create time-based reminders, ask AI questions, or invoke a coding agent to handle project tasks. The software can recognize input intent, store ordinary content in memos, directly convert sentences like \"Call Mom tomorrow at 9:00 a.m.\" into system reminders, and support online searches, source citations, clipboard screenshot recognition, and precise mathematical calculations. For development tasks, users can specify a project folder and describe their requirements, which are then executed in the background by the native Codex or Claude CLI. Even after the notch is closed, the current step and time elapsed are still displayed, and a system notification is sent when the task is completed. Notchi uses a Liquid Glass material that harmonizes with the macOS style, seamlessly integrating the panel and screen bezel through background blur, edge lighting, and fluid animations. The classification of the input is completed locally. The issue will be sent directly to the corresponding platform using the service provider key selected by the user, without passing through the developer's server.",
     "tagline_en": "macOS Notch Smart Assistant",
-    "title": "Notchi 0.9.53",
-    "rev": 2
+    "title": "Notchi 0.9.54",
+    "rev": 3
   },
   "https://macked.app/lockpaw-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
@@ -865,12 +866,12 @@
     "rev": 1
   },
   "https://macked.app/bettermacwidgets-mac-crack.html": {
-    "pubDate": "Mon, 30 Nov 2026 09:19:02 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "BetterMacWidgets是一款面向macOS 15及以上版本、运行于Apple Silicon Mac的桌面小组件工具，将天气、音乐播放、系统状态、待办事项、便签、时钟、世界时间、日历、照片、加密货币、网络流量、蓝牙设备、应用启动器、快捷指令、计时器、秒表、单位换算器和密码生成器等内容直接放置在桌面上。软件提供25种小组件与20套主题，支持自由拖放和不可见吸附网格，让不同尺寸的小组件整齐排列；天气支持实时预报和自定义城市，音乐小组件可连接Spotify或Apple Music并进行播放控制，照片小组件可读取指定文件夹并播放动态幻灯片。液态玻璃外观支持透明悬浮与可调节磨砂效果，Pro版本还提供同尺寸小组件堆叠、桌面布局配置、跨显示器适配及按时间、前台应用或连接显示器自动切换。",
     "summary_en": "BetterMacWidgets is a desktop widget tool for macOS 15 and above running on Apple Silicon Mac that places weather, music playback, system status, to-dos, notes, clocks, world time, calendars, photos, cryptocurrencies, web traffic, Bluetooth devices, app launchers, shortcuts, timers, stopwatches, unit converters, and password generators directly on the desktop. The software provides 25 widgets and 20 themes, supports free drag and drop and invisible snap meshes, so that widgets of different sizes are neatly arranged; weather supports real-time forecasting and custom cities, music widgets can connect Spotify or Apple Music and playback control, and photo widgets can read specific folders and play dynamic slides. The liquid glass exterior supports transparent suspension and adjustable frosting, and the Pro version also offers the same size widget stacking, desktop layout configuration, cross-monitor adaptation, and automatic switching by time, front-end application, or connected display.",
     "tagline_en": "macOS High Face Desktop Widget",
-    "title": "BetterMacWidgets 2.21.0",
-    "rev": 8
+    "title": "BetterMacWidgets 2.24.0",
+    "rev": 9
   },
   "https://macked.app/awesome-copy-crack.html": {
     "pubDate": "Mon, 30 Nov 2026 09:19:02 +0000",
@@ -923,12 +924,12 @@
     "tagline_en": null
   },
   "https://macked.app/extradock-mac-crack.html": {
-    "pubDate": "Mon, 30 Nov 2026 09:19:02 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "ExtraDock是一款轻量级的应用程序，专为macOS用户设计，可以创建多个浮动Dock，从而提高工作效率。它支持macOS 12及以上版本，用户可以根据需要自定义多个Dock，每个Dock都可以设置独立的应用、文件夹、布局和行为。软件允许将Dock自由漂浮或固定在屏幕边缘，也支持根据需要自动隐藏或收起，节省屏幕空间。ExtraDock还具备全屏应用感知功能，在全屏模式下自动隐藏并在连接时恢复位置。同时，它提供多种颜色主题和可调整的Dock大小，允许用户根据个人工作流进行任意布局。用户可以通过拖拽方式轻松添加应用和文件夹，方便快捷。ExtraDock的性能经过优化，确保低CPU和内存使用，并提供流畅的动画体验。 ExtraDock是一款轻量级的应用程序，可让您在macOS上创建多个浮动的Dock。",
     "summary_en": "ExtraDock is a lightweight app designed for macOS users that improves productivity by creating multiple floating docks. It supports macOS 12 and above, and users can customize multiple docks as needed, each of which can set up separate apps, folders, layouts, and behaviors. The software allows the Dock to float freely or be fixed to the edge of the screen, and also supports automatic hiding or storing as needed, saving screen space. ExtraDock also has a full-screen app-aware feature that automatically hides in full-screen mode and recovers location when connected. At the same time, it offers multiple color themes and adjustable dock sizes, allowing users to make arbitrary layouts based on their individual workflows. Users can easily add apps and folders by dragging and dropping. ExtraDock's performance is optimized to ensure low CPU and memory usage and provide a smooth animation experience. ExtraDock is a lightweight application that allows you to create multiple floating Docks on macOS.",
     "tagline_en": "macOS Create Multiple Dock Tools",
-    "title": "extraDock 5.2.8-beta.5",
-    "rev": 10
+    "title": "extraDock 5.2.8-beta.8",
+    "rev": 11
   },
   "https://macked.app/macwhisper-whisper-transcription-crack.html": {
     "pubDate": "Sat, 28 Nov 2026 15:06:21 +0000",
@@ -1131,11 +1132,12 @@
     "tagline_en": null
   },
   "https://macked.app/screen-mirror-and-control-crack.html": {
-    "pubDate": "Fri, 23 Oct 2026 11:06:19 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Screen Mirror是一款实用的iOS设备投屏与控制软件，它通过USB连接将iPhone或iPad屏幕镜像到Mac大显示器上，利用Mac的优质音响和键盘鼠标进行操作与输入，支持同时连接多台iPhone/iPad、自由调整窗口大小或全屏显示、蓝牙键盘直接在iOS设备上打字、媒体直接投播到Mac、轻松分享屏幕至Zoom或Teams会议、利用macOS录屏功能同时录制多设备画面、窗口内容防截取增强隐私以及USB连接时保持iPad/iPhone屏幕常亮，完美适用于教师课堂演示、商务会议协作、远程支持、游戏大屏体验、移动办公生产力提升或多人观看视频照片等场景，无需文件传输即可即时呈现iOS内容，设置简单仅需USB连接并信任设备、允许相机访问并蓝牙配对即可使用，开启家庭共享让全家人都能轻松受益。",
     "summary_en": "Screen Mirror is a practical software for screen mirroring and controlling iOS devices. It mirrors the screen of an iPhone or iPad to a large Mac display via a USB connection, allowing users to operate and input using the Mac's high-quality audio system, keyboard, and mouse. It supports simultaneous connection of multiple iPhones/iPads, free adjustment of window size or full-screen display, direct typing on iOS devices using a Bluetooth keyboard, direct media casting to the Mac, easy screen sharing to Zoom or Teams meetings, and utilization of macOS. The screen recording feature simultaneously records the screens of multiple devices, prevents window content from being captured to enhance privacy, and keeps the iPad/iPhone screen always on when connected via USB. It is perfect for scenarios such as classroom presentations by teachers, collaborative business meetings, remote support, large-screen gaming experiences, enhanced mobile office productivity, or viewing videos and photos with multiple people. It instantly presents iOS content without the need for file transfers. Setup is simple – just connect via USB, trust the device, allow camera access, and Simply pair via Bluetooth to start using it. Enable Family Sharing so that the whole family can easily benefit.",
     "tagline_en": "Mirror iPhone screen to Mac",
-    "title": "Screen Mirror 2.50"
+    "title": "Screen Mirror 2.51",
+    "rev": 1
   },
   "https://macked.app/ulysses-crack.html": {
     "pubDate": "Wed, 18 Nov 2026 04:44:28 +0000",
@@ -1167,12 +1169,12 @@
     "tagline_en": null
   },
   "https://macked.app/mountmate-mac.html": {
-    "pubDate": "Fri, 06 Nov 2026 09:58:03 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "MountMate 是一款面向 macOS 的原生菜单栏外置硬盘管理工具，适合经常连接移动硬盘、桌面硬盘或其他外部存储设备的用户。无需打开“磁盘工具”或启动终端，用户即可从菜单栏快速挂载和卸载已连接的硬盘，并查看当前连接设备、挂载状态以及可用存储空间，复制大文件前也能及时确认剩余容量。对于长期连接外置硬盘的 Mac mini、Mac Studio 用户，MountMate 可以帮助减少不必要的后台唤醒、硬盘转动、噪音与额外磨损，让存储设备只在需要时运行。软件采用 macOS 系统 API 构建，界面融入系统菜单栏，安装后无需复杂配置即可使用；所有状态信息均在本地处理，不需要账户，不包含分析、遥测或网络请求，适合重视隐私和系统简洁性的用户。MountMate 同时开放源代码，方便用户了解项目实现、反馈问题并参与改进。",
     "summary_en": "MountMate is a native menu bar external hard drive management tool for macOS that is suitable for users who often connect to a mobile hard drive, desktop hard drive, or other external storage device. Without opening Disk Utility or launching the terminal, users can quickly mount and unmount connected hard disks from the menu bar, view the current connected devices, mount status, and available storage space, and confirm the remaining capacity before copying large files. For Mac mini, Mac Studio users who have long connected an external hard drive, MountMate can help reduce unnecessary background waking, hard drive spinning, noise, and additional wear and tear, allowing storage devices to run only when needed. The software is built using the macOS system API, and the interface is integrated into the system menu bar. After installation, it can be used without complex configuration; All status information is processed locally, does not require an account, does not contain analytics, telemetry, or network requests, and is suitable for users who value privacy and system simplicity. MountMate is open source at the same time, making it easy for users to understand project implementation, feedback issues, and participate in improvements.",
     "tagline_en": "macOS External Hard Disk Management Tool",
-    "title": "MountMate 6.5",
-    "rev": 1
+    "title": "MountMate 6.9",
+    "rev": 2
   },
   "https://macked.app/input-source-pro.html": {
     "pubDate": "Sat, 24 Oct 2026 15:28:22 +0000",
@@ -1220,20 +1222,20 @@
     "rev": 3
   },
   "https://macked.app/hamhub-crack.html": {
-    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "HamHub – 你的私人影音专家是一款面向多设备家庭影音管理与播放的 macOS 应用，能够把云盘、媒体服务器和本地/网络资源统一整合到一个清晰的资料库中，帮助用户把零散的视频文件整理成可检索、可续播、可同步的私人影视中心。它支持阿里云盘、百度云盘、Google Drive、WebDAV、SMB，以及 Plex、Emby、Jellyfin、IPTV、FTP/FTPS 等多种来源，还能自动识别电影、电视剧、综艺等结构，智能生成封面、详情与剧集分类。应用内置高兼容播放器，支持 4K、杜比视界、HDR、Dolby Atmos、ISO 蓝光原盘、多音轨与丰富字幕格式，并提供画中画、连续播放、手势控制、倍速等观影体验。收藏、观看进度和播放记录可在 iPhone、iPad、Mac、Apple TV 间同步，适合希望高效管理私人影音库的用户。",
     "summary_en": "HamHub – Your personal audio-visual expert is a multi-device home audio-visual management and playback macOS app that unifies cloud drives, media servers, and local/network resources into a single, clear repository that helps users organize scattered video files into a searchable, renewable, and synchronized private film and television center. It supports Alibaba Drive, Baidu Drive, Google Drive, WebDAV, SMB, Plex, Emby, Jellyfin, IPTV, FTP/FTPS and other sources. It can also automatically identify movies, TV series, variety shows and other structures, and intelligently generate covers, details and episodes. The app has a built-in highly compatible player that supports 4K, Dolby Vision, HDR, Dolby Atmos, ISO Blu-ray Disc, multi-track and rich subtitle formats, and provides a picture-in-picture, continuous playback, gesture control, and speed-doubling viewing experience. Collections, viewing progress, and playback records sync across iPhone, iPad, Mac, and Apple TV for users who want to efficiently manage their private library.",
     "tagline_en": "Mac Net Drive with IPTV Video Player",
-    "title": "HamHub 1.7.7",
-    "rev": 4
+    "title": "HamHub 1.7.8",
+    "rev": 5
   },
   "https://macked.app/screens-5-mac-crack.html": {
-    "pubDate": "Tue, 01 Dec 2026 10:43:50 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Screens让您能够轻松远程控制Mac、Windows电脑、Linux电脑或Raspberry Pi，无论您是在家中、咖啡店还是世界其他角落。这是一个多功能的远程桌面解决方案，以其快速、安全和可靠著称，为您提供流畅的设备控制体验。通过安装Screens Connect，您可以从世界任何地方访问您的电脑，而且Screens还完全整合了Tailscale，使得远程连接Linux电脑或Raspberry Pi变得简单。Screens的幕帘模式可以保护您的隐私，安全连接功能保证了与计算机的安全连接，支持SSH密钥增加安全性。它还提供了无障碍的Mac登录、显示屏选择、剪贴板共享、会话选择等功能，并且兼容Raspberry Pi 5，支持文件传输和易于使用的界面，同时还可以帮助朋友和家人通过免费的Screens Assist工具。",
     "summary_en": "Screens makes it easy to remotely control your Mac, Windows computer, Linux computer, or Raspberry Pi, whether you're at home, in a coffee shop, or anywhere else in the world. It's a versatile remote desktop solution known for being fast, secure, and reliable, giving you a seamless device control experience. By installing Screens Connect, you can access your computer from anywhere in the world, and Screens also fully integrates with Tailscale, making it easy to connect to a Linux computer or Raspberry Pi remotely. The curtain mode of Screens protects your privacy, the secure connection function ensures a secure connection to the computer, and supports SSH keys to increase security. It also offers features such as accessible Mac login, display selection, clipboard sharing, session selection, and is compatible with the Raspberry Pi 5, supporting file transfers and an easy-to-use interface, while also helping friends and family through the free Screens Assist tool.",
     "tagline_en": "Cross-platform remote desktop control",
-    "title": "Screens 5 5.10.7",
-    "rev": 4
+    "title": "Screens 5 5.10.8",
+    "rev": 5
   },
   "https://macked.app/day-one-journal-mac-crack.html": {
     "pubDate": "Wed, 25 Nov 2026 10:59:50 +0000",
@@ -1327,11 +1329,12 @@
     "title": "BuhoLaunchpad 2.1.2"
   },
   "https://macked.app/opendisplay-mac.html": {
-    "pubDate": "Sun, 25 Oct 2026 10:50:23 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "OpenDisplay是一款免费开源的macOS扩展显示工具，可将iPhone、iPad甚至闲置Mac变成Mac的第二或第三块屏幕，提供真正的扩展桌面而非简单镜像。软件由Mac端Sender与接收端Receiver配合运行，支持USB有线连接和WiFi连接，USB模式最高可达60FPS，采用硬件H.264编码、低延迟传输与自动发现机制，画面保持Retina级清晰度。用户可以同时连接最多三台iPhone或iPad，并在系统设置中自由排列显示器；设备支持触控点击、拖拽、双指滚动和横竖屏切换，适合聊天窗口、日志、文档、开发工具等场景。OpenDisplay无需注册账号、订阅、转接硬件或相同Apple ID，支持不同用户的Apple设备互联，数据通过设备间直连传输，不依赖服务器和遥测服务。项目采用GPL-3.0许可证，支持自行编译、审查代码与社区贡献。",
     "summary_en": "OpenDisplay is a free, open-source macOS extended display tool that can turn an iPhone, iPad, or even an idle Mac into a second or third screen for your Mac, providing a true extended desktop rather than a simple mirror. The software operates with the Sender on the Mac side and the Receiver on the receiving side, supporting USB wired connections and WiFi connections. The USB mode can reach up to 60FPS, utilizing hardware H. H.264 encoding, low-latency transmission, and an auto-discovery mechanism ensure that the image maintains Retina-level clarity. Users can connect up to three iPhones or iPads simultaneously and freely arrange the displays in the system settings. The device supports touch-based actions such as tapping, dragging, two-finger scrolling, and switching between portrait and landscape modes, making it suitable for use with chat windows, logs, documents, development tools, and other applications. OpenDisplay does not require account registration, subscriptions, intermediary hardware, or the same Apple ID. It supports interconnection between Apple devices belonging to different users, with data transmitted directly between devices without relying on servers or telemetry services. The project uses the GPL-3.0 license and supports self-compilation, code review, and community contributions.",
     "tagline_en": "Turn your iPhone/iPad into a second screen for your Mac",
-    "title": "OpenDisplay 1.30.3"
+    "title": "OpenDisplay 1.31.1",
+    "rev": 1
   },
   "https://macked.app/berthly-mac.html": {
     "pubDate": "Sun, 25 Oct 2026 10:50:23 +0000",
@@ -2243,12 +2246,12 @@
     "tagline_en": "System Enhancement Center in the menu bar"
   },
   "https://macked.app/openvoiceflow-whisper-mac.html": {
-    "pubDate": "Thu, 03 Dec 2026 08:46:40 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "OpenVoiceFlow 是一款面向 macOS 的开源按键说话语音听写工具，只需按住指定按键开始讲话，松开后即可把转录文本输入当前光标所在位置，适用于邮件、聊天、文档、提示词、代码评审等多种场景。软件使用 Whisper 在 Mac 本机完成音频转录，语音不会上传到服务器，生成文字后录音随即丢弃，默认关闭 AI 润色，因此无需联网也能进行基础听写。用户可通过实时悬浮窗和波形确认收音状态，利用个人词典校正姓名、团队名称与专业术语，并为 Slack、邮件等不同应用配置匹配场景的表达风格。它还提供语音触发文本扩展、个人信息访谈、听写历史和多尺寸转录模型，可按设备性能选择准确率与速度。需要整理语句时，可接入 OpenRouter、OpenAI、Anthropic 或 Groq，也能使用 Ollama 在本机完成润色；无论选择何种文字处理后端，音频转录始终留在设备上。",
-    "title": "OpenVoiceFlow native-v0.6.8",
+    "title": "OpenVoiceFlow native-v0.6.12",
     "summary_en": "OpenVoiceFlow is an open source buttons speech dictation tool for macOS. Simply press and hold the specified buttons to start speaking. After releasing, you can enter the transcribed text into the current cursor location. It is suitable for mail, chat, documents, prompts, code review and other scenarios. The software uses Whisper to complete the audio transcription natively on the Mac, the voice is not uploaded to the server, the recording is discarded after the text is generated, and the AI retouching is turned off by default, so the basic dictation can be performed without networking. Users can confirm the radio status through real-time hover windows and waveforms, use personal dictionaries to correct names, team names and technical terms, and configure the expression style of matching scenarios for different applications such as Slack and email. It also offers speech-triggered text extensions, personal information interviews, dictation histories, and multi-size transcription models to select accuracy and speed based on device performance. When you need to organize your statements, you can access OpenRouter, OpenAI, Anthropic, or Groq, and you can also use Ollama to finish polishing locally; no matter which word processing backend you choose, audio transcription will always remain on your device.",
     "tagline_en": "macOS Open Source Native Voice Input Tool",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/swiftserver-crack.html": {
     "pubDate": "Sat, 07 Nov 2026 13:40:31 +0000",
@@ -2414,12 +2417,12 @@
     "tagline_en": "Powerful task management tool for Mac"
   },
   "https://macked.app/quicknote-stickies-in-menu-crack.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Quick Note是一款简洁的便条应用程序，用户只需点击一下或使用快捷键即可快速记下笔记。该软件是一款轻量级的菜单栏应用，优化了快速记笔记的体验。笔记窗口始终悬浮在其他应用之上，确保笔记始终可见。其主要功能包括iCloud同步、悬浮窗口、丰富的背景颜色选择、文件夹组织、通过服务创建笔记、实用小组件、透明度调整、收藏笔记、笔记扩展与折叠、多种文本样式以及通过快捷方式和Apple脚本实现自动化。iCloud同步功能能保证所有笔记始终备份并与Apple ID关联的iCloud账户无缝同步，极大方便了用户的使用。用户可以将笔记按文件夹进行分类，方便管理。支持直接从其他应用中创建新笔记，提升效率。对于专业用户而言，Quick Note可以集成到自动化工作流程中，进一步提升工作效率。如果您希望提高日常笔记的便捷性和可见性，Quick Note无疑是一个理想的选择。",
-    "title": "QuickNote 7.14.0",
+    "title": "QuickNote 7.14.1",
     "summary_en": "Quick Note is a simple note-taking app that allows users to take notes quickly with a single click or with shortcut keys. The software is a lightweight menu bar app that optimizes the experience of taking quick notes. The notes window always hovers over the other apps, making sure the notes are always visible. Its main features include iCloud sync, floating windows, rich background color selection, folder organization, notes created through services, useful widgets, transparency adjustments, favorite notes, notes expansion and collapse, multiple text styles, and automation through shortcuts and Apple scripts. the iCloud sync feature keeps all your notes always backed up and seamlessly syncs with the iCloud account associated with your Apple ID, making it incredibly easy to use. Users can categorize notes into folders for easy management. Create new notes directly from other apps for greater efficiency. For professional users, Quick Note can be integrated into automated workflows to further increase productivity. If you're looking to increase the convenience and visibility of your daily notes, Quick Note is definitely an ideal choice.",
     "tagline_en": "Mac Desktop Notes Tool",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/chronoid-time-mac-crack.html": {
     "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
@@ -2454,11 +2457,12 @@
     "rev": 1
   },
   "https://macked.app/winknotes-twinklingcard-crack.html": {
-    "pubDate": "Fri, 06 Nov 2026 09:58:03 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "闪卡 – 复习备考、学霸笔记是一款支持 Mac、iPhone 和 iPad 的学习卡片与复习管理软件，适合整理课堂笔记、考试重点、外语词汇和错题解析。它支持制作包含文字、图片的正反面卡片，通过文字挖空、图片遮挡和选择题促进主动回忆，也能导入 PDF、Anki、CSV 等已有资料。软件按记忆计划安排新卡与旧卡，根据“记得”或“忘了”的反馈调整后续复习，并支持分别设置每日新学和复习数量、暂停卡包及恢复后顺延排期。AI 识图可将图片转成笔记卡或图片挖空卡，保存前支持预览；优质朗读提供中英文自然语音和多种音色，两项功能均使用点数。统计页可查看掌握进度、连续复习和未来安排，PRO 提供常忘卡分析、自定记忆计划及 iCloud 同步等功能。软件还支持每日自动备份，以及八种语言的词汇学习与拼写、听力练习；在 macOS 15 及以上系统中，可连接支持 MCP 的 AI 助手协助创建和整理卡片。",
-    "title": "WinkNotes/TwinklingCard 2.20.7",
+    "title": "WinkNotes/TwinklingCard 3.0.2",
     "summary_en": "Gold Card – Review Preparation, Xueba Notes is a study card and review management software that supports Mac, iPhone, and iPad. It is suitable for organizing class notes, exam focus, foreign language vocabulary, and error analysis. It supports the creation of front and back cards containing text and pictures, promotes active recall through text hollowing, image occlusion and multiple choice questions, and can also import existing data such as PDF, Anki, CSV, etc. The software arranges new cards and old cards according to the memory plan, adjusts the follow-up review according to the feedback of \"remember\" or \"forget\", and supports setting the number of daily new and review, suspending the card packs, and postponing the schedule after recovery. AI maps can convert pictures into note cards or picture hollow cards, and support preview before saving; high-quality reading provides natural Chinese and English speech and a variety of tones, both of which use points. The statistics page displays progress, continuous review, and future plans. PRO offers features such as flashcard analysis, customized memory plans, and iCloud sync. The software also supports daily automatic backups, vocabulary learning and spelling in eight languages, and listening practice. On macOS 15 and later, it can connect to an AI assistant that supports MCP to help create and organize flashcards.",
-    "tagline_en": "Gold Card Note Taking Tool"
+    "tagline_en": "Gold Card Note Taking Tool",
+    "rev": 1
   },
   "https://macked.app/iruka-file-manager-mac-crack.html": {
     "pubDate": "Fri, 06 Nov 2026 09:58:03 +0000",
@@ -2498,12 +2502,12 @@
     "rev": 2
   },
   "https://macked.app/mindspace-mind-map-crack.html": {
-    "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "MindSpace是一款旨在快速创建简洁思维导图的应用，用户可以在Mac、iPad和iPhone上编辑导图，并随时导出图片或PDF以便在学习和工作中分享。该软件允许用户快速调整信息结构，通过不同颜色和格式区分思想，插入贴纸使信息更生动，并提供丰富的主题风格，以帮助用户建立知识的堡垒。MindSpace还支持快速捕捉灵感，把即时的创意转化为知识的一部分，呈现出极简的外观，使信息成为核心，减少干扰。同时，MindSpace确保数据安全，用户的数据完全拥有。用户可以轻松分享直观的思维导图来提升团队效率。该应用采用订阅模型，用户可选择月度或年度订阅，并需在订阅结束前24小时取消自动续订，当前订阅费不予退还，所有服务条款和注意事项请仔细阅读。",
-    "title": "MindSpace 1.10.31",
+    "title": "MindSpace 1.10.32",
     "summary_en": "MindSpace is an app designed to quickly create concise mind maps that users can edit on their Mac, iPad, and iPhone and export images or PDFs at any time to share while learning and working. The software allows users to quickly adjust the information structure, distinguish ideas by different colors and formats, insert stickers to make the information more vivid, and provide a rich theme style to help users build a fortress of knowledge. MindSpace also enables the quick capture of inspiration, turning instant ideas into a piece of knowledge with a minimalistic look that puts information at the heart and reduces distractions. At the same time, MindSpace ensures data security and full ownership of the user's data. Users can easily share intuitive mind maps to improve team efficiency. The app adopts a subscription model, users can choose monthly or annual subscriptions, and need to cancel the auto-renewal 24 hours before the end of the subscription, the current subscription fee is not refundable, all terms of service and precautions please read carefully.",
     "tagline_en": "Lightweight, concise mind mapping tool",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/pastepaw-clipboard-history-mac-crack.html": {
     "pubDate": "Sat, 07 Nov 2026 13:40:31 +0000",
@@ -2690,11 +2694,12 @@
     "tagline_en": "macOS Photo Manager Picture Browser"
   },
   "https://macked.app/harbor-torrent-mac.html": {
-    "pubDate": "Mon, 09 Nov 2026 08:53:22 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Harbor 是一款为 macOS 打造的原生下载管理器，采用 SwiftUI 构建，界面贴近系统体验，适合需要集中管理多种下载任务的 Mac 用户。它支持 HTTP 与 HTTPS 直链下载，也能处理公共媒体链接、磁力链接和本地 torrent 文件，并在开始前提供 torrent 文件列表预览，便于选择真正需要的内容。软件强调本地优先与隐私友好，不依赖账户、登录或托管后端，下载队列、历史记录和任务状态都围绕本机工作流设计。Harbor 提供批量添加、速度控制、流量配置、暂停恢复、重试取消、Finder 显示、Quick Look 预览、种子监控文件夹、做种控制和分享率限制等功能，既适合日常文件下载，也适合媒体与种子任务管理。",
-    "title": "Harbor 1.9.1",
+    "title": "Harbor 1.10.0",
     "summary_en": "Harbor is a native download manager for macOS. Built with SwiftUI, the interface is close to the system experience. It is suitable for Mac users who need to centrally manage multiple download tasks. It supports HTTP and HTTPS direct downloads, can also handle public media links, magnetic links, and local torrent files, and provides a preview of the torrent file list before starting, making it easy to select what you really need. The software emphasizes local-first and privacy-friendly, does not rely on account, login, or hosting backends, and the download queue, history, and task status are all designed around native workflows. Harbor provides batch addition, speed control, traffic configuration, pause recovery, retry cancellation, Finder display, Quick Look preview, seed monitoring folders, seeding control, and sharing rate limitation, which are suitable for daily file downloads as well as media and seed task management.",
-    "tagline_en": "macOS Native Torrent Magnetic Torrent Download Tool"
+    "tagline_en": "macOS Native Torrent Magnetic Torrent Download Tool",
+    "rev": 1
   },
   "https://macked.app/rockxy-proxy-mac.html": {
     "pubDate": "Mon, 09 Nov 2026 08:53:22 +0000",
@@ -2732,12 +2737,12 @@
     "tagline_en": "macOS26 Launchpad Replacement Tool"
   },
   "https://macked.app/structured-daily-planner-mac-crack.html": {
-    "pubDate": "Wed, 02 Dec 2026 09:07:36 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Structured是一款帮助用户掌控日常生活的应用程序，通过清晰的视觉时间线将日历、待办事项、日常安排和习惯汇聚在一起，已经吸引了超过150万活跃用户，使他们感到更加平静、集中精力，并能高效完成每日任务。该应用完美适合工作、学习、旅行和忙碌的ADHD思维，只需几分钟便可完成规划并保持全天专注。用户可以直观地组织日常和每周任务，随时捕捉创意并稍后整理，支持在iPhone、iPad、Apple Watch和Mac之间同步，能够将大型项目拆分为笔记和子任务，还配备番茄专注计时器、实时活动和互动小部件，帮助用户保持进度。用户还可以通过颜色编码和数百种图标个性化他们的日程安排，并享受到诸如VoiceOver、语音控制、友好的字体和多语言等无障碍功能。",
-    "title": "Structured 5.0.0",
+    "title": "Structured 5.0.1",
     "summary_en": "Structured, an app that helps users stay in control of their daily lives by bringing together calendars, to-dos, routines, and habits through a clear visual timeline, has attracted more than 1.5 million active users, making them feel calmer, more focused, and able to efficiently complete their daily tasks. Perfect for work, study, travel, and busy ADHD thinking, the app takes just a few minutes to plan and stay focused throughout the day. Users can intuitively organize daily and weekly tasks, capture ideas at any time and organize them later, sync between iPhones, iPads, Apple Watches, and Macs, split large projects into notes and subtasks, and have a pomodoro focus timer, real-time activities, and interactive widgets to help keep users on track. Users can also personalize their schedule with color coding and hundreds of icons, and enjoy accessibility features like VoiceOver, voice control, friendly fonts, and multilingualism.",
     "tagline_en": "Intelligent scheduling planning tool",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/bob-pro-for-mac-crack.html": {
     "pubDate": "Wed, 18 Nov 2026 08:54:51 +0000",
@@ -3256,11 +3261,11 @@
     "tagline_en": "macOS Trackpad Edge Gestures"
   },
   "https://macked.app/peekaboo-mac-crack.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Peekaboo 是一款面向 macOS 的文件管理与磁盘空间整理工具，可与 Finder 配合使用，保留标签页、分栏视图、路径栏和文件标签等常用操作，并按图片、视频、文档、应用等类型集中展示文件。软件支持自然语言搜索，可将文件类型、日期、大小、来源和文件夹条件转换为可编辑筛选项，还能识别截图、照片及 PDF 中的文字，按下载来源归类文件。Space Map 以交互式空间地图呈现磁盘占用，结合重复文件、相似照片、旧下载和闲置应用检测，帮助定位可释放空间；常规清理移入废纸篓，并通过活动记录按次撤销。内置批量重命名、文件夹自动整理、云盘目录整合和 105 项文件及系统工具，覆盖 PDF 处理、影音转换、转写翻译等任务。Mac Health 提供处理器、内存、磁盘、网络及电池状态与一周历史。",
-    "title": "Peekaboo 0.1.28",
+    "title": "Peekaboo 0.1.33",
     "tagline_en": "Mac Natural Language File Search",
-    "rev": 4,
+    "rev": 5,
     "summary_en": "Peekaboo is a file management and disk space organization tool for macOS. It works with Finder, retaining common features such as tabs, column views, path bars, and file tags, and groups files by type, including images, videos, documents, and applications. The software supports natural language search and can convert file type, date, size, source, and folder criteria into editable filter options. It can also recognize text in screenshots, photos, and PDFs and categorize files by download source. Space Map presents disk usage in an interactive space map, combining the detection of duplicate files, similar photos, old downloads, and unused apps to help identify space that can be freed up. Regular cleanup moves items to the Trash and allows undoing actions one by one through the activity log. Built-in batch renaming, automatic folder organization, cloud storage directory integration, and 105 file and system tools, covering tasks such as PDF processing, audio and video conversion, transcription, and translation. Mac Health provides the status of the processor, memory, disk, network, and battery, along with a week's history."
   },
   "https://macked.app/teclo-mac-crack.html": {
@@ -3420,12 +3425,12 @@
     "tagline_en": "Cross-device collaboration between Android and Mac"
   },
   "https://macked.app/waifux-mac.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "WaifuX是一款面向macOS的开源ACG一站式应用，聚合静态壁纸、动态壁纸与动漫视频，覆盖从浏览筛选到一键设为桌面的完整使用场景。静态壁纸支持Wallhaven与4K Wall双源切换，覆盖4K到8K全分辨率；动态壁纸对接MotionBGs等源让桌面动起来；动漫视频内置多源解析引擎，追番观影可在同一应用完成。智能搜索支持关键词、标签、分类、颜色与分辨率等多维度筛选，收藏系统可建立个人ACG资源库，并能为每个显示器分别设置不同壁纸。本地文件夹导入可统一管理个人收藏，实验性Wallpaper Engine渲染管线可呈现场景与Web类型动态壁纸且仅支持Apple Silicon。应用要求macOS 14及以上，兼容Apple Silicon与Intel，提供简体中文英语与日语界面，可通过官网、GitHub Releases或Homebrew安装，适合二次元爱好者日常换壁与追番。",
-    "title": "WaifuX 38.0.161",
+    "title": "WaifuX 38.0.164",
     "summary_en": "WaifuX is an open-source, all-in-one ACG app for macOS that brings together static wallpapers, live wallpapers, and anime videos, covering the entire user experience from browsing and filtering to setting wallpapers as your desktop with a single click. Static wallpapers support switching between two sources, Wallhaven and 4K Wall, covering all resolutions from 4K to 8K. Dynamic wallpapers connect to sources like MotionBGs to bring your desktop to life. Anime videos feature a built-in multi-source parsing engine, allowing you to watch and follow your favorite series all within the same app. Smart search supports multi-dimensional filtering by keywords, tags, categories, colors, and resolutions. The collection system allows you to build your personal ACG resource library and set different wallpapers for each display. Importing local folders allows for centralized management of personal collections. The experimental Wallpaper Engine rendering pipeline can render scenes and Web-type live wallpapers and only supports Apple Silicon. The app requires macOS 14 or later, is compatible with Apple Silicon and Intel, offers interfaces in Simplified Chinese, English, and Japanese, and can be installed via the official website, GitHub Releases, or Homebrew. It is suitable for anime fans to change wallpapers and follow anime series on a daily basis.",
     "tagline_en": "Open-source ACG anime live wallpaper software",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/utm.html": {
     "pubDate": "Thu, 19 Nov 2026 11:10:17 +0000",
@@ -3661,12 +3666,12 @@
     "rev": 1
   },
   "https://macked.app/frameos-mac-crack.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "FrameOS 是一款适用于 macOS 14 及以上系统的移动设备录屏与视频制作工具，可通过 USB 连接 iPhone、iPad 或 Android 设备，在 Mac 上同步录制设备画面、摄像头和麦克风旁白，也支持录制 iOS 模拟器或单独录制摄像头。软件将录制、剪辑和导出整合在同一工作流程中，适合制作应用演示、操作教程、游戏视频、产品介绍与问题反馈。用户可设置横竖屏或自定义画布，搭配设备边框、阴影、图片或循环视频背景，自由调整设备、摄像头与标志的位置。录制后能够裁剪停顿、放大操作细节、突出重点区域、添加音乐及画面效果，并切换人物与设备画面的展示方式。在 macOS 26 及以上系统中，还能通过设备端语音转写生成英文字幕并修改文字和样式。软件支持制作带边框与注释的 PNG 截图、导出透明背景 MOV，以及保存场景供后续复用。",
-    "title": "FrameOS 1.22.3",
+    "title": "FrameOS 1.23.1",
     "summary_en": "FrameOS is a screen recording and video production tool for macOS 14 and later. It can connect to iPhones, iPads, or Android devices via USB to simultaneously record the device screen, camera, and microphone narration on a Mac. It also supports recording from iOS simulators or recording from the camera alone. The software integrates recording, editing, and exporting into a single workflow, making it ideal for creating app demos, how-to tutorials, game videos, product introductions, and issue reports. Users can set the screen orientation to landscape or portrait, or customize the canvas, and combine it with device frames, shadows, images, or looping video backgrounds. They can freely adjust the positions of the device, camera, and logo. After recording, you can trim pauses, zoom in on operation details, highlight key areas, add music and visual effects, and switch between how people and devices are displayed. On macOS 26 and later, you can also generate English subtitles through device-side speech transcription and modify the text and style. The software supports creating PNG screenshots with borders and annotations, exporting MOV files with transparent backgrounds, and saving scenes for later reuse.",
     "tagline_en": "macOS Screen Recording Software for Mobile Phones",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/albumlean-mac-crack.html": {
     "pubDate": "Thu, 19 Nov 2026 11:10:17 +0000",
@@ -3921,11 +3926,12 @@
     "tagline_en": "Rsync Graphical Interface Program"
   },
   "https://macked.app/raspberry-launchpad-tahoe.html": {
-    "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Raspberry是一款针对macOS Tahoe的启动台替代应用，旨在帮助用户更有效地组织应用程序。在macOS 26中，原有的启动台将被新的”Apps”应用取代，失去了自定义分组和分类功能，这对需要原始启动台界面的用户无疑是个负面消息。Raspberry通过右键点击功能提供了更灵活的分组方式，帮助用户高效管理和访问应用，同时提升了桌面管理体验。Raspberry具备自动保存分组和排序设置的功能，并支持导入现有的启动台分组，简化了迁移过程。用户可以在首次启动时自动索引所有应用，确保即使在Spotlight索引被删除的情况下，索引也会保存在本地。该应用允许用户通过简便的左键和右键功能来启动应用及管理分组，支持八个快捷键以提高操作效率。Raspberry拥有简单美观的界面设计，清晰展示分组和应用图标，并支持快速搜索和切换。",
-    "title": "Raspberry 0.0.18",
+    "title": "Raspberry 1.0.0",
     "summary_en": "Raspberry is a Launchpad alternative for macOS Tahoe designed to help users organize their applications more efficiently. In macOS 26, the original Launchpad will be replaced by the new \"Apps\" application, which lacks the custom grouping and categorization features. This is undoubtedly bad news for users who prefer the original Launchpad interface. Raspberry offers a more flexible way to group applications through its right-click feature, helping users efficiently manage and access applications while enhancing the desktop management experience. Raspberry has the ability to automatically save grouping and sorting settings, and supports importing existing Launchpad groups, simplifying the migration process. Users can automatically index all applications at first launch, ensuring that the index is stored locally even if the Spotlight index is deleted. The app allows users to launch applications and manage groups with simple left- and right-click functions, and supports eight hotkeys to improve operational efficiency. Raspberry features a simple and elegant interface design that clearly displays groups and app icons, and supports quick search and switching.",
-    "tagline_en": "Tahoe's Launchpad Alternative Tool"
+    "tagline_en": "Tahoe's Launchpad Alternative Tool",
+    "rev": 1
   },
   "https://macked.app/sunlitt-sun-tracker-seeker-mac-crack.html": {
     "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
@@ -3957,12 +3963,12 @@
     "tagline_en": "Travel itinerary comparison software for macOS"
   },
   "https://macked.app/senplayer-mac-ios-crack.html": {
-    "pubDate": "Sun, 22 Nov 2026 15:42:32 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "SenPlayer是一款功能强大的多平台视频播放器，支持8K解码、蓝光ISO原盘以及各种音视频格式，具备卓越的解码能力。它不仅支持Emby、Jellyfin及多个网盘（如阿里网盘、百度网盘和115网盘），还可通过WEBDAV、SMB、FTP和IPTV进行电视直播。用户可以享受iCloud同步观影记录的便利，实现多端播放的无缝体验。此外，SenPlayer完美支持HDR10和HLG，确保在苹果设备上呈现出色的HDR效果，兼容iPhone、iPad、Apple TV和Mac等多种设备。应用还提供文件管理、视频记录、私密空间和安全锁定等多项实用功能，确保用户的观看体验既便捷又安全。",
-    "title": "SenPlayer 6.3.1",
+    "title": "SenPlayer 6.3.3",
     "summary_en": "SenPlayer is a powerful multi-platform video player that supports 8K decoding, Blu-ray ISO disc images, and a wide range of audio and video formats, offering exceptional decoding capabilities. It not only supports Emby, Jellyfin, and multiple cloud storage services (such as Alibaba Cloud, Baidu Cloud, and 115 Cloud), but also enables live TV streaming via WebDAV, SMB, FTP, and IPTV. Users can enjoy the convenience of iCloud syncing their viewing history, enabling a seamless playback experience across multiple devices. In addition, SenPlayer offers full support for HDR10 and HLG, ensuring outstanding HDR performance on Apple devices. It is compatible with a wide range of devices, including iPhones, iPads, Apple TVs, and Macs. The app also offers a range of practical features, including file management, video recording, a private space, and security lock, ensuring a convenient and secure viewing experience for users.",
     "tagline_en": "macOS Cloud Storage Video Player",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/splice-1-5-0-mac-crack.html": {
     "pubDate": "Sat, 21 Nov 2026 14:33:18 +0000",
@@ -4414,11 +4420,12 @@
     "tagline_en": "Ultra-fast full-disk file search"
   },
   "https://macked.app/pulse-stock-tracke-mac-crack.html": {
-    "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
     "summary": "Pulse是一款运行于macOS菜单栏的股票与市场行情工具，让用户无需切换应用窗口，就能快速查看关注标的价格，并通过一次点击打开自选列表、持仓盈亏和价格提醒。软件覆盖美国、香港、中国A股、日本、韩国、台湾及欧洲市场，也支持加密货币、贵金属、指数、ETF和Polymarket预测市场；行情来源与刷新速度因市场而异，并会标示实时或延迟状态。Pulse提供多列表自选、K线与成交量图表、盘前盘后行情，以及按市场汇总的当日和持仓盈亏，方便用户了解不同市场及个股对组合的影响。用户可以为价格或预测概率设置提醒，也能在菜单栏顶部显示行情报价。持仓数量、成本与交易记录保存在本机，预测市场功能用于查看概率和记录合约持仓，不支持下单交易。软件还可通过仅在本机运行的MCP连接Claude、Codex、Cursor等AI工具，以自然语言管理标的、分组和交易记录；",
-    "title": "Pulse 0.16.5",
+    "title": "Pulse 0.17.0",
     "summary_en": "Pulse is a stock and market ticker tool that runs in the macOS menu bar, allowing users to quickly view the prices of their watchlist stocks without switching app windows, and to open their watchlist, position P&L, and price alerts with a single click. The software covers the U.S., Hong Kong, China A-shares, Japan, South Korea, Taiwan, and European markets, and also supports cryptocurrencies, precious metals, indices, ETFs, and Polymarket prediction markets. The source of market data and the refresh rate vary by market and are indicated as real-time or delayed. Pulse offers multiple customizable watchlists, candlestick and volume charts, pre-market and after-hours quotes, as well as daily and position P&L summarized by market, making it easy for users to understand the impact of different markets and individual stocks on their portfolio. Users can set alerts for prices or predicted probabilities, and can also display market quotes at the top of the menu bar. The number of positions held, costs, and transaction records are stored locally. The prediction market function is used to view probabilities and record contract positions. It does not support placing trades. The software can also connect to AI tools such as Claude, Codex, and Cursor via MCP, which runs only on the local machine, to manage underlying assets, groups, and transaction records in natural language;",
-    "tagline_en": "Mac Menu Bar Stock Quote Software"
+    "tagline_en": "Mac Menu Bar Stock Quote Software",
+    "rev": 1
   },
   "https://macked.app/slidepad-v2-mac-crack.html": {
     "pubDate": "Thu, 26 Nov 2026 09:16:08 +0000",
@@ -5231,5 +5238,33 @@
     "title": "WhatBattery 1.7.0",
     "summary_en": "WhatBattery is a battery health and power consumption monitoring tool for Apple Silicon Macs. It supports macOS 14 and later, helping users understand battery status, charging performance, and the reasons for device power consumption. The software can view the battery health, cycle count, and Apple service status of Mac laptops, as well as real-time battery power, temperature, and charger information, and determine whether the battery is charging, maintaining its charge, or continuously discharging. The Pro version provides sleep power consumption analysis, records sleep duration, battery drain, and system wake-up events, and displays app power consumption and charging sessions to help troubleshoot overnight battery drain and slow charging issues. Battery health history and degradation forecasts can show capacity change trends and, when there are sufficient reliable records, estimate the time when health reaches 80% for user reference. The software also supports viewing the battery level of Bluetooth-compatible accessories. The Pro version provides historical records, estimated remaining usage time, and low battery alerts. It can also read the battery health information of iPhones and iPads via a trusted USB or Wi-Fi connection, without the need to install additional apps on mobile devices.",
     "tagline_en": "macOS Battery Health Check"
+  },
+  "https://macked.app/picgo.html": {
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "summary": "PicGo是一款基于electron-vue开发的图像上传与管理工具，现已更新至2.4.2版本，支持macOS、Windows和Linux系统，并配备强大的插件系统以增强功能。该应用拥有精致的设计，macOS用户可以通过将图片拖放至menubar图标快速完成上传，并在menubar窗体中显示最近上传的五张图片，同时能够直接复制上传链接（Windows平台尚不支持此功能）。在Windows和Linux系统中，PicGo提供了一个mini悬浮窗，使用户能够方便地拖拽上传，大幅节省桌面空间。PicGo允许用户查看上传记录、点击查看大图、以及删除图片来保持界面整洁。默认支持的图床包括微博、七牛、腾讯云COS、又拍云、GitHub、SM.MS、阿里云OSS和Imgur，用户同时可以通过插件系统实现对其他图床的支持。应用还支持多种链接格式，包括自定义格式，极大提升文本编辑的灵活性。",
+    "title": "PicGo 3.0.5",
+    "summary_en": "PicGo is an image upload and management tool developed based on electron-vue. It has now been updated to version 2.4.2, supports macOS, Windows, and Linux systems, and is equipped with a powerful plugin system to enhance its functionality. This application features an elegant design. macOS users can quickly upload images by dragging and dropping them onto the menu bar icon. The menu bar window displays the five most recently uploaded images and allows users to directly copy the upload links (this feature is not yet supported on the Windows platform). On Windows and Linux systems, PicGo provides a mini floating window that allows users to easily drag and drop files for upload, significantly saving desktop space. PicGo allows users to view upload history, click to view images in full size, and delete images to keep the interface tidy. The image hosting services supported by default include Weibo, Qiniu, Tencent Cloud COS, UpYun, GitHub, SM.MS, Alibaba Cloud OSS, and Imgur. Users can also support other image hosting services through the plugin system. The app also supports multiple link formats, including custom formats, which greatly enhances the flexibility of text editing.",
+    "tagline_en": "Image Upload and Management Tool"
+  },
+  "https://macked.app/peazip-mac.html": {
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "summary": "PeaZip是一款免费的文件存档工具和RAR解压缩器，适用于BSD、Linux、macOS和Windows系统，支持200多种存档格式，如7z、ace、rar、zip等。它能够处理分卷压缩文件，支持多种加密标准、文件哈希，并且可以将任务导出为控制台脚本。作为一个开源项目，PeaZip提供了LGPLv3许可证的替代方案，旨在替代WinZip和WinRAR等专有软件。其特点包括跨平台运行、强大的加密功能（如双因素认证和安全删除）、高效的压缩算法（基于7-Zip、Brotli等技术），以及便携式应用程序选项。PeaZip不仅提供全功能的文件和存档管理，还能轻松转换文件格式，满足用户的多样化需求。",
+    "title": "PeaZip 11.5.0",
+    "summary_en": "PeaZip is a free file archiving tool and RAR extractor for BSD, Linux, macOS, and Windows systems. It supports over 200 archive formats, such as 7z, ace, rar, zip, and more. It can handle split compressed files, supports multiple encryption standards and file hashes, and can export tasks as console scripts. As an open-source project, PeaZip offers an alternative under the LGPLv3 license, designed to replace proprietary software such as WinZip and WinRAR. Its features include cross-platform operation, robust encryption capabilities (such as two-factor authentication and secure deletion), efficient compression algorithms (based on technologies like 7-Zip and Brotli), and a portable application option. PeaZip not only offers full-featured file and archive management, but also enables easy file format conversion to meet users' diverse needs.",
+    "tagline_en": "RAR File Extraction Tool"
+  },
+  "https://macked.app/daily-wallpaper-crack.html": {
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "summary": "Daily Wallpaper是一款能够自动下载和设置美丽桌面背景的应用程序，让您的桌面每天焕然一新。它提供来自世界各地的高质量壁纸，包括自然、动物和风景等主题，无需您手动操作，便能轻松更新Mac的背景。用户还可以体验到由OpenAI的DALL-E 3生成的独特AI壁纸，主题涵盖太空、自然和城市等，激发您的创造力。该应用界面简洁易用，非常适合追求简约风格的人士。无论是对于热爱自然的用户、旅行爱好者，还是寻找每日灵感的人，Daily Wallpaper都能为您提供令人惊艳的视觉享受。只需从Mac App Store安装应用，您就能每天欣赏到新的美图。 Daily Wallpaper 是一个自动下载和设置美丽桌面背景的应用程序。它每天为用户提供来自世界各地的高质量壁纸，涵盖自然、动物、风景等主题，让您的Mac桌面焕然一新，无需任何额外努力。",
+    "title": "Daily Wallpaper 3.5",
+    "summary_en": "Daily Wallpaper is an app that automatically downloads and sets beautiful desktop backgrounds, giving your desktop a fresh look every day. It offers high-quality wallpapers from around the world, including themes such as nature, animals, and landscapes, allowing you to easily update your Mac's background without any manual effort. Users can also experience unique AI wallpapers generated by OpenAI's DALL-E 3, featuring themes such as space, nature, and cities to inspire your creativity. The app's interface is clean and easy to use, making it perfect for those who prefer a minimalist style. Whether you're a nature lover, a travel enthusiast, or someone seeking daily inspiration, Daily Wallpaper offers you a stunning visual experience. Simply install the app from the Mac App Store, and you'll be able to enjoy new beautiful images every day. Daily Wallpaper is an app that automatically downloads and sets beautiful desktop backgrounds. It provides users with high-quality wallpapers from around the world every day, covering themes such as nature, animals, and landscapes, giving your Mac desktop a fresh new look without any extra effort.",
+    "tagline_en": "AI-generated daily wallpapers"
+  },
+  "https://macked.app/xnip-mac-crack.html": {
+    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "summary": "Xnip是一款适用于macOS的便捷截图应用，提供丰富的图像注释工具，使用简便。它的滚动截图功能可以帮助你捕捉全页内容，即便这些内容没有在当前屏幕上显示，非常适合捕捉源代码、文章、聊天历史等。此外，Xnip还支持带有阴影效果的窗口截图，并且可以选择多个窗口一起截图。其颜色拾取工具能让你精确获取屏幕上任意像素的颜色，实现像素级的完美捕捉。Xnip还能够以物理单位显示选区的尺寸，便于测量屏幕上的对象大小。最后，它还允许你将截图或任何图片固定在屏幕上，方便随时查看和参考。 Xnip 是一个为macOS设计的功能丰富且易于使用的截图工具。它不仅提供了多样化的图像注释工具，还让截图和编辑工作变得简单快捷。以下是其主要功能： 滚动截图 ：能够捕捉完整页面的截图，即使内容未在当前屏幕上显示，适用于捕捉源代码、文章、聊天历史等。 窗口截图 ：支持带阴影效果的窗口截图，并且可以选择多个窗口进行一起捕捉。",
+    "title": "Xnip 2.5.2",
+    "summary_en": "Xnip is a convenient screenshot app for macOS that offers a wide range of image annotation tools and is easy to use. Its scrolling screenshot feature helps you capture full-page content, even if it is not displayed on the current screen, making it ideal for capturing source code, articles, chat histories, and more. In addition, Xnip also supports window screenshots with shadow effects, and you can select multiple windows to capture together. Its color picker tool allows you to precisely capture the color of any pixel on the screen, achieving perfect pixel-level capture. Xnip can also display the dimensions of the selected area in physical units, making it easy to measure the size of objects on the screen. Finally, it also allows you to pin screenshots or any images to the screen for easy viewing and reference at any time. Xnip is a feature-rich and easy-to-use screenshot tool designed for macOS. It not only offers a wide range of image annotation tools, but also makes screenshotting and editing quick and easy. Here are its main features: Scrolling screenshot: Captures screenshots of entire pages, even if the content is not currently visible on the screen. This is useful for capturing source code, articles, chat histories, and more. Window Screenshot: Supports window screenshots with shadow effects, and multiple windows can be selected to be captured together.",
+    "tagline_en": "Screenshot Annotation Tool"
   }
 }
