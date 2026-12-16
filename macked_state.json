@@ -344,12 +344,12 @@
     "title": "CodexIsland 0.4.4"
   },
   "https://macked.app/tablepro-tableplus.html": {
-    "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "TablePro是一款完全免费开源的原生macOS数据库客户端神器，专为Mac用户打造，采用SwiftUI构建启动极快、内存占用仅约50MB，支持MySQL、PostgreSQL、MariaDB、SQLite、MongoDB、Redis、Redshift、SQL Server、Oracle共九种主流数据库，通过各自原生C库或协议直连无任何Java/JDBC中间层，提供Tree-sitter增量语法高亮、多标签页编辑器、智能schema感知自动补全、行内类Excel式数据编辑（支持undo/redo、变更跟踪、多列排序、过滤、分页、外键查找、ENUM/SET下拉）、CSV/JSON/SQL/XLSX导入导出、SSH隧道（含密钥/密码认证及~/.ssh/config导入）、SSL/TLS加密、macOS钥匙串安全存储凭证、自动重连、连接颜色标签管理等功能，并集成强大AI助手（支持Claude、…",
     "summary_en": "TablePro is a completely free and open source native macOS database client artifact, built for Mac users, using SwiftUI to build extremely fast startup, only about 50MB of memory, supporting MySQL, PostgreSQL, MariaDB, SQLite, MongoDB, Redis, Redshift, SQL Server, Oracle, a total of nine mainstream databases, directly connected through their native C library or protocol without any Java/JDBC intermediate layer, providing Tree-sitter incremental syntax highlighting, multi-label editing Editor, intelligent schema-aware auto-completion, in-line Excel-style data editing (supports undo/redo, change tracking, multi-column sorting, filtering, paging, foreign key lookup, enum/set dropdown), CSV/JSON/SQL/XLSX import/export, SSH tunneling (with key/password authentication and ~/... ssh/config import), SSL/TLS encryption, macOS keychain secure storage credentials, automatic reconnection, connection color label management, and integration with powerful AI assistants (Claude, …",
     "tagline_en": "Open source native macOS database tools",
-    "title": "TablePro 0.90.0",
-    "rev": 3
+    "title": "TablePro 0.91.1",
+    "rev": 4
   },
   "https://macked.app/opendisk-disk-clean-mac.html": {
     "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
@@ -584,12 +584,12 @@
     "rev": 2
   },
   "https://macked.app/verso-writer-mac-crack.html": {
-    "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Verso Writer 是一款面向 macOS 的原生轻量级文字处理器，强调快速启动、专注写作和可靠的文档兼容性。它可打开并保存 DOCX、Markdown、RTF、ODT、TXT 等常见格式，适合在 Microsoft Word、Google Docs、LibreOffice、GitHub 等工作流之间协作使用。软件提供简洁工具栏、优雅页面排版、专注模式、无纸模式、多种页面外观、目录、批注、修订、脚注、页眉页脚、表格、图片、查找替换和字数统计等写作与排版能力。Markdown 文件可用富文本方式可视化编辑并保留结构，代码块支持语法高亮；BibTeX 与 CSL JSON 引用管理可生成多种格式参考文献。应用采用 SwiftUI 与 AppKit 构建，不依赖 Electron、网页视图或云端账户，界面支持多语言，适合需要低负担、隐私友好、功能完整的 Mac 写作者。",
     "summary_en": "Verso Writer is a native lightweight word processor for macOS that emphasizes fast startup, focused writing, and reliable document compatibility. It opens and saves DOCX, Markdown, RTF, ODT, TXT and other common formats for collaboration between Microsoft Word, Google Docs, LibreOffice, GitHub and other workflows. The software provides compact toolbars, elegant page layout, focus mode, paperless mode, a variety of page appearance, table of contents, annotations, revisions, footnotes, header and footer, tables, images, find replacements and word count and other writing and typesetting capabilities. Markdown files can be visually edited and preserved in rich text, and code blocks support syntax highlighting; BibTeX and CSL JSON reference management can generate references in multiple formats. The app is built with SwiftUI and AppKit. It does not rely on Electron, web view or cloud account. The interface supports multiple languages. It is suitable for Mac writers who need low burden, privacy-friendly, and full-featured.",
     "tagline_en": "Native Lightweight Word Processor",
-    "title": "Verso 1.0.84",
-    "rev": 13
+    "title": "Verso 1.0.85",
+    "rev": 14
   },
   "https://macked.app/kommand-shortcut-manager-2-2-crack.html": {
     "pubDate": "Tue, 20 Oct 2026 14:08:19 +0000",
@@ -728,8 +728,9 @@
   "https://macked.app/virtualbox.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
     "summary": "VirtualBox是一款由德国Innotek公司开发的免费开源虚拟机软件，现由Oracle公司维护。用户可以在VirtualBox上安装和运行多种操作系统，包括Solaris、Windows、DOS、Linux、OS/2 Warp和BSD。与国内常用的收费虚拟机软件VMware相比，VirtualBox提供了基本功能，且稳定性和流畅性表现良好，最重要的是它是免费的，免去寻找破解的麻烦。其主要特点包括支持64位客户端操作系统、虚拟硬盘快照、无缝视窗模式、共享剪贴簿和文件夹、内建远端桌面服务器、支持多种磁盘格式，以及3D虚拟化技术等，适合需要虚拟化的用户使用。 支持64位客户端操作系统 : 即使主机使用32位CPU，仍可运行64位虚拟机。 支持SATA硬盘NCQ技术 : 提高硬盘性能和效率。 虚拟硬盘快照 : 允许用户保存虚拟机的当前状态，便于后续恢复。",
-    "summary_en": null,
-    "tagline_en": null
+    "summary_en": "VirtualBox is a free, open-source virtual machine software developed by the German company Innotek and currently maintained by Oracle. Users can install and run a variety of operating systems on VirtualBox, including Solaris, Windows, DOS, Linux, OS/2 Warp, and BSD. Compared to VMware, a commonly used paid virtualization software in China, VirtualBox offers basic functionalities with good stability and smoothness. Most importantly, it is free, eliminating the hassle of searching for cracked versions. Its main features include support for 64-bit client operating systems, virtual hard disk snapshots, seamless window mode, shared clipboards and folders, a built-in remote desktop server, support for multiple disk formats, and 3D virtualization technology, making it suitable for users who require virtualization. Support for 64-bit client operating systems: Even if the host uses a 32-bit CPU, a 64-bit virtual machine can still be run. Support for SATA hard drive NCQ technology: Improves hard drive performance and efficiency. Virtual Hard Disk Snapshot: Allows users to save the current state of the virtual machine for easy subsequent recovery.",
+    "tagline_en": "Cross-platform virtual machine",
+    "title": "VirtualBox 7.2.24"
   },
   "https://macked.app/editorio-markdown-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
@@ -773,12 +774,12 @@
     "rev": 3
   },
   "https://macked.app/fanbar-mac.html": {
-    "pubDate": "Tue, 08 Dec 2026 11:32:34 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "FanBar 是一款原生 macOS 菜单栏温度监测与风扇控制工具，支持 macOS 11 Big Sur 及更高版本，适用于能够通过 AppleSMC 提供可读取风扇数据的 Apple Silicon 和 Intel Mac。软件可在菜单栏显示 CPU 温度、平均风扇转速或两者组合，并通过最近十分钟的滚动图表呈现温度变化，在硬件支持时读取 GPU、SSD 和电池温度。日常使用可保持 macOS 自动散热管理，批准已签名的控制服务后，可设置固定转速，或选择静音、均衡、性能和极限散热预设。每种预设均有独立可编辑的温度与转速曲线，支持以 CPU、GPU 或 SSD 温度作为调节依据，也可在指定时间后恢复系统控制。软件提供高温通知、硬件转速范围限制及异常情况下尝试恢复自动控制的保护机制。macOS 14 及更高版本还可添加桌面小组件查看散热状态，小组件刷新由系统调度。",
     "summary_en": "FanBar is a native macOS menu bar temperature monitoring and fan control tool that supports macOS 11 Big Sur and later for Apple Silicon and Intel Macs that can provide readable fan data via AppleSMC. The software displays the CPU temperature, average fan speed, or a combination of the two in the menu bar, and presents the temperature change through a scrolling chart for the last ten minutes, reading the GPU, SSD, and battery temperature when the hardware supports it. Everyday use keeps macOS under automatic thermal management, and after approving a signed control service, you can set a fixed speed, or choose mute, equalize, performance, and extreme thermal presets. Each preset has an independently editable temperature and speed curve that supports CPU, GPU or SSD temperature as the basis for adjustment, and can also restore system control after a specified time. The software provides protection against high-temperature notifications, hardware rpm limits, and attempts to restore automatic control in the event of an abnormality. macOS 14 and later also adds a desktop widget to view the heat dissipation status, and the widget refresh is scheduled by the system.",
     "tagline_en": "Mac Fan Control Tool",
-    "title": "FanBar 0.12.0",
-    "rev": 7
+    "title": "FanBar 0.15.0",
+    "rev": 8
   },
   "https://macked.app/scroll-reverser-mac.html": {
     "pubDate": "Wed, 21 Oct 2026 11:15:58 +0000",
@@ -854,11 +855,12 @@
     "rev": 1
   },
   "https://macked.app/smile-mate-ai-agent-companion-mac-crack.html": {
-    "pubDate": "Thu, 22 Oct 2026 11:15:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Smile Mate 是一款面向 macOS 的 AI 工作流桌面管理工具，可与用户现有的聊天助手、编程代理和创作类 AI 配合使用，将提示词、剪贴板历史、图片、文件、OCR 文本、Skills、MCP 服务及 Codex 插件集中到统一界面。软件支持通过全局快捷键快速搜索、复制或插入素材，让 AI 在执行编程、设计、研究整理和内容创作任务时获得更完整的上下文。内置快捷启动器可配置多达 18 个操作，用键盘或鼠标迅速调用应用、提示词、Skills 与常用文本，并提供常驻桌面的便捷入口。截图工具覆盖窗口、屏幕、区域及滚动截取，配有箭头、形状、文字、步骤标记和像素化等标注能力，截图历史仍可继续编辑。剪贴板支持分组、批量管理、动态快捷键及截图联动，OCR 能识别和翻译画面文字并保存为提示词。",
     "summary_en": "Smile Mate is an AI workflow desktop management tool for macOS that works with users' existing chat assistants, programming agents, and creative AI to centralize prompts, clipboard history, images, files, OCR text, Skills, MCP services, and Codex plugins into a single interface. The software supports quick searching, copying, or inserting of assets via global hotkeys, providing AI with more complete context when performing tasks such as programming, design, research organization, and content creation. The built-in quick launcher can be configured with up to 18 actions, allowing you to quickly access applications, prompts, Skills, and frequently used text using the keyboard or mouse, and provides a convenient, always-on desktop shortcut. The screenshot tool covers windows, screens, areas, and scrolling captures, and comes with annotation features such as arrows, shapes, text, step markers, and pixelation. The screenshot history can still be edited. The clipboard supports grouping, batch management, dynamic hotkeys, and screenshot linkage. OCR can recognize and translate on-screen text and save it as a prompt.",
     "tagline_en": "Mac Prompt Manager",
-    "title": "Smile Mate 3.6.2"
+    "title": "Smile Mate 3.6.3",
+    "rev": 1
   },
   "https://macked.app/markdown-notes-smolpad-mac-crack.html": {
     "pubDate": "Tue, 08 Dec 2026 11:32:34 +0000",
@@ -1149,12 +1151,12 @@
     "tagline_en": null
   },
   "https://macked.app/screen-mirror-and-control-crack.html": {
-    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Screen Mirror是一款实用的iOS设备投屏与控制软件，它通过USB连接将iPhone或iPad屏幕镜像到Mac大显示器上，利用Mac的优质音响和键盘鼠标进行操作与输入，支持同时连接多台iPhone/iPad、自由调整窗口大小或全屏显示、蓝牙键盘直接在iOS设备上打字、媒体直接投播到Mac、轻松分享屏幕至Zoom或Teams会议、利用macOS录屏功能同时录制多设备画面、窗口内容防截取增强隐私以及USB连接时保持iPad/iPhone屏幕常亮，完美适用于教师课堂演示、商务会议协作、远程支持、游戏大屏体验、移动办公生产力提升或多人观看视频照片等场景，无需文件传输即可即时呈现iOS内容，设置简单仅需USB连接并信任设备、允许相机访问并蓝牙配对即可使用，开启家庭共享让全家人都能轻松受益。",
     "summary_en": "Screen Mirror is a practical software for screen mirroring and controlling iOS devices. It mirrors the screen of an iPhone or iPad to a large Mac display via a USB connection, allowing users to operate and input using the Mac's high-quality audio system, keyboard, and mouse. It supports simultaneous connection of multiple iPhones/iPads, free adjustment of window size or full-screen display, direct typing on iOS devices using a Bluetooth keyboard, direct media casting to the Mac, easy screen sharing to Zoom or Teams meetings, and utilization of macOS. The screen recording feature simultaneously records the screens of multiple devices, prevents window content from being captured to enhance privacy, and keeps the iPad/iPhone screen always on when connected via USB. It is perfect for scenarios such as classroom presentations by teachers, collaborative business meetings, remote support, large-screen gaming experiences, enhanced mobile office productivity, or viewing videos and photos with multiple people. It instantly presents iOS content without the need for file transfers. Setup is simple – just connect via USB, trust the device, allow camera access, and Simply pair via Bluetooth to start using it. Enable Family Sharing so that the whole family can easily benefit.",
     "tagline_en": "Mirror iPhone screen to Mac",
-    "title": "Screen Mirror 2.51",
-    "rev": 1
+    "title": "Screen Mirror 2.52",
+    "rev": 2
   },
   "https://macked.app/ulysses-crack.html": {
     "pubDate": "Wed, 18 Nov 2026 04:44:28 +0000",
@@ -1247,12 +1249,12 @@
     "rev": 6
   },
   "https://macked.app/screens-5-mac-crack.html": {
-    "pubDate": "Mon, 14 Dec 2026 09:32:56 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Screens让您能够轻松远程控制Mac、Windows电脑、Linux电脑或Raspberry Pi，无论您是在家中、咖啡店还是世界其他角落。这是一个多功能的远程桌面解决方案，以其快速、安全和可靠著称，为您提供流畅的设备控制体验。通过安装Screens Connect，您可以从世界任何地方访问您的电脑，而且Screens还完全整合了Tailscale，使得远程连接Linux电脑或Raspberry Pi变得简单。Screens的幕帘模式可以保护您的隐私，安全连接功能保证了与计算机的安全连接，支持SSH密钥增加安全性。它还提供了无障碍的Mac登录、显示屏选择、剪贴板共享、会话选择等功能，并且兼容Raspberry Pi 5，支持文件传输和易于使用的界面，同时还可以帮助朋友和家人通过免费的Screens Assist工具。",
     "summary_en": "Screens makes it easy to remotely control your Mac, Windows computer, Linux computer, or Raspberry Pi, whether you're at home, in a coffee shop, or anywhere else in the world. It's a versatile remote desktop solution known for being fast, secure, and reliable, giving you a seamless device control experience. By installing Screens Connect, you can access your computer from anywhere in the world, and Screens also fully integrates with Tailscale, making it easy to connect to a Linux computer or Raspberry Pi remotely. The curtain mode of Screens protects your privacy, the secure connection function ensures a secure connection to the computer, and supports SSH keys to increase security. It also offers features such as accessible Mac login, display selection, clipboard sharing, session selection, and is compatible with the Raspberry Pi 5, supporting file transfers and an easy-to-use interface, while also helping friends and family through the free Screens Assist tool.",
     "tagline_en": "Cross-platform remote desktop control",
-    "title": "Screens 5 5.10.9",
-    "rev": 6
+    "title": "Screens 5 5.10.10",
+    "rev": 7
   },
   "https://macked.app/day-one-journal-mac-crack.html": {
     "pubDate": "Wed, 25 Nov 2026 10:59:50 +0000",
@@ -1348,12 +1350,12 @@
     "title": "BuhoLaunchpad 2.1.2"
   },
   "https://macked.app/opendisplay-mac.html": {
-    "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "OpenDisplay是一款免费开源的macOS扩展显示工具，可将iPhone、iPad甚至闲置Mac变成Mac的第二或第三块屏幕，提供真正的扩展桌面而非简单镜像。软件由Mac端Sender与接收端Receiver配合运行，支持USB有线连接和WiFi连接，USB模式最高可达60FPS，采用硬件H.264编码、低延迟传输与自动发现机制，画面保持Retina级清晰度。用户可以同时连接最多三台iPhone或iPad，并在系统设置中自由排列显示器；设备支持触控点击、拖拽、双指滚动和横竖屏切换，适合聊天窗口、日志、文档、开发工具等场景。OpenDisplay无需注册账号、订阅、转接硬件或相同Apple ID，支持不同用户的Apple设备互联，数据通过设备间直连传输，不依赖服务器和遥测服务。项目采用GPL-3.0许可证，支持自行编译、审查代码与社区贡献。",
     "summary_en": "OpenDisplay is a free, open-source macOS extended display tool that can turn an iPhone, iPad, or even an idle Mac into a second or third screen for your Mac, providing a true extended desktop rather than a simple mirror. The software operates with the Sender on the Mac side and the Receiver on the receiving side, supporting USB wired connections and WiFi connections. The USB mode can reach up to 60FPS, utilizing hardware H. H.264 encoding, low-latency transmission, and an auto-discovery mechanism ensure that the image maintains Retina-level clarity. Users can connect up to three iPhones or iPads simultaneously and freely arrange the displays in the system settings. The device supports touch-based actions such as tapping, dragging, two-finger scrolling, and switching between portrait and landscape modes, making it suitable for use with chat windows, logs, documents, development tools, and other applications. OpenDisplay does not require account registration, subscriptions, intermediary hardware, or the same Apple ID. It supports interconnection between Apple devices belonging to different users, with data transmitted directly between devices without relying on servers or telemetry services. The project uses the GPL-3.0 license and supports self-compilation, code review, and community contributions.",
     "tagline_en": "Turn your iPhone/iPad into a second screen for your Mac",
-    "title": "OpenDisplay 1.33.0",
-    "rev": 2
+    "title": "OpenDisplay 1.36.0",
+    "rev": 3
   },
   "https://macked.app/berthly-mac.html": {
     "pubDate": "Sun, 25 Oct 2026 10:50:23 +0000",
@@ -2000,11 +2002,12 @@
     "rev": 1
   },
   "https://macked.app/clash-verge-rev.html": {
-    "pubDate": "Tue, 03 Nov 2026 12:56:58 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Clash Verge Rev/ByWave是一个基于Tauri为Windows、MacOS、Linux操作系统开发的Clash Meta图形用户界面(GUI)软件。该软件专注于Clash Meta核心的开发与维护，不再包含Clash核心。Clash Verge主要特点包括对配置文件的管理与增强（支持yaml和Javascript）、改进的用户界面和自定义主题颜色、内置Clash.Meta(mihomo)核心、系统代理设置和保护等。此外，Clash Verge还提供了一系列高级功能，如展示局域网IP信息、设置页面一键复制环境变量、服务模式安装逻辑优化、支持订阅代理组、节点和规则的可视化编辑，以及扩展脚本支持。移除了内核授权改为服务模式实现，增加了自动填充本地订阅名称、重大更新处理逻辑、订阅的单独指定扩展配置/脚本、可视化规则编辑器和编辑器新增工具栏按钮等功能。",
-    "title": "Clash Verge Rev 2.5.9",
+    "title": "Clash Verge Rev 2.6.0",
     "summary_en": "Clash Verge Rev/ByWave is a Clash Meta graphical user interface (GUI) software based on Tauri for Windows, MacOS, Linux operating systems. The software focuses on the development and maintenance of the Clash Meta core and no longer includes the Clash core. Key features of Clash Verge include profile management and enhancements (support for yaml and Javascript), an improved user interface and custom theme colors, built-in Clash. Meta (mihomo) core, system proxy setup and protection, etc. In addition, Clash Verge provides a range of advanced features, such as displaying LAN IP information, setting page one-click replication environment variables, optimization of service mode installation logic, support for visual editing of subscription proxy groups, nodes, and rules, and extended scripting support. Removed kernel authorization and changed to service mode implementation, adding features such as autofill local subscription names, significant update processing logic, individually specified extension configuration/scripts for subscriptions, visual rule editor, and new toolbar buttons for editors.",
-    "tagline_en": "Cross-platform Clash graphics client"
+    "tagline_en": "Cross-platform Clash graphics client",
+    "rev": 1
   },
   "https://macked.app/submanager-subscription-list-crack.html": {
     "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
@@ -2771,12 +2774,12 @@
     "tagline_en": "macOS26 Launchpad Replacement Tool"
   },
   "https://macked.app/structured-daily-planner-mac-crack.html": {
-    "pubDate": "Sat, 05 Dec 2026 15:58:36 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Structured是一款帮助用户掌控日常生活的应用程序，通过清晰的视觉时间线将日历、待办事项、日常安排和习惯汇聚在一起，已经吸引了超过150万活跃用户，使他们感到更加平静、集中精力，并能高效完成每日任务。该应用完美适合工作、学习、旅行和忙碌的ADHD思维，只需几分钟便可完成规划并保持全天专注。用户可以直观地组织日常和每周任务，随时捕捉创意并稍后整理，支持在iPhone、iPad、Apple Watch和Mac之间同步，能够将大型项目拆分为笔记和子任务，还配备番茄专注计时器、实时活动和互动小部件，帮助用户保持进度。用户还可以通过颜色编码和数百种图标个性化他们的日程安排，并享受到诸如VoiceOver、语音控制、友好的字体和多语言等无障碍功能。",
-    "title": "Structured 5.0.1",
+    "title": "Structured 5.0.2",
     "summary_en": "Structured, an app that helps users stay in control of their daily lives by bringing together calendars, to-dos, routines, and habits through a clear visual timeline, has attracted more than 1.5 million active users, making them feel calmer, more focused, and able to efficiently complete their daily tasks. Perfect for work, study, travel, and busy ADHD thinking, the app takes just a few minutes to plan and stay focused throughout the day. Users can intuitively organize daily and weekly tasks, capture ideas at any time and organize them later, sync between iPhones, iPads, Apple Watches, and Macs, split large projects into notes and subtasks, and have a pomodoro focus timer, real-time activities, and interactive widgets to help keep users on track. Users can also personalize their schedule with color coding and hundreds of icons, and enjoy accessibility features like VoiceOver, voice control, friendly fonts, and multilingualism.",
     "tagline_en": "Intelligent scheduling planning tool",
-    "rev": 3
+    "rev": 4
   },
   "https://macked.app/bob-pro-for-mac-crack.html": {
     "pubDate": "Wed, 18 Nov 2026 08:54:51 +0000",
@@ -2955,12 +2958,12 @@
     "tagline_en": "Mac Instrument Practice Metronome"
   },
   "https://macked.app/fader-mac.html": {
-    "pubDate": "Fri, 11 Dec 2026 04:30:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Fader 是一款面向 macOS 的原生菜单栏音频管理工具，将输出设备切换、应用独立音量、多设备播放和麦克风控制集中在同一界面。你可以一键切换耳机、扬声器、显示器音频与 AirPlay 目标，也能直接连接已配对的蓝牙耳机，并通过拖动设备排序设置自动切换优先级。软件支持多个输出设备同时播放，每个设备都有独立音量滑块；还可为发声应用分别调整音量、静音并保留设置，或将指定应用分配到一个或多个输出设备，其余应用继续使用主输出。应用音量保持全量时，音频不经修改，支持位完美播放。麦克风功能可切换默认输入、调整增益并查看正在使用麦克风的应用，系统音量则与音量键及控制中心同步。Fader 采用 MIT 开源许可，不收集遥测数据，无需内核扩展或虚拟音频驱动；应用音量功能首次使用时需要系统音频录制权限，捕获的音频仅在本机处理。",
-    "title": "Fader 0.23.0",
+    "title": "Fader 0.25.0",
     "summary_en": "Fader is a native menu bar audio management tool for macOS that centralizes output device switching, app independent volume, multi-device playback, and microphone control in one interface. You can toggle between headphones, speakers, monitor audio, and AirPlay targets at the touch of a button, connect directly to paired Bluetooth headsets, and automatically toggle priority by dragging device sorting settings. The software supports the simultaneous playback of multiple output devices, each with its own volume slider; the volume, mute, and preserve settings can also be adjusted separately for sounding applications, or the specified application can be assigned to one or more output devices, while the rest of the applications continue to use the main output. When the volume is at full capacity, the audio is unmodified and supports perfect playback. The microphone function toggles the default input, adjusts the gain, and sees the applications that are using the microphone, while the system volume is synchronized with the volume keys and the control center. Fader uses the mit open source license, does not collect telemetry data, and does not require kernel extensions or virtual audio drivers; when the application volume function is used for the first time, the system audio recording permission is required, and the captured audio is processed only locally.",
     "tagline_en": "Open Source Mac Audio Management Tool",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/filetor-mac.html": {
     "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
@@ -2971,12 +2974,12 @@
     "rev": 1
   },
   "https://macked.app/lanfi-wifi-mac.html": {
-    "pubDate": "Thu, 03 Dec 2026 08:46:40 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "LanFi 是一款原生 macOS Wi-Fi 分析工具，基于 Apple CoreWLAN 框架扫描附近无线网络，将信号强度、信噪比、信道重叠、利用率和安全配置转化为可解释的质量评分，帮助用户判断连接状况并排查无线网络问题。软件支持 Wi-Fi 4 至 Wi-Fi 7 识别，提供 2.4、5、6 GHz 频段图表与排序后的信道建议，可检测开放网络、WEP、旧版 WPA、WPS 及管理帧保护相关风险，并给出严重程度和修复提示。内置诊断引擎覆盖无线链路、IPv4 与 IPv6、网关、DNS、门户认证、HTTPS 和延迟检查，配合信号历史与持续监测定位故障。用户还能查看底层协议字段，分析离线抓包文件，通过 SSH 远程传感器采集数据，导入平面图生成信号热力图，并使用分组、标签、备注和保存会话管理调查结果。",
-    "title": "LanFi 5.8.0",
+    "title": "LanFi 5.16.0",
     "summary_en": "LanFi is a native macOS Wi-Fi analysis tool that scans nearby wireless networks based on the Apple CoreWLAN framework, transforming signal strength, signal-to-noise ratio, channel overlap, utilization, and security configurations into interpretable quality scores to help users determine connection status and troubleshoot wireless network issues. The software supports Wi-Fi 4 to Wi-Fi 7 recognition, providing 2. 4, 5, and 6 GHz frequency band charts and sorted channel suggestions can detect risks related to open network, WEP, legacy WPA, WPS, and management frame protection, and give severity and repair tips. The built-in diagnostic engine covers wireless links, IPv4 and IPv6, gateways, DNS, portal authentication, HTTPS, and latency checking in conjunction with signal history and continuous monitoring for location failures. Users can also view underlying protocol fields, analyze offline packet capture files, collect data through SSH remote sensors, import floorplans to generate signal heatmaps, and manage survey results using groupings, tags, notes, and saved sessions.",
     "tagline_en": "macOS Open Source WiFi Analysis Tool",
-    "rev": 5
+    "rev": 6
   },
   "https://macked.app/itsytv-apple-tv-mac.html": {
     "pubDate": "Sun, 13 Dec 2026 11:35:32 +0000",
@@ -3334,12 +3337,12 @@
     "tagline_en": "Mac Menu Bar Performance Monitoring"
   },
   "https://macked.app/veil-mac.html": {
-    "pubDate": "Tue, 08 Dec 2026 11:32:34 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Veil 是一款采用 SwiftUI 构建的原生 macOS VPN 与代理客户端，集成 Xray-core 和 sing-box 双核心，可按服务器协议自动选择引擎，支持 VLESS、VMess、Trojan、Shadowsocks、Hysteria2、TUIC、WireGuard 与 AnyTLS。软件提供系统代理和 TUN 全流量隧道两种模式，分别适合浏览器等支持代理的应用，以及终端、游戏和 UDP 等网络流量。内置订阅分组、定时更新、流量与到期信息显示，支持链接批量导入、摄像头扫码及图片二维码识别。路由功能提供全局、绕过局域网和自定义等预设，可按域名、IP、端口配置代理、直连或阻断，并加载规则数据库拦截广告与追踪器。用户可通过菜单栏快速连接和切换节点，结合延迟测试、排序与搜索筛选服务器。",
-    "title": "Veil 1.15.1",
+    "title": "Veil 1.20.0",
     "summary_en": "Veil is a native macOS VPN and proxy client built with SwiftUI, integrating both Xray-core and sing-box cores. It automatically selects the engine based on the server protocol and supports VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC, WireGuard, and AnyTLS. The software offers two modes: system proxy and TUN full-traffic tunneling. The former is suitable for applications that support proxies, such as browsers, while the latter is suitable for network traffic from terminals, games, and UDP, among others. Built-in subscription grouping, scheduled updates, display of data usage and expiration information. Supports batch import of links, camera scanning, and QR code recognition from images. The routing feature offers presets such as global, bypass LAN, and custom. It allows configuration of proxies, direct connections, or blocking based on domain names, IP addresses, and ports, and loads a rule database to block ads and trackers. Users can quickly connect to and switch between nodes via the menu bar, and filter servers using latency tests, sorting, and search functions.",
     "tagline_en": "Multi-core VPN proxy tool",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/shatl-mac.html": {
     "pubDate": "Mon, 16 Nov 2026 10:19:42 +0000",
@@ -4309,11 +4312,12 @@
     "rev": 1
   },
   "https://macked.app/meeting-transcriber-mac.html": {
-    "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Meeting Transcriber 是一款面向 macOS 14.2 及以上系统的本地优先会议转写工具，常驻菜单栏，可自动识别 Teams、Zoom 和 Webex 会议，同时录制应用音频与麦克风，并在会议结束后后台完成转写、说话人分离和纪要整理。软件提供 WhisperKit 与 Parakeet 两种本地语音识别引擎，支持多语言、自定义模型、专业词汇和术语规范化，结合 FluidAudio 实现双音轨说话人分离与跨会议声纹识别。用户可以导入多种音视频文件批量处理，也能手动选择应用录音，通过静音裁剪、可选回声消除和转写去重改善处理效果。纪要生成可连接 Ollama、LM Studio 等本地模型，也可选择 Claude CLI 或兼容 OpenAI 的接口，输出包含摘要、议题、决策和待办事项的 Markdown 文档；使用本地模型时可在模型准备完成后离线处理。",
-    "title": "Meeting Transcriber 0.9.0",
+    "title": "Meeting Transcriber 0.10.0",
     "summary_en": "Meeting Transcriber is a privacy-focused meeting transcription tool for macOS 14.2 and later. It resides in the menu bar, automatically detects Teams, Zoom, and Webex meetings, records both application audio and microphone input, and performs transcription, speaker separation, and summary generation in the background after the meeting ends. The software offers two local speech recognition engines, WhisperKit and Parakeet, supporting multiple languages, custom models, specialized vocabulary, and terminology normalization. Combined with FluidAudio, it enables dual-track speaker separation and cross-meeting voiceprint recognition. Users can import various audio and video files for batch processing, or manually select recordings from the app. Processing results can be improved through silent trimming, optional echo cancellation, and transcription deduplication. Minutes generation can connect to local models such as Ollama and LM Studio, or you can choose the Claude CLI or an OpenAI-compatible interface. The output is a Markdown document containing summaries, topics, decisions, and to-do items. When using local models, processing can be done offline once the model is ready.",
-    "tagline_en": "Mac Local Meeting Transcription"
+    "tagline_en": "Mac Local Meeting Transcription",
+    "rev": 1
   },
   "https://macked.app/siliconscope-mac.html": {
     "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
@@ -4741,11 +4745,12 @@
     "tagline_en": "Open-source, multi-platform music player"
   },
   "https://macked.app/keyty-mac.html": {
-    "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Keyty是一款专为macOS设计的现代键盘与鼠标可视化工具，能够在屏幕上实时显示按键、快捷键组合以及鼠标点击操作，特别适合演示、屏幕录制、直播教学与产品讲解场景。它通过清晰的按键叠加层展示键盘输入与快捷键，让观众一目了然地跟随操作流程；同时提供鼠标点击高亮可视化，帮助观看者准确捕捉每一次点击位置，避免在快速工作流或复杂应用演示中产生困惑。用户可自由调整外观样式，包括四种预设风格、丰富的颜色组合、字体颜色、显示的按键类型、尺寸大小与屏幕位置，确保可视化效果完美融入录制画面或演示环境而不造成干扰。该工具仅在本地进行输入可视化，不传输也不保存任何按键历史，需授予辅助功能权限以检测键盘鼠标事件。无论是制作教程视频、进行在线会议演示还是直播分享，Keyty都能让每一次操作更加直观专业，提升内容可读性与观看体验。 按键叠加显示 :清晰展示键盘快捷键与输入内容，让演示教程与屏幕共享更易跟随。",
-    "title": "Keyty 1.9.0",
+    "title": "Keyty 1.10.0",
     "summary_en": "Keyty is a modern keyboard and mouse visualization tool designed specifically for macOS. It displays keystrokes, keyboard shortcuts, and mouse clicks on the screen in real time, making it particularly suitable for presentations, screen recordings, live teaching, and product demonstrations. It displays keyboard input and shortcuts through a clear key overlay, allowing viewers to easily follow the operation process. It also provides highlighted visualization of mouse clicks to help viewers accurately capture the location of each click, avoiding confusion during fast-paced workflows or complex application demonstrations. Users can freely adjust the visual style, including four preset styles, a wide range of color combinations, font colors, the type of keys displayed, size, and screen position, ensuring that the visual effects seamlessly integrate into the recorded footage or presentation environment without causing any distraction. This tool only visualizes input locally and does not transmit or store any keystroke history. Accessibility permission is required to detect keyboard and mouse events. Whether you're creating tutorial videos, giving presentations in online meetings, or sharing live streams, Keyty makes every action more intuitive and professional, enhancing content readability and the viewing experience. Key Overlay Display: Clearly shows keyboard shortcuts and input content, making it easier to follow along with demonstration tutorials and screen sharing.",
-    "tagline_en": "Open-source keyboard, mouse, and screen visualization tool"
+    "tagline_en": "Open-source keyboard, mouse, and screen visualization tool",
+    "rev": 1
   },
   "https://macked.app/iconscape-1-3-1-mac-crack.html": {
     "pubDate": "Sat, 28 Nov 2026 16:21:39 +0000",
@@ -5341,11 +5346,12 @@
     "tagline_en": "Screenshot Annotation Tool"
   },
   "https://macked.app/palmier-pro-ai-video-editor-mac.html": {
-    "pubDate": "Mon, 07 Dec 2026 04:14:50 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Palmier Pro 是一款面向 AI 创作流程打造的 macOS 专业视频编辑器，将多轨剪辑、媒体生成与智能代理协作放在同一个时间线中。用户可以在项目内直接生成 AI 图像、视频和音频，不必在网页生成后再下载导入；本地素材、AI 片段、文字、音频和图片能够混合编排，支持修剪、分割、变速、透明度和变换等常用编辑操作。软件通过 MCP 让 Claude Desktop、Cursor、Codex 等代理读取项目并直接修改时间线，适合需要快速构思、生成素材、迭代分镜和完成成片的创作者。Palmier Pro 还支持导出 MP4 以及面向 Premiere Pro 和 DaVinci Resolve 的 NLE XML，便于在专业后期流程中继续精修。",
-    "title": "Palmier Pro 1.0.0",
+    "title": "Palmier Pro 1.0.6",
     "summary_en": "Palmier Pro is a professional video editor for macOS designed for AI-driven creative workflows, bringing together multi-track editing, media generation, and intelligent agent collaboration within a single timeline. Users can generate AI images, videos, and audio directly within the project, eliminating the need to generate them on a web page and then download and import them. Local assets, AI clips, text, audio, and images can be mixed and arranged, supporting common editing operations such as trimming, splitting, speed adjustment, transparency, and transformation. The software uses MCP to enable agents such as Claude Desktop, Cursor, and Codex to read projects and directly modify timelines, making it suitable for creators who need to quickly conceptualize, generate assets, iterate storyboards, and complete final cuts. Palmier Pro also supports exporting MP4 files and NLE XML files for Premiere Pro and DaVinci Resolve, making it easy to continue refining in professional post-production workflows.",
-    "tagline_en": "macOS Open Source AI Video Editor"
+    "tagline_en": "macOS Open Source AI Video Editor",
+    "rev": 1
   },
   "https://macked.app/vidi-4k-video-player-crack.html": {
     "pubDate": "Mon, 07 Dec 2026 04:14:50 +0000",
@@ -5518,11 +5524,12 @@
     "tagline_en": "Professional Screenshot Sharing Tool"
   },
   "https://macked.app/rightfont-2026-mac-crack.html": {
-    "pubDate": "Tue, 08 Dec 2026 11:32:34 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "RightFont 是一款面向 macOS 的原生字体管理软件，适合独立设计师、设计工作室与团队集中整理、预览和激活字体。软件可直接添加现有字体文件夹，通过字体库、集合、标签与收藏管理资源，并支持迁移其他字体管理器中的分类信息，在拥有二十万款字体的情况下仍能保持流畅操作。用户可以输入自定义文案批量比较字体，也能在受支持的设计应用中结合实际版式预览效果并应用字体。打开设计文档时，自动激活功能可启用字体库中所需的字体，并匹配文档使用的版本。搜索工具支持按名称、厂商、设计师及语言等条件筛选，智能集合可随条件自动更新。本地 AI 能分析字形并细分风格，连接 AI 助手后还可通过自然语言整理集合、添加标签和查找相似字体。",
-    "title": "RightFont 2026.2",
+    "title": "RightFont 2026.3",
     "summary_en": "RightFont is a native font management software for macOS, suitable for independent designers, design studios, and teams to centrally organize, preview, and activate fonts. The software can directly add existing font folders, manage resources through font libraries, collections, tags, and favorites, and supports the migration of classification information from other font managers. It maintains smooth operation even with 200,000 fonts. Users can enter custom text to compare fonts in bulk, and they can also preview the effects in the actual layout and apply fonts in supported design applications. When opening a design document, the auto-activation feature enables the required fonts from the font library and matches the version used in the document. The search tool supports filtering by criteria such as name, vendor, designer, and language, and the smart collection can be automatically updated based on these criteria. Local AI can analyze glyphs and categorize styles. Once connected to the AI assistant, it can also organize collections, add tags, and find similar fonts using natural language.",
-    "tagline_en": "macOS Font Management Software"
+    "tagline_en": "macOS Font Management Software",
+    "rev": 1
   },
   "https://macked.app/magic-dock-mac-crack.html": {
     "pubDate": "Tue, 08 Dec 2026 11:32:34 +0000",
@@ -5768,11 +5775,12 @@
     "tagline_en": "Open-source Redis Desktop Client"
   },
   "https://macked.app/aerospace.html": {
-    "pubDate": "Fri, 11 Dec 2026 04:30:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "AeroSpace是一款类似i3的平铺窗口管理器，专为macOS设计。它的主要功能包括基于树状范式的平铺窗口管理、灵感来源于i3、快速工作区切换且无需动画，且不需要禁用系统完整性保护（SIP）。AeroSpace运用自有的虚拟工作区模拟，而非依赖于macOS本身的工作区，避免了其显著的局限性。该应用支持简单的纯文本配置，方便与dotfiles兼容，并以命令行优先为设计理念，提供了手册页和命令行补全功能。它同样具备良好的多显示器支持，保持了i3式的操作体验。 AeroSpace 是一款类似于 i3 的平铺窗口管理器，专为 macOS 设计。这款软件提供了高效的窗口管理体验，旨在让用户利用平铺布局提升工作效率。 基于树状范式的平铺窗口管理器 ：AeroSpace 使用树状结构来管理窗口，提供更灵活的窗口布局。",
-    "title": "AeroSpace 0.22.1-Beta",
+    "title": "AeroSpace 0.22.2-Beta",
     "summary_en": "AeroSpace is an i3-like tiling window manager designed specifically for macOS. Its main features include tree-based tiling window management, inspired by i3, fast workspace switching without animations, and no need to disable System Integrity Protection (SIP). AeroSpace uses its own virtual workspace simulation instead of relying on macOS's native workspaces, thereby avoiding their significant limitations. This application supports simple plain text configuration, making it easy to be compatible with dotfiles. It is designed with a command-line-first philosophy and provides man pages and command-line completion functionality. It also offers excellent multi-monitor support, maintaining the i3-style user experience. AeroSpace is an i3-like tiling window manager designed for macOS. This software provides an efficient window management experience, designed to help users improve their work efficiency through a tiled layout. Tiling window manager based on a tree paradigm: AeroSpace uses a tree structure to manage windows, providing a more flexible window layout.",
-    "tagline_en": "macOS Tiling Window Manager"
+    "tagline_en": "macOS Tiling Window Manager",
+    "rev": 1
   },
   "https://macked.app/thumbwise-1-3-0-mac-crack.html": {
     "pubDate": "Fri, 11 Dec 2026 04:30:05 +0000",
@@ -5796,11 +5804,12 @@
     "tagline_en": "macOS Circular Menu Switcher"
   },
   "https://macked.app/thaw-app-menu-bar-manager-mac.html": {
-    "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "Thaw是一款面向现代macOS的开源菜单栏管理工具，帮助用户整理、隐藏和快速访问菜单栏图标，支持将项目分为可显示、自动隐藏和始终隐藏区域，并通过悬停、点击空白处、滚动、滑动或快捷键重新显示。软件提供键盘搜索，可直接定位菜单栏项目，还能根据电池电量、前台应用、网络、VPN、WiFi、蓝牙设备、外接显示器、专注模式、音频输出、摄像头麦克风状态、时间计划、位置或脚本结果自动触发展示规则。用户可以按显示器、Space或专注模式切换配置文件，使用拖放方式调整图标顺序与分组，并自定义菜单栏的颜色、渐变、阴影、边框、形状和刘海屏布局。Thaw支持Zen模式、独立Thaw Bar、Raycast及多种自动化工具，提供20种语言，无账号、无追踪、无分析，也不收取购买费或订阅费，采用GPL-3.0协议开放源代码。",
-    "title": "Thaw 3.0.0",
+    "title": "Thaw 3.0.1",
     "summary_en": "Thaw is an open-source menu bar management tool for modern macOS that helps users organize, hide, and quickly access menu bar icons. It supports dividing items into visible, auto-hide, and always-hidden areas, and allows them to be redisplayed by hovering, clicking on empty space, scrolling, swiping, or using keyboard shortcuts. The software provides keyboard search, allowing you to directly locate menu bar items. It can also automatically trigger display rules based on battery level, foreground applications, network, VPN, Wi-Fi, Bluetooth devices, external displays, focus mode, audio output, camera and microphone status, scheduled times, location, or script results. Users can switch profiles by display, Space, or Focus mode, adjust icon order and grouping with drag-and-drop, and customize the menu bar's color, gradient, shadow, border, shape, and notch layout. Thaw supports Zen mode, a standalone Thaw Bar, Raycast, and various automation tools. It is available in 20 languages, requires no account, tracking, or analytics, and charges no purchase or subscription fees. It is licensed under GPL-3. 0 Protocol open source.",
-    "tagline_en": "Open-source menu bar management software"
+    "tagline_en": "Open-source menu bar management software",
+    "rev": 1
   },
   "https://macked.app/recordly-screen-recordings-mac.html": {
     "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
@@ -5810,11 +5819,12 @@
     "tagline_en": "Open-source intelligent screen recording tool"
   },
   "https://macked.app/pairpods-bluetooth-audio-sharing-mac.html": {
-    "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
     "summary": "PairPods 是一款免费开源的 macOS 音频共享工具，用户只需点击一下即可在多个蓝牙设备之间同步播放音频内容。无论使用 AirPods、三星 Galaxy Buds、索尼耳机还是任意蓝牙扬声器，PairPods 都能完美兼容并连接它们。软件支持同时向两个或更多设备分享电影音乐等音频，通过每个设备的独立开关选择参与分享的设备，允许单独调节各设备音量大小，并在设备临时断开时自动重新连接。在菜单栏中可以一览每个设备的采样率和电池电量，还能自由选择主时钟设备来优化同步效果，避免不同采样率导致的音调偏移问题。PairPods 操作流程简单，只需三步即可快速上手，首先在 macOS 蓝牙设置中连接设备，然后自定义主设备和音量，最后开启分享开关即可享受多设备同步播放。",
-    "title": "PairPods 0.8.0",
+    "title": "PairPods 0.8.1",
     "summary_en": "PairPods is a free, open-source audio-sharing tool for macOS that allows users to synchronize audio playback across multiple Bluetooth devices with just one click. Whether you're using AirPods, Samsung Galaxy Buds, Sony headphones, or any Bluetooth speaker, PairPods is fully compatible and can connect to them seamlessly. The software supports simultaneous sharing of audio content such as movies and music with two or more devices. Users can select the devices to participate in the sharing through independent switches on each device, allowing for individual volume adjustment on each device. Additionally, it automatically reconnects when a device is temporarily disconnected. In the menu bar, you can view the sample rate and battery level of each device. You can also freely select the master clock device to optimize synchronization and avoid pitch shift issues caused by different sample rates. PairPods is easy to use, with just three steps to get started quickly. First, connect the devices in the macOS Bluetooth settings, then customize the master device and volume, and finally turn on the sharing switch to enjoy synchronized playback across multiple devices.",
-    "tagline_en": "macOS Bluetooth Headset Sharing Playback Tool"
+    "tagline_en": "macOS Bluetooth Headset Sharing Playback Tool",
+    "rev": 1
   },
   "https://macked.app/pastebot-3-mac-crack.html": {
     "pubDate": "Sat, 12 Dec 2026 13:44:05 +0000",
@@ -6081,5 +6091,89 @@
     "title": "Snippety 11.8.157",
     "summary_en": "Snippety is a text expansion and snippet management tool for macOS and the Apple multi-device ecosystem. It allows you to centrally store frequently used email replies, document paragraphs, code snippets, development scripts, marketing materials, and work templates, and quickly insert them into any text field through keyword shortcuts, searches, or a dedicated keyboard. The software offers over twenty intelligent placeholders that can be used in templates to insert dates, times, clipboard content, random values, optional items, multiple-choice content, text variables, snippet references, file content, and scripts. It also allows the same variable to be reused in multiple locations. Conditional blocks can dynamically display or hide content based on input results, making them suitable for creating structured templates such as work orders, medical records, and customer service responses. The built-in AI assistant can perform generation, rewriting, and processing tasks using selected text or clipboard content. It also supports custom or self-hosted services compatible with the OpenAI interface. Snippets can be synced between Mac, iPhone, and iPad via iCloud, and read-only or editing permissions can be set through Apple's native collaboration mechanism.",
     "tagline_en": "Mac Text Snippet Manager"
+  },
+  "https://macked.app/soundlane-mac-crack.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Soundlane 是一款面向 macOS 的菜单栏音频路由工具，可将不同应用的声音分别发送到 Mac 内置扬声器、AirPods、蓝牙耳机、USB 音频设备或显示器扬声器。用户只需打开菜单栏面板，将应用拖到目标输出设备，即可独立调整应用音量或静音，并让 Soundlane 记住每个应用的输出选择与音量，重启后仍可沿用。软件提供场景功能，可保存应用路由、静音状态及各输出音量，通过点击或键盘快捷键快速切换工作、专注、观影等设置。Call Mode 会在会议应用或浏览器使用麦克风时自动识别通话，将通话留在指定设备并降低其他应用音量，通话结束后恢复。AirPods 断连时，相关应用会暂时回到 Mac 输出，重新连接后自动返回；输出保护功能还能应对 macOS 自动切换设备。",
+    "title": "Soundlane 1.1.0",
+    "summary_en": "Soundlane is a menu bar audio routing tool for macOS that can send the audio from different applications to the Mac's built-in speakers, AirPods, Bluetooth headphones, USB audio devices, or monitor speakers. Users simply open the menu bar panel and drag the app to the desired output device to independently adjust the app's volume or mute it. Soundlane remembers the output selection and volume for each app, and these settings persist even after a restart. The software provides a scene feature that can save application routing, mute status, and individual output volumes, allowing for quick switching between settings such as Work, Focus, and Movie Watching via clicks or keyboard shortcuts. Call Mode automatically detects calls when a meeting app or browser uses the microphone, keeps the call on the designated device, and lowers the volume of other apps. It restores the original settings after the call ends. When the AirPods are disconnected, the relevant apps will temporarily switch back to Mac output and automatically return when reconnected. The output protection feature can also handle automatic device switching in macOS.",
+    "tagline_en": "Mac App Audio Routing"
+  },
+  "https://macked.app/rotato-mac-crack.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Rotato 是一款适用于 macOS 11 及以上版本的三维设备样机制作工具，可将应用截图、网页设计和屏幕录制放入手机、笔记本电脑等设备的屏幕中，生成静态展示图或三维动画视频。软件内置 30 多款三维设备模型和丰富的场景模板，支持拖放导入 50 多种图片与视频格式，也可通过 Figma 插件导入设计稿，没有三维制作经验也能完成样机。制作时可调整设备配色、朝向、背景、阴影和三维反射，使用虚拟相机控制镜头效果，还能改变笔记本屏幕的开合角度。Rotato 提供透明效果、音频支持、演示模式和 iPhone 屏幕镜像，最高支持 8K 分辨率输出。Mac 版可离线使用，适合在处理尚未公开的界面设计时制作客户提案、作品集、App Store 截图与预览视频，也可用于产品发布和社交媒体展示。 Rotato 是面向应用和网页设计展示的 macOS 三维设备样机工具。",
+    "title": "Rotato 163",
+    "summary_en": "Rotato is a 3D device mockup tool for macOS 11 and later. It places app screenshots, web designs, and screen recordings into the screens of devices such as phones and laptops to generate static display images or 3D animated videos. The software comes with over 30 built-in 3D device models and a wide range of scene templates. It supports drag-and-drop import of more than 50 image and video formats, and designs can also be imported via the Figma plugin. This allows users to create prototypes even without prior 3D production experience. During production, you can adjust the device's color scheme, orientation, background, shadows, and 3D reflections, use a virtual camera to control the shot effect, and even change the opening and closing angle of the laptop screen. Rotato offers transparency effects, audio support, presentation mode, and iPhone screen mirroring, with support for up to 8K resolution output. The Mac version can be used offline, making it ideal for creating client proposals, portfolios, App Store screenshots, and preview videos when working on unreleased interface designs. It can also be used for product launches and social media showcases. Rotato is a macOS 3D device mockup tool for showcasing app and web designs.",
+    "tagline_en": "Create a 3D animated presentation video for iPhone"
+  },
+  "https://macked.app/hotshot-mac-crack.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "HotShot 是一款适用于 macOS 的屏幕截图与录屏工具，通过菜单栏或全局快捷键即可捕捉整个屏幕、单个窗口、选定区域和网页，也能录制屏幕或指定窗口。截图后可添加箭头、形状、文字、便笺和编号步骤，并借助像素放大镜与逐像素裁剪工具精细调整；组合功能则可为图片设置背景、标题、留白、圆角和阴影，再导出、复制或拖拽使用。录屏支持裁剪画面、剪去中间片段、添加跟随指针的缩放，以及合成摄像头、麦克风和系统音频。网页截图可捕捉完整页面并按多种设备宽度排版，也可通过浏览器扩展保留登录与滚动状态。HotShot 还提供冻结悬停状态、隐藏桌面元素、保存并重新编辑项目，以及将文件发布到用户自己的 iCloud Drive、Dropbox、Google Drive 或 OneDrive 并生成分享链接等功能。软件需要 macOS 15 或更新版本及屏幕录制权限。",
+    "title": "HotShot 2.2.4",
+    "summary_en": "HotShot is a screenshot and screen recording tool for macOS that allows you to capture the entire screen, a single window, a selected area, or a web page via the menu bar or global hotkeys. It can also record the screen or a specific window. After taking a screenshot, you can add arrows, shapes, text, notes, and numbered steps, and make fine adjustments using the pixel magnifier and pixel-level cropping tools. The combination feature allows you to set the background, title, padding, rounded corners, and shadow for an image, and then export, copy, or drag and drop it for use. Screen recording supports cropping the image, trimming out middle segments, adding zoom that follows the cursor, and combining camera, microphone, and system audio. Webpage screenshots can capture entire pages and format them for various device widths. They can also retain login and scrolling states through browser extensions. HotShot also offers features such as freezing hover states, hiding desktop elements, saving and re-editing projects, and publishing files to the user's own iCloud Drive, Dropbox, Google Drive, or OneDrive, and generating shareable links. The software requires macOS 15 or later and screen recording permission.",
+    "tagline_en": "Screen Recording and Screenshot Software for Mac"
+  },
+  "https://macked.app/focustext-mac-crack.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "FocusText 是一款适用于 macOS 的文本放大与编辑工具。在信息、邮件等应用的文本框中开始输入时，它会在输入框旁打开更大的编辑窗口，保留刚敲下的第一个字符，同时让原应用留在前台。窗口支持撤销、拼写检查、文本选择和方向键移动光标。按回车只将改动写回原处，保留周围文字的格式。按 Esc 可原样关闭输入框，并通过菜单找回上一次草稿。切换应用后再返回，草稿和光标位置也会恢复。在 TextEdit 等文档编辑器中，FocusText 按当前段落载入内容，也可切换到居中的 65 字符宽编辑栏，将背景模糊并调暗。选中网页或消息里的文字后，可以用快捷键打开只读放大视图并复制。自动弹出可由开始输入、输入框获得焦点或选中文字触发，也可设为仅用快捷键打开，并对终端和代码编辑器停用自动弹出。软件需要 macOS 14 或更高版本及辅助功能权限，提供十一种语言。",
+    "title": "FocusText 1.1.4",
+    "summary_en": "FocusText is a text magnification and editing tool for macOS. When you start typing in the text box of apps such as Messages and Mail, it opens a larger editing window next to the input box, retaining the first character you just typed while keeping the original app in the foreground. The window supports undo, spell check, text selection, and cursor movement with the arrow keys. Pressing Enter only writes the changes back to their original location, preserving the formatting of the surrounding text. Press Esc to close the input box as is and retrieve the last draft from the menu. When you switch applications and then return, the draft and cursor position will also be restored. In document editors such as TextEdit, FocusText loads content based on the current paragraph. You can also switch to a centered 65-character-wide editing bar, blurring and dimming the background. After selecting text on a web page or in a message, you can use a shortcut to open a read-only magnified view and copy it. The auto-popup can be triggered by starting to type, by the input field gaining focus, or by selecting text. It can also be set to open only with a shortcut key, and the auto-popup can be disabled for the terminal and code editor. The software requires macOS 14 or later and Accessibility permission, and is available in eleven languages.",
+    "tagline_en": "Edit window next to the Mac input box"
+  },
+  "https://macked.app/typecorrect-mac-crack.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "TypeCorrect 是一款专为多语言输入设计的 macOS 菜单栏工具。用错键盘布局时，快速连按两次左侧或右侧 Shift，即可在原位置转换光标前的单词，并切换到对应的输入源。若已选中文本，软件会精确转换选中的部分，适用于半个单词、整句或多行内容。它读取 macOS 键盘布局表，可在系统中启用的任意两种受支持布局之间转换，并匹配 ANSI、ISO 和 JIS 键盘。默认关闭的智能切换可在按下空格时依据词典修正布局误输。默认开启的拼写纠错则在输入空格或标点后修正有明确候选词的拼写错误，两种自动修正均可在触发后立即双击 Shift 撤销。软件适用于原生 Mac 应用、浏览器和 Electron 应用，支持调整双击间隔、登录时启动及从菜单栏暂停。文本在本机处理，密码输入框会被跳过。软件兼容运行 macOS 13 或更新版本的 Apple 芯片和 Intel 芯片 Mac。",
+    "title": "TypeCorrect 1.3.4",
+    "summary_en": "TypeCorrect is a macOS menu bar tool designed specifically for multilingual input. When using the wrong keyboard layout, quickly double-tap the left or right Shift key to convert the word before the cursor in its original position and switch to the corresponding input source. If text is selected, the software will accurately convert the selected portion, whether it's half a word, a full sentence, or multiple lines of content. It reads the macOS keyboard layout table, switches between any two supported layouts enabled in the system, and matches ANSI, ISO, and JIS keyboards. Smart switching, which is disabled by default, can correct layout errors based on the dictionary when the spacebar is pressed. Spell check, which is enabled by default, corrects spelling errors with clear candidate words after entering a space or punctuation mark. Both auto-corrections can be undone by double-clicking Shift immediately after they are triggered. The software is compatible with native Mac applications, browsers, and Electron applications. It supports adjusting the double-click interval, launching at login, and pausing from the menu bar. Text is processed natively, and password input fields are skipped. The software is compatible with Macs with Apple chips and Intel chips running macOS 13 or later.",
+    "tagline_en": "Mac Keyboard Layout Character Mapping"
+  },
+  "https://macked.app/highball-windows-game-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Highball 是一款面向 Apple Silicon Mac 的开源原生应用，可通过 Wine 在 macOS 14 及更新版本上运行 Windows 游戏和应用，也提供命令行工具。首次启动时，它会按需安装 Rosetta 2、下载 Wine 引擎并创建 Windows 运行环境。你可以安装 Windows 版 Steam、连接 Epic Games 和 GOG 游戏库，或直接运行已有的 Windows 程序。下载游戏前，可以在开放的兼容性数据库中查看实测帧率、各渲染器的运行结果和记录来源。数据库会区分已验证测试、社区报告和机器推测，也会标记因内核级反作弊而无法运行的游戏。Highball 可按游戏应用数据库推荐的图形设置，也支持手动切换 WineD3D、DXMT、D3DMetal 或 DXVK。",
+    "title": "Highball 0.10.31",
+    "summary_en": "Highball is an open-source, native application for Apple Silicon Macs that uses Wine to run Windows games and applications on macOS 14 and later. It also provides command-line tools. When launched for the first time, it will install Rosetta 2 as needed, download the Wine engine, and create a Windows runtime environment. You can install the Windows version of Steam, connect to the Epic Games and GOG game libraries, or directly run existing Windows programs. Before downloading a game, you can check the actual frame rate, the performance of each renderer, and the source of the records in the open compatibility database. The database distinguishes between verified tests, community reports, and machine inferences, and also flags games that cannot run due to kernel-level anti-cheat measures. Highball can follow the graphics settings recommended by the game application database and also supports manual switching between WineD3D, DXMT, D3DMetal, or DXVK.",
+    "tagline_en": "Play Windows games on Mac"
+  },
+  "https://macked.app/glance-faceid-unlock-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Glance 是一款免费开源的 macOS 人脸解锁应用，使用 Mac 内置摄像头或外接摄像头识别用户，并在锁定屏幕输入已保存的 Mac 密码，提供类似 iPhone Face ID 的便捷体验。软件要求 macOS 15 或更高版本，支持 Apple Silicon 与 Intel Mac；人脸识别和活体检测通过 Apple Vision 与 Core ML 在本机运行，摄像头画面不会保存或上传，人脸特征以加密形式保存在本地，密码则由受 Touch ID 或设备密码保护的 macOS 钥匙串密钥加密。Glance 支持录入多个人员或同一人的不同外观，可设置唤醒、锁定等触发方式，并通过可信地点、可信 Wi-Fi、活体检测强度和授权会话自动重新锁定等选项调整使用条件。界面可在 MacBook 刘海处显示动态扫描动画，也能在无刘海 Mac 上采用灵动岛风格的胶囊形界面。",
+    "title": "glance 1.3",
+    "summary_en": "Glance is a free, open-source macOS face unlock app that uses a Mac's built-in or external camera to recognize users and requires the saved Mac password to be entered on the lock screen, providing a convenient experience similar to iPhone Face ID. The software requires macOS 15 or later and supports Apple Silicon and Intel Macs; Facial recognition and liveness detection run natively with Apple Vision and Core ML. Camera images are not saved or uploaded, and facial features are stored locally in encrypted form. Passwords are encrypted with a macOS Keychain key protected by Touch ID or the device passcode. Glance supports the registration of multiple individuals or different appearances of the same person. You can set trigger modes such as wake and lock, and adjust the conditions of use through options like trusted locations, trusted Wi-Fi, liveness detection strength, and automatic re-locking of authorized sessions. The interface can display a dynamic scanning animation in the MacBook notch, or use a Dynamic Island-style capsule interface on Macs without a notch.",
+    "tagline_en": "Mac supports Face ID facial unlock"
+  },
+  "https://macked.app/search-webkit-browser-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Search 是 Office Commun 为 Mac 打造的轻量开源浏览器，使用 macOS 自带的 WebKit 引擎，支持 macOS 14 及以上版本。窗口以网页和标签栏为主，标签可放在左侧或顶部，地址输入和网页搜索共用一个输入框，并可根据本地历史补全网址。上次会话的标签在启动时恢复，网页在选中标签后才加载。最多四个网页可并排显示，拖动分隔线即可调整各页的显示宽度。浏览器内置阅读模式和视频画中画，可按网站记住手动隐藏的横幅与弹窗，并默认在网络层拦截第三方追踪器和广告请求。登录凭据存放在 macOS 钥匙串中，登录时可选用已保存的账号或通行密钥。开启 iCloud 同步后，打开的标签、固定标签、空间、书签及部分设置可在设备间端到端加密同步。macOS 15.4 及以上版本还支持从 Chrome 网上应用店安装扩展，也可加载本地未打包扩展。",
+    "title": "Search 1.0.29",
+    "summary_en": "Search is a lightweight, open-source browser developed by Office Commun for Mac. It uses the WebKit engine that comes with macOS and supports macOS 14 and later versions. The window primarily consists of web pages and a tab bar. Tabs can be placed on the left or at the top. Address input and web search share the same input box, and URLs can be auto-completed based on local history. Tabs from the last session are restored at startup, and web pages are loaded only after the tab is selected. Up to four web pages can be displayed side by side. Drag the divider to adjust the display width of each page. The browser features a built-in reading mode and picture-in-picture video. It can remember manually hidden banners and pop-ups on a per-website basis and, by default, blocks third-party trackers and ad requests at the network layer. Login credentials are stored in the macOS Keychain, and you can choose to use a saved account or passkey when logging in. After enabling iCloud sync, open tabs, pinned tabs, spaces, bookmarks, and some settings can be synced between devices with end-to-end encryption. macOS 15.4 and later versions also support installing extensions from the Chrome Web Store and loading unpacked local extensions.",
+    "tagline_en": "WebKit Lightweight Privacy Browser"
+  },
+  "https://macked.app/codenotch-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "Codenotch 是一款适用于 macOS 15 及以上版本的开源用量监控工具，把 Claude Code、Cursor、Codex、Antigravity 和 GitHub Copilot 等编程助手的额度集中显示在屏幕边缘。每个服务用独立圆环呈现已用比例，悬停可查看不同额度周期、重置日期或剩余时间。支持的会话正在运行时，圆环内会显示旋转弧线，等待用户操作时则会以琥珀色脉冲提示。任务结束或需要回应时，边栏可短暂展开并播放提示音，点击即可将对应应用切到前台。Claude Code 和 Codex 的多个账号可以分别显示额度和会话状态，菜单栏也能展示所选服务的五小时额度及重置倒计时。边栏可放在屏幕任一侧，支持调整大小、拖动定位和悬停展开，放在带刘海的 Mac 屏幕顶部时会贴合刘海轮廓。",
+    "title": "Codenotch 1.29.0",
+    "summary_en": "Codenotch is an open-source usage monitoring tool for macOS 15 and later that centrally displays the usage limits of programming assistants such as Claude Code, Cursor, Codex, Antigravity, and GitHub Copilot along the edge of the screen. Each service displays its usage percentage in a separate ring. Hover over the ring to view different usage periods, reset dates, or remaining time. When a supported session is running, a rotating arc will be displayed inside the ring, and an amber pulse will indicate when the session is waiting for user input. When a task is completed or a response is required, the sidebar can briefly expand and play an alert sound. Clicking it will bring the corresponding application to the foreground. Multiple accounts for Claude Code and Codex can display their respective quotas and session statuses. The menu bar can also show the five-hour quota for the selected service and the reset countdown. The sidebar can be placed on either side of the screen and supports resizing, dragging to reposition, and expanding on hover. When placed at the top of a Mac screen with a notch, it will align with the notch's contour.",
+    "tagline_en": "View Programming Assistant usage at the edge of the screen"
+  },
+  "https://macked.app/system-data-unpacked-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "System Data Unpacked 是一款面向 macOS 14 及以上版本的系统数据分析与磁盘空间管理工具，可在独立窗口或菜单栏中使用。它把 macOS 储存空间里笼统归入「系统数据」的内容拆成可查看的条目，按实际磁盘占用列出 Xcode 构建产物、模拟器运行时、Docker 资源、本地快照、应用缓存、设备备份和本地 AI 模型。每个条目会标明是否可自动重建、是否需要复核或是否需要手动处理，还能展开查看占用最大的五项。清理前可按名称、类别或闲置时间筛选，设定希望腾出的空间，或批量勾选条目。确认界面会逐项显示将要执行的命令和清理后的恢复方式，需复核的项目会移入废纸篓。部分长期闲置的构建目录、依赖和归档还可通过原地压缩缩减占用。扫描与清理记录保存在本机，便于追踪哪些项目持续增长、哪些内容清理后又占回空间。软件也支持低空间提醒、按开发项目汇总占用，以及通过快捷指令和命令行读取扫描结果。",
+    "title": "System Data Unpacked 1.15.3",
+    "summary_en": "System Data Unpacked is a system data analysis and disk space management tool for macOS 14 and later, which can be used in a separate window or in the menu bar. It breaks down the content in macOS storage space that is generally categorized as \"System Data\" into viewable items and lists Xcode build products, simulator runtimes, Docker resources, local snapshots, app caches, device backups, and local AI models according to their actual disk usage. Each item indicates whether it can be automatically rebuilt, whether it needs to be reviewed, or whether it needs to be processed manually. You can also expand it to view the five items that take up the most space. Before cleaning, you can filter by name, category, or idle time, set the amount of space you want to free up, or select items in bulk. The confirmation interface will display the commands to be executed and the recovery methods after cleanup item by item. Items that require review will be moved to the Trash. Some build directories, dependencies, and archives that have been idle for a long time can also be compressed in place to reduce their footprint. Scan and cleanup records are stored locally, making it easy to track which projects are growing continuously and which items reclaim space after being cleaned up. The software also supports low space alerts, aggregating usage by development project, and reading scan results via shortcuts and command lines.",
+    "tagline_en": "macOS System Data Cleanup"
+  },
+  "https://macked.app/ecopaste.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "EcoPaste是一款利用Tauri构建的开源跨平台剪切板管理工具，它设计精巧，资源占用少，能够兼容多种平台。这款应用在后台运行，可以通过自定义快捷键快速唤醒，帮助用户节省时间并提升工作效率。它将所有剪切板内容本地化存储，保护了用户的数据隐私和安全。EcoPaste支持多种类型的剪切板内容，包括纯文本、富文本、HTML、图片和文件，并能根据内容类型自动分组，使管理更为高效。EcoPaste还有收藏功能，方便用户快速访问和管理重要信息；内置的搜索功能可以轻松找到剪切板上的任何内容。特别的是，它的图片识别功能支持OCR，能识别文本和二维码。EcoPaste还提供了丰富的右键菜单和自定义选项，以增强用户操作的便利性并满足个性化需求。软件还支持自动和手动检查更新，确保用户总能使用最新版。EcoPaste还有更多有趣的功能等待用户去发掘。",
+    "title": "EcoPaste 2.0.0",
+    "summary_en": "EcoPaste is an open-source, cross-platform clipboard management tool built with Tauri. It is elegantly designed, uses minimal resources, and is compatible with multiple platforms. This application runs in the background and can be quickly activated using custom hotkeys, helping users save time and improve work efficiency. It stores all clipboard content locally, protecting users' data privacy and security. EcoPaste supports various types of clipboard content, including plain text, rich text, HTML, images, and files, and can automatically group them based on content type, making management more efficient. EcoPaste also has a favorites feature that allows users to quickly access and manage important information. The built-in search function makes it easy to find anything on the clipboard. Notably, its image recognition feature supports OCR and can recognize text and QR codes. EcoPaste also offers a wide range of right-click menus and customization options to enhance user-friendliness and meet individual needs. The software also supports automatic and manual checks for updates, ensuring that users always have access to the latest version. EcoPaste has many more interesting features waiting for users to discover.",
+    "tagline_en": "Open-source clipboard management tool"
+  },
+  "https://macked.app/openquack-ai-whisper-mac.html": {
+    "pubDate": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "summary": "OpenQuack 是一款面向 macOS 的本地语音听写菜单栏工具，通过快捷键即可开始录音，再次按下后把转写文本直接输入到当前光标位置，适合写邮件、记录想法、编写文档、聊天回复和轻量语音编程等场景。它基于 WhisperKit 在 Apple Silicon 上运行语音识别，录音、转写、可选润色都在本机完成，不需要账号、云端 API 或联网环境，也不上传音频、文本与遥测数据。软件支持多语言自动识别，覆盖英语、中文、日语、韩语、西班牙语、法语、德语等常用语言，并提供智能大小写、句末标点、口头填充词清理、自定义词典、静音后自动停止、登录启动、任意应用自动粘贴等实用能力。OpenQuack 体积轻巧，空闲资源占用低，长录音采用流式转写以减少等待时间，代码以 MIT 协议开源，适合重视隐私、离线可用性和可审计性的用户。",
+    "title": "OpenQuack 2.0.0-alpha.23",
+    "summary_en": "OpenQuack is a native voice dictation menu bar tool for macOS. You can start recording with a shortcut key, and when you press it again, the transcribed text is directly entered at the current cursor position. It is suitable for scenarios such as writing emails, recording ideas, writing documents, replying to chats, and lightweight voice programming. It runs speech recognition on Apple Silicon based on WhisperKit. Recording, transcription, and optional refinement are all done natively, without the need for an account, cloud API, or internet connection. No audio, text, or telemetry data are uploaded. The software supports automatic multilingual recognition, covering common languages such as English, Chinese, Japanese, Korean, Spanish, French, and German, and provides practical features such as intelligent capitalization, end-of-sentence punctuation, removal of filler words, custom dictionaries, automatic stopping after muting, login activation, and automatic pasting in any application. OpenQuack is lightweight, consumes minimal idle resources, and uses streaming transcription for long recordings to reduce waiting time. Its code is open-source under the MIT license, making it suitable for users who value privacy, offline availability, and auditability.",
+    "tagline_en": "Mac Offline AI Voice Dictation Tool"
   }
 }
