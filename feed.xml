@@ -5,7 +5,7 @@
 <link>https://macked.app/</link>
 <description>MacKed 最新发布 (unofficial scraped feed)</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 11:01:36 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:53:14 +0000</lastBuildDate>
 <generator>macked_rss.py</generator>
 <item>
 <title>macOS Golden Gate 27</title>
@@ -75,7 +75,7 @@
 <link>https://macked.app/oleafly-mac.html</link>
 <guid isPermaLink="true">https://macked.app/oleafly-mac.html</guid>
 <pubDate>Thu, 17 Dec 2026 10:22:26 +0000</pubDate>
-<description><![CDATA[<img src="https://pic.macked.app/static/50629e91b271ee37d770e38ae48945e1-1797493088.webp" /><p><b>Open-Source Scientific Paper Writing Workbench</b></p>]]></description>
+<description><![CDATA[<img src="https://pic.macked.app/static/50629e91b271ee37d770e38ae48945e1-1797493088.webp" /><p><b>Open-Source Scientific Paper Writing Workbench</b></p><p>Oleafly is an open-source writing workbench for researchers and academic teams. It is available in macOS versions for both Apple and Intel chips and also supports collaboration on Windows, Linux, and browsers. It natively compiles LaTeX, Typst, and Markdown, supports bidirectional navigation between source code and PDF, citation and command completion, real-time error diagnostics, and local spell and grammar checks, making it ideal for writing papers, theses, and academic reports. Each project is an independent Git repository. After successful compilation, a snapshot is automatically saved to facilitate comparison and restoration of historical versions. Teams can collaboratively edit, annotate, and review in real time via a self-hosted server, and offline changes can be merged once reconnected to the network. The software integrates Zotero and BibTeX, allows for in-editor searches of academic indexes such as arXiv and PubMed, and provides over 1,700 templates and pre-submission checks to help identify broken citations, missing images, font embedding issues, and content that might reveal author identities.</p>]]></description>
 </item>
 <item>
 <title>TreeMap 5.2.0</title>

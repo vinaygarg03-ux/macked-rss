@@ -6233,9 +6233,10 @@
   },
   "https://macked.app/oleafly-mac.html": {
     "pubDate": "Thu, 17 Dec 2026 10:22:26 +0000",
-    "summary": null,
+    "summary": "Oleafly 是一款面向科研人员和学术团队的开源写作工作台，提供适用于 Apple 芯片和 Intel 芯片的 macOS 版本，也支持 Windows、Linux 和浏览器协作。它可在本机编译 LaTeX、Typst 和 Markdown，支持源码与 PDF 双向跳转、引文和命令补全、实时错误诊断及本地拼写语法检查，适合撰写论文、学位论文和学术报告。每个项目都是独立的 Git 仓库，成功编译后自动保存快照，方便比较和恢复历史版本。团队可通过自托管服务器实时共同编辑、批注和审阅，离线修改也能在重新联网后合并。软件集成 Zotero 和 BibTeX，可在编辑器内检索 arXiv、PubMed 等学术索引，并提供 1700 多套模板和投稿预检，帮助发现失效引用、缺失图片、字体嵌入问题和可能暴露作者身份的内容。",
     "title": "Oleafly 0.4.15",
-    "tagline_en": "Open-Source Scientific Paper Writing Workbench"
+    "tagline_en": "Open-Source Scientific Paper Writing Workbench",
+    "summary_en": "Oleafly is an open-source writing workbench for researchers and academic teams. It is available in macOS versions for both Apple and Intel chips and also supports collaboration on Windows, Linux, and browsers. It natively compiles LaTeX, Typst, and Markdown, supports bidirectional navigation between source code and PDF, citation and command completion, real-time error diagnostics, and local spell and grammar checks, making it ideal for writing papers, theses, and academic reports. Each project is an independent Git repository. After successful compilation, a snapshot is automatically saved to facilitate comparison and restoration of historical versions. Teams can collaboratively edit, annotate, and review in real time via a self-hosted server, and offline changes can be merged once reconnected to the network. The software integrates Zotero and BibTeX, allows for in-editor searches of academic indexes such as arXiv and PubMed, and provides over 1,700 templates and pre-submission checks to help identify broken citations, missing images, font embedding issues, and content that might reveal author identities."
   },
   "https://macked.app/treemap-disk-visualizer-mac.html": {
     "pubDate": "Thu, 17 Dec 2026 10:22:26 +0000",
