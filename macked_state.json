@@ -318,19 +318,20 @@
     "title": "CodeSucker 0.6.0"
   },
   "https://macked.app/strokemouse-mac.html": {
-    "pubDate": "Mon, 19 Oct 2026 10:35:01 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "StrokeMouse 是一款面向 macOS 14 Sonoma 及更高版本的开源鼠标与触控板手势自定义工具，可通过按住右键、中键或侧键绘制自由轨迹，也能按住单个 Fn、Control、Option、Shift 或 Command 修饰键移动指针完成触控板绘制，并实验性支持内置触控板上的三至五指轻触、双击、四向滑动及二至五指缩放与旋转。软件采用轨迹重采样、归一化、有限旋转和转折结构门控进行识别，匹配后可执行快捷键、启动应用、打开 URL、控制媒体、管理窗口以及运行 Shell 或 AppleScript。每条手势均可设置独立触发方式、目标应用和作用范围，并能锁定前台应用、指针所属应用或精确窗口。手势库提供搜索、筛选、排序、批量启停、删除及 JSON 导入导出，重复配置可选择跳过或强制导入。",
     "summary_en": "StrokeMouse is an open-source mouse and trackpad gesture customization tool for macOS 14 Sonoma and higher that draws free tracks by holding down the right, middle, or side keys, moves the pointer while holding down a single Fn, Control, Option, Shift, or Command modifier key to complete trackpad drawing, and experimentally supports three-to-five finger touch, double click, four-way swipe, and two-to-five finger zoom and rotation on the built-in trackpad. The software uses trajectory resampling, normalization, limited rotation, and turn structure gating to identify, match, and execute shortcuts, launch apps, open URLs, control media, manage windows, and run Shell or AppleScript. Each gesture can set a separate triggering method, target application, and scope, and can lock the foreground application, the application to which the pointer belongs, or the precise window. The gesture library provides search, filtering, sorting, batch start-stop, deletion, and JSON import and export. Duplicate configurations can be selected to skip or force import.",
     "tagline_en": "macOS Open Source Mouse Gesture Software",
-    "title": "StrokeMouse 0.0.41"
+    "title": "StrokeMouse 0.0.43",
+    "rev": 1
   },
   "https://macked.app/macpacker-mac.html": {
-    "pubDate": "Fri, 11 Dec 2026 04:30:05 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "MacPacker 是一款原生 macOS 归档管理工具，采用开源方式开发，可作为 Mac 上的 7-Zip 替代选择。它支持读取和解压超过 40 种归档、磁盘映像及压缩格式，包括 ZIP、RAR、7z、TAR、DMG、ISO 和多种复合压缩包。用户可以像浏览文件夹一样查看压缩包内容，无需先完整解压，也能深入访问嵌套归档，通过系统预览器查看文件，并将需要的文件拖放到目标位置，避免为少量内容解压整个大型归档。软件支持直接修改并重新保存 ZIP 归档，也可打开受密码保护及加密的归档。借助 Quick Look 与 Finder 扩展，用户能够按空格预览归档内容，或通过右键菜单解压到当前位置及指定文件夹。界面提供面包屑导航、可排序列表和接近 Finder 的键盘操作，并通过文件特征而非仅凭扩展名识别格式。",
     "summary_en": "MacPacker is a native macOS archive management tool developed as open-source software and serves as an alternative to 7-Zip on Mac. It supports reading and extracting over 40 archive, disk image, and compression formats, including ZIP, RAR, 7z, TAR, DMG, ISO, and various compound archives. Users can view the contents of compressed archives just like browsing folders, without needing to fully extract them first. They can also access nested archives, view files through the system's built-in previewer, and drag and drop the files they need to the desired location, avoiding the need to extract an entire large archive for just a small amount of content. The software supports directly modifying and re-saving ZIP archives, and can also open password-protected and encrypted archives. With Quick Look and Finder extensions, users can preview archived content by pressing the spacebar or extract it to the current location and a specified folder via the right-click menu. The interface offers breadcrumb navigation, sortable lists, and keyboard shortcuts similar to Finder, and identifies file formats based on their characteristics rather than just their extensions.",
     "tagline_en": "QuickLook Browse and Extract Tool for macOS Compressed Packages",
-    "title": "MacPacker 1.4.0",
-    "rev": 2
+    "title": "MacPacker 1.5.0",
+    "rev": 3
   },
   "https://macked.app/cherry-studio.html": {
     "pubDate": "Sat, 26 Dec 2026 13:03:33 +0000",
@@ -635,12 +636,12 @@
     "rev": 10
   },
   "https://macked.app/telunkey-mac-crack.html": {
-    "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "TelunKey 是一款采用 Swift 开发的原生 macOS 键盘窗口切换工具，面向频繁在多个应用、窗口与桌面之间切换的工作场景，将应用激活和目标窗口选择整合到一轮按键操作中。软件支持左侧与右侧 Command、左侧与右侧 Option 独立触发，也可使用 Space 触发，方便按照个人习惯配置操作方式。触发后直接展示可操作目标，并将窗口按键盘布局映射到键位区域，用户通过按键即可确认目标，减少反复切换应用与鼠标查找窗口的操作，尤其适合 Chrome 多窗口浏览及大量窗口并行工作的场景。TelunKey 注重低延迟响应与轻量后台运行，通过按需更新窗口信息和轻量缓存减少重复计算与无效唤醒。核心数据保留在本机，默认不进行行为分析，也不依赖云端服务。软件最低支持 macOS 14.0 Sonoma，可通过 Homebrew 安装与更新，也支持应用内检查更新；",
     "summary_en": "TelunKey is a native macOS keyboard window switching tool developed with Swift that integrates application activation and target window selection into a single keystroke operation for work scenarios that frequently switch between multiple applications, windows, and desktops. The software supports independent triggering of left and right Command and left and right Option, and can also be triggered using Space, which is convenient to configure the operation according to personal habits. After triggering, the actionable target is directly displayed, and the window keyboard layout is mapped to the key position area. The user can confirm the target by pressing the key, reducing the repeated switching between the application and the mouse to find the window. Especially suitable for Chrome multi-window browsing and the scene where a large number of windows work in parallel. TelunKey focuses on low latency response and lightweight background operation, reducing double counting and invalid wake-up by updating window information on demand and lightweight cache. Core data remains on-premises, with no behavioral analysis by default, and no reliance on cloud services. The software supports at least macOS 14.0 Sonoma, which can be installed and updated through Homebrew, and in-app check for updates;",
     "tagline_en": "Mac Window Switcher",
-    "title": "TelunKey 2.2.18",
-    "rev": 10
+    "title": "TelunKey 2.2.19",
+    "rev": 11
   },
   "https://macked.app/peakhour-internet-monitor-mac-crack.html": {
     "pubDate": "Sun, 22 Nov 2026 15:42:32 +0000",
@@ -718,12 +719,12 @@
     "rev": 6
   },
   "https://macked.app/wailbrew-homebrew.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "WailBrew是一款为macOS设计的简约美观的Homebrew包管理图形界面（GUI），使得命令行工具的使用变得直观且现代化。用户可以通过简单的几次点击轻松安装、更新和卸载软件包，无需记忆复杂的命令或处理终端语法。WailBrew构建在Homebrew的可靠基础上，提供安全的操作流程和全面的错误处理，确保包管理的顺利进行。它支持实时筛选和详细信息搜索，帮助用户管理成千上万的公式和cask应用。WailBrew不仅适合喜欢图形界面的普通用户，也为开发者提供通过Homebrew命令行安装的方式，展现了其实用性和灵活性。WailBrew让Homebrew的强大功能通过美丽的界面，变得更加简单易用。 WailBrew 是一个极简且美观的 Homebrew 软件包管理图形用户界面（GUI），为 macOS 用户提供了直观现代的操作体验，让命令行工具的强大功能触手可及。",
     "summary_en": "WailBrew is a sleek and minimalist Homebrew package management graphical user interface (GUI) designed for macOS, making the use of command-line tools intuitive and modern. Users can easily install, update, and uninstall software packages with just a few simple clicks, without having to memorize complex commands or deal with terminal syntax. Built on the solid foundation of Homebrew, WailBrew offers a secure operation process and comprehensive error handling to ensure smooth package management. It supports real-time filtering and detailed information searches, helping users manage thousands of formulas and cask applications. WailBrew is not only suitable for ordinary users who prefer graphical interfaces, but also provides developers with a way to install via the Homebrew command line, demonstrating its practicality and flexibility. WailBrew makes Homebrew's powerful features even easier to use through a beautiful interface. WailBrew is a minimalist and visually appealing graphical user interface (GUI) for Homebrew package management. It offers macOS users an intuitive and modern operating experience, making the powerful capabilities of command-line tools easily accessible.",
     "tagline_en": "Homebrew Graphical Interface Management Tool",
-    "title": "WailBrew 1.0.1",
-    "rev": 9
+    "title": "WailBrew 1.0.2",
+    "rev": 10
   },
   "https://macked.app/motrixnext-mac.html": {
     "pubDate": "Fri, 18 Dec 2026 08:50:18 +0000",
@@ -1277,12 +1278,12 @@
     "rev": 1
   },
   "https://macked.app/orbitring-mac-crack.html": {
-    "pubDate": "Thu, 17 Dec 2026 10:22:26 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "OrbitRing是一款简单直观的macOS应用启动器，独特的圆形设计为用户提供快速访问应用程序的方式，从而显著提升工作效率。OrbitRing以其流畅轻巧的特性，将应用程序围绕鼠标排列，提供自然顺畅的操作体验。它具备快捷高效的特点，用户可以轻松访问所需应用，且拥有多种个性化选项，以完美适应用户的使用习惯。OrbitRing在资源使用上非常轻量，能够与macOS无缝集成，为提升用户的生产力提供了理想的工具。 OrbitRing 是一款简单直观的 macOS 应用启动器，采用独特的圆形设计，实现快速访问应用程序，显著提升用户的工作效率。其独特的环形布局围绕鼠标提供应用程序的快速访问，为用户带来流畅而自然的启动体验。 轻松高效 : 采用围绕鼠标的圆形布局，用户可以轻松访问所需应用，实现快速启动和操作。",
     "summary_en": "OrbitRing is a simple and intuitive macOS app launcher with a unique circular design that provides users with a quick way to access the app, significantly improving productivity. With its sleek and lightweight features, OrbitRing arranges apps around the mouse for a natural and smooth experience. It's fast and efficient, gives users easy access to the apps they need, and has a variety of personalization options to perfectly fit their usage habits. OrbitRing is lightweight in resource usage and integrates seamlessly with macOS, providing the ideal tool to increase user productivity. OrbitRing is a simple and intuitive macOS app launcher with a unique circular design that enables fast access to apps and significantly improves user productivity. Its unique ring layout provides quick access to the app around the mouse, giving users a smooth and natural launch experience. Easy and efficient: With a circular layout around the mouse, users can easily access the apps they need for quick launches and actions.",
     "tagline_en": "Ring Launcher App Quick Toggle Tool",
-    "title": "OrbitRing 1.7.3",
-    "rev": 3
+    "title": "OrbitRing 1.7.4",
+    "rev": 4
   },
   "https://macked.app/guitar-wiz-chords-tuner-mac-crack.html": {
     "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
@@ -1591,12 +1592,12 @@
     "rev": 1
   },
   "https://macked.app/vitals-mac-crack.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Vitals 是一款面向 macOS 的系统资源监控工具，可作为日常使用中的活动监视器替代方案，将应用及其辅助进程合并统计，直观呈现每个应用的 CPU、内存、能耗、磁盘和网络占用，帮助定位卡顿、发热与电量消耗的来源。软件支持自定义菜单栏读数与图表，保存最长一年的本地历史记录，并在应用持续高负载、内存增长或磁盘与网络活动异常时发送通知。针对开发场景，Vitals 按项目整理开发服务器及端口，标记闲置服务，展示 Docker 容器资源用量，追踪编程智能体会话及其启动的子进程，同时提供 AI 方案剩余额度、重置时间与令牌用量信息。内置 MCP 服务和命令行工具，可供 Claude、Codex、Cursor 或脚本查询系统状态。它还整合独立应用音量、温度与风扇、电池健康、蓝牙设备电量、GPU 和神经网络引擎监控。",
     "summary_en": "Vitals is a system resource monitoring tool for macOS that can be used as an alternative to activity monitors in daily use, combining the statistics of applications and their auxiliary processes to visually present the CPU, memory, energy consumption, disk, and network occupancy of each application, helping to locate sources of stuttering, heating, and power consumption. The software supports custom menu bar readings and charts, saves local history for up to a year, and sends notifications when applications continue to experience high loads, memory growth, or disk and network activity anomalies. For development scenarios, Vitals organizes development servers and ports by project, marks idle services, displays Docker container resource usage, tracks programming agent sessions and their launched subprocesses, and provides information on AI program balance, reset time, and token usage. Built-in MCP services and command-line tools for Claude, Codex, Cursor, or script queries for system status. It also integrates independent application volume, temperature and fan, battery health, Bluetooth device power, GPU and neural network engine monitoring.",
     "tagline_en": "macOS Activity Monitor Alternative",
-    "title": "Vitals 1.19.3",
-    "rev": 15
+    "title": "Vitals 1.19.5",
+    "rev": 16
   },
   "https://macked.app/actionclip-mac-crack.html": {
     "pubDate": "Sat, 31 Oct 2026 15:15:51 +0000",
@@ -1714,12 +1715,12 @@
     "rev": 5
   },
   "https://macked.app/motrix.html": {
-    "pubDate": "Sat, 19 Dec 2026 11:19:25 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Motrix for mac版是一款全能的下载工具。支持 HTTP下载、FTP下载、BT下载下载、磁力链下载、百度网盘资源下载。Motrix 也是采用了「Aria 2」作为核心，所以下载速度、多线程等能力与其他下载工具几乎一致。",
-    "title": "Motrix 2.7.1",
+    "title": "Motrix 2.7.3",
     "summary_en": "Motrix for Mac is an all-around download tool. Support HTTP download, FTP download, BT download, magnetic link download, Baidu net disk resource download. Motrix also uses \"Aria 2\" as the core, so the download speed, multi-threading and other capabilities are almost the same as other download tools.",
     "tagline_en": "Multi-Protocol Resource Download Tool",
-    "rev": 8
+    "rev": 9
   },
   "https://macked.app/pinning-countdown-events-mac-crack.html": {
     "pubDate": "Fri, 18 Dec 2026 08:50:18 +0000",
@@ -1806,12 +1807,12 @@
     "rev": 1
   },
   "https://macked.app/typewhisper-whisper-mac.html": {
-    "pubDate": "Tue, 22 Dec 2026 09:38:17 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "TypeWhisper是一款专为macOS设计的本地语音转文本工具，专注于隐私保护和系统级集成。用户只需按下全局热键即可在任意应用程序中进行 dictation，说话后文本实时出现并快速插入，支持可配置的行为设置。TypeWhisper 1.0稳定版提供文件转录功能，用户可拖拽音频或视频文件进行批量处理，并导出带时间戳的SRT或WebVTT字幕文件。它内置多种提示动作，能够对转录文本进行自动化处理，同时支持通过本地API、CLI和插件实现更深入的工作流集成。TypeWhisper强调完全本地运行，无遥测、无订阅、无强制云依赖，语音数据始终保留在用户设备上。软件支持应用感知型配置文件，可根据不同应用或网站自动切换语言、引擎和行为设置。历史记录功能允许搜索所有转录内容，字典提供纠正规则以提升准确性，片段功能则便于存储和重复使用常用文本。",
-    "title": "TypeWhisper 1.9.0",
+    "title": "TypeWhisper 1.9.1",
     "summary_en": "TypeWhisper is a native speech-to-text tool designed specifically for macOS, focusing on privacy and system-level integration. Users can dictate in any application simply by pressing a global hotkey; the text appears in real-time and is quickly inserted after speaking, with configurable behavior settings. TypeWhisper 1. The stable version 0 provides file transcription functionality, allowing users to drag and drop audio or video files for batch processing and export timestamped SRT or WebVTT subtitle files. It includes various built-in prompts for automated text transcription and supports deeper workflow integration via native API, CLI, and plugins. TypeWhisper emphasizes fully local operation, no telemetry, no subscriptions, no forced cloud dependencies, and voice data is always retained on user devices. The software supports app-aware profiles that automatically switch language, engine, and behavior settings depending on the app or website. History allows all transcriptions to be searched, dictionaries provide correction rules for improved accuracy, and snippets make it easy to store and reuse commonly used text.",
     "tagline_en": "macOS open-source Whisper speech-to-text tool",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/macshot-screenshot-tool-mac.html": {
     "pubDate": "Mon, 02 Nov 2026 09:22:31 +0000",
@@ -2172,12 +2173,12 @@
     "rev": 1
   },
   "https://macked.app/comfortfiles-mac-crack.html": {
-    "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "ComfortFiles 是一款适用于 macOS 13 Ventura 及更新版本的原生文件管理器，将 Windows 资源管理器的操作习惯与 Mac 系统体验结合，适合从 Windows 转向 Mac、希望沿用熟悉文件管理方式的用户。软件提供可展开的文件夹树、支持输入路径的面包屑地址栏、多标签页和可排序的详细列表，并让文件夹在不同排序方式下始终置顶。用户可通过 Command X 与 Command V 剪切粘贴文件，使用回车打开项目、F2 重命名，也能将文件拖到侧边栏目录或其他标签页完成整理，误操作后可撤销或重做。它支持直接浏览 ZIP、RAR 和 7z 压缩包、预览内部内容，以及无需完整解压即可编辑 ZIP。内置存储分析可逐层查看空间占用，解释大型项目及系统数据，并提示是否适合移除；",
-    "title": "ComfortFiles 1.25.0",
+    "title": "ComfortFiles 1.25.1",
     "summary_en": "ComfortFiles is a native file manager for macOS 13 Ventura and later that combines the operating habits of Windows Explorer with the Mac system experience for users who are switching from Windows to Mac and want to stay familiar with file management. The software provides an expandable folder tree, a breadcrumb address bar that supports input paths, a multi-tabbed and sortable detailed list, and keeps folders on top of different sorting methods. The user can cut and paste the file through Command X and Command V, use enter to open the project, F2 to rename, or drag the file to the sidebar directory or other tabs to finish organizing, and undo or redo it after an error. It supports direct browsing of zip, RAR, and 7z compressed packages, preview of internal content, and editing of zip without requiring full unzip. Built-in storage analytics can look at the space occupied layer by layer, explain large projects and system data, and indicate whether it is suitable for removal;",
     "tagline_en": "Windows-style file manager",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/ganella-mac-crack.html": {
     "pubDate": "Fri, 11 Dec 2026 04:30:05 +0000",
@@ -2622,12 +2623,12 @@
     "tagline_en": "Professional video editing software"
   },
   "https://macked.app/frset-clipboard-tools-mac-crack.html": {
-    "pubDate": "Mon, 14 Dec 2026 09:32:56 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Frset – Clipboard & Tools 是一款面向 macOS 的本地优先剪贴板管理器与效率工具箱，将剪贴板历史、截图、快速搜索、Markdown 笔记、日历事件、开发者工具、AI 提示与系统监控整合到同一个轻量工作区。它可以按文本、图片、链接、文件、代码等类型整理复制内容，支持 Markdown 预览、代码高亮、行号显示、多标签管理与浮动面板，方便反复调用常用素材。应用还提供圆角截图、置顶标注、取色、二维码生成、JSON 格式化、时间戳转换、变量命名、Base64 与 URL 编解码、图片压缩等高频功能，许多结果可直接回写剪贴板，减少在多个小工具之间切换。Frset 注重本地处理与隐私体验，界面动效流畅，菜单栏可查看 CPU、内存、SSD、网速和日程信息，适合开发者、内容创作者和重度 Mac 用户提升日常操作效率。",
-    "title": "Frset 1.3.19",
+    "title": "Frset 1.5.1",
     "summary_en": "Frset – Clipboard & Tools is a local priority clipboard manager and productivity toolkit for macOS that combines clipboard history, screenshots, quick searches, Markdown notes, calendar events, developer tools, AI tips, and system monitoring into one lightweight workspace. It can organize and copy content by text, image, link, file, code and other types, supports Markdown preview, code highlighting, line number display, multi-label management and floating panel, and is convenient for repeated calls to commonly used materials. The application also provides rounded corner screenshots, sticky annotations, color pickup, QR code generation, JSON formatting, timestamp conversion, variable naming, Base64 and URL codecs, image compression, and other high-frequency functions. Many results can be written directly back to the clipboard, reducing switching between multiple gadgets. Frset pays attention to local processing and privacy experience, the interface is smooth, and the menu bar can view CPU, memory, SSD, network speed and schedule information, which is suitable for developers, content creators and heavy Mac users to improve daily operation efficiency.",
     "tagline_en": "Mac Everyday Tools One-Stop Integration",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/xcal-calendar-reminders-crack.html": {
     "pubDate": "Sun, 29 Nov 2026 13:38:11 +0000",
@@ -3334,11 +3335,11 @@
     "tagline_en": "macOS Trackpad Edge Gestures"
   },
   "https://macked.app/peekaboo-mac-crack.html": {
-    "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Peekaboo 是一款面向 macOS 的文件管理与磁盘空间整理工具，可与 Finder 配合使用，保留标签页、分栏视图、路径栏和文件标签等常用操作，并按图片、视频、文档、应用等类型集中展示文件。软件支持自然语言搜索，可将文件类型、日期、大小、来源和文件夹条件转换为可编辑筛选项，还能识别截图、照片及 PDF 中的文字，按下载来源归类文件。Space Map 以交互式空间地图呈现磁盘占用，结合重复文件、相似照片、旧下载和闲置应用检测，帮助定位可释放空间；常规清理移入废纸篓，并通过活动记录按次撤销。内置批量重命名、文件夹自动整理、云盘目录整合和 105 项文件及系统工具，覆盖 PDF 处理、影音转换、转写翻译等任务。Mac Health 提供处理器、内存、磁盘、网络及电池状态与一周历史。",
-    "title": "Peekaboo 0.1.44",
+    "title": "Peekaboo 0.1.46",
     "tagline_en": "Mac Natural Language File Search",
-    "rev": 9,
+    "rev": 10,
     "summary_en": "Peekaboo is a file management and disk space organization tool for macOS. It works with Finder, retaining common features such as tabs, column views, path bars, and file tags, and groups files by type, including images, videos, documents, and applications. The software supports natural language search and can convert file type, date, size, source, and folder criteria into editable filter options. It can also recognize text in screenshots, photos, and PDFs and categorize files by download source. Space Map presents disk usage in an interactive space map, combining the detection of duplicate files, similar photos, old downloads, and unused apps to help identify space that can be freed up. Regular cleanup moves items to the Trash and allows undoing actions one by one through the activity log. Built-in batch renaming, automatic folder organization, cloud storage directory integration, and 105 file and system tools, covering tasks such as PDF processing, audio and video conversion, transcription, and translation. Mac Health provides the status of the processor, memory, disk, network, and battery, along with a week's history."
   },
   "https://macked.app/teclo-mac-crack.html": {
@@ -4213,12 +4214,12 @@
     "summary_en": "ArtCraft Craft Apps is an open-source suite of applications from the ArtCraft team, consisting of 17 standalone tools written from scratch in Rust. The suite covers image editing, vector illustration, video editing, RAW photo processing, PDF management, motion graphics and visual effects, 2D animation, desktop publishing, interface prototyping, 3D texture painting, procedural materials, and audio production. It also provides tools for word processing, slideshow presentations, CAD drafting, spreadsheets, and software exploration. Each application offers native installation packages for macOS, Windows, and Linux, without relying on Electron or embedded web views, and maintains layouts, tools, and keyboard shortcuts familiar to professional users. Desktop applications handle local files directly, eliminating the need to upload projects to the cloud. They can be installed and updated centrally via the ArtCraft Launcher, or downloaded individually as needed. With the exception of FilmCraft, the remaining 16 applications are available in WebAssembly-based browser versions. The kit supports automation via the command line, JSON control channel, or MCP server."
   },
   "https://macked.app/ohmyshot-mac.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "OhMyShot 是一款面向 Apple 芯片 Mac 的原生开源屏幕捕捉工具，适用于 macOS 26 及以上版本。它常驻菜单栏，空闲时不轮询，也不保持屏幕捕捉会话。截图支持跨屏选区、窗口、全屏、定时和滚动长截图，框选时可冻结画面，方便截取短暂出现的内容。截图后可从快捷卡片复制、保存、拖出或贴在屏幕上，也能添加箭头、序号和高亮，或将敏感信息模糊和像素化。内置端侧文字识别可复制并原位翻译图片中的文字，还能按截图内容检索历史记录；可选模型包能进一步处理中文、公式、表格和图表。录屏可导出 MP4 或 GIF，支持系统声音、麦克风和摄像头，录制后可在 Studio 中编辑并加入跟随光标的自动缩放。软件还提供置顶贴图、屏幕取色、边缘吸附像素尺，以及快捷指令和 Raycast 集成。 OhMyShot 将截图、录屏、标注和端侧文字识别集中在 macOS 菜单栏中。",
-    "title": "OhMyShot 0.13.3",
+    "title": "OhMyShot 0.14.1",
     "summary_en": "OhMyShot is a native, open-source screen capture tool for Macs with Apple silicon, compatible with macOS 26 and later versions. It resides in the menu bar, does not poll when idle, and does not maintain a screen capture session. Screen capture supports cross-screen selection, windows, full screen, timed, and scrolling long screenshots. The screen can be frozen during selection, making it easy to capture content that appears briefly. After taking a screenshot, you can copy, save, drag out, or paste it onto the screen from the quick access card. You can also add arrows, numbers, and highlights, or blur and pixelate sensitive information. The built-in on-device text recognition feature can copy and translate text in images in situ, and can also search the history based on the content of screenshots. Optional model packages can further process Chinese, formulas, tables, and charts. Screen recordings can be exported as MP4 or GIF files, with support for system audio, microphone, and camera. After recording, they can be edited in Studio and enhanced with automatic zooming that follows the cursor. The software also offers pinned overlays, screen color picking, an edge-snapping pixel ruler, as well as shortcuts and Raycast integration. OhMyShot brings together screenshots, screen recordings, annotations, and on-device text recognition in the macOS menu bar.",
     "tagline_en": "Open-source screenshot and screen recording tool for Mac",
-    "rev": 4
+    "rev": 5
   },
   "https://macked.app/maclc-player-mac.html": {
     "pubDate": "Fri, 04 Dec 2026 13:53:29 +0000",
@@ -4309,12 +4310,12 @@
     "tagline_en": "macOS Audio Preview Tool"
   },
   "https://macked.app/photoengineer-mac-crack.html": {
-    "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "PhotoEngineer 是一款面向 Apple 芯片 Mac 的照片导入、RAW 浏览与快速选片工具，适合婚礼摄影、多日活动及多摄影师协作中的素材整理。软件可快速打开存储卡或文件夹，支持星级评分、标签、颜色标记与连拍自动堆叠，帮助摄影师集中查看候选照片。导入时可先将照片复制到 Mac，随即开始选片，同时在后台建立第二份副本；每份副本都会从目标磁盘重新读取，并与存储卡逐字节比对，只有两处副本全部通过验证后，才会提示存储卡可安全格式化，并可按设置弹出。项目可预设活动名称、日期、存储及备份位置，再按拍摄日期和相机归属自动整理素材，评分与标签也会同步至备份盘。软件支持 macOS 可读取的 RAW、DNG、多种常见图片及视频格式，评分和说明写入边车文件，不改动 RAW 原片。",
-    "title": "PhotoEngineer 1.6.16",
+    "title": "PhotoEngineer 1.6.17",
     "summary_en": "PhotoEngineer is a photo import, RAW viewing, and quick selection tool for Macs with Apple chips. It is ideal for organizing content from wedding photography, multi-day events, and collaborations involving multiple photographers. The software can quickly open memory cards or folders and supports star ratings, tags, color labels, and automatic stacking of burst shots, helping photographers focus on viewing candidate photos. When importing, you can first copy the photos to your Mac, then start selecting photos while a second copy is created in the background. Each copy will be re-read from the target disk and compared byte-by-byte with the memory card. Only after both copies have passed verification will you be prompted that the memory card can be safely formatted and ejected according to the settings. Projects can be pre-configured with event names, dates, storage, and backup locations. Media files are then automatically organized by shooting date and camera ownership, and ratings and tags are also synchronized to the backup drive. The software supports RAW, DNG, and various common image and video formats readable by macOS. Ratings and descriptions are written to sidecar files without altering the original RAW files.",
     "tagline_en": "RAW browsing, photo selection, and management",
-    "rev": 9
+    "rev": 10
   },
   "https://macked.app/wormhole-mac-crack.html": {
     "pubDate": "Tue, 24 Nov 2026 12:02:31 +0000",
@@ -4702,12 +4703,12 @@
     "tagline_en": "Keyboard Quick Tap Interface"
   },
   "https://macked.app/nanoclip-mac-crack.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "NanoClip 是一款面向 macOS 的剪贴板管理工具，围绕“复制即保存”的工作方式，把历史记录、智能片段、搜索、同步和编辑整合到菜单栏中，适合频繁复制文本、链接、代码、图片和文件的用户。它能够完整保留剪贴内容，支持快速回溯、即时检索和按键粘贴，还能将常用片段设置为关键词自动展开，在输入任意应用时直接补全成整段文本。应用提供 iCloud 同步，让多台 Mac 之间的剪贴板历史与片段保持一致，并且不需要额外账号或复杂配置。NanoClip 还包含富链接预览、内联编辑、置顶、顺序粘贴、统计分析、主题与字体自定义，以及对敏感内容的隐藏处理，整体强调轻量、快速、键盘优先和隐私友好。 NanoClip 是一款为 macOS 打造的剪贴板管理器，把历史记录、智能片段、云同步和键盘操作整合在一起，适合需要高频复制粘贴、整理资料和自动填充内容的用户。",
-    "title": "NanoClip 1.15.1",
+    "title": "NanoClip 1.16.0",
     "summary_en": "NanoClip is a clipboard management tool for macOS that integrates history, smart snippets, search, sync, and editing into the menu bar, based on the \"copy to save\" workflow. It is suitable for users who frequently copy text, links, code, images, and files. It can fully retain clipboard content, supports quick recall, instant retrieval, and pasting with a key press. It can also set frequently used snippets to expand automatically with keywords, directly completing entire blocks of text when typing in any application. The app offers iCloud syncing, keeping clipboard history and snippets consistent across multiple Macs, without the need for additional accounts or complex configurations. NanoClip also includes rich link previews, inline editing, pinning, sequential pasting, statistical analysis, theme and font customization, and hiding of sensitive content. Overall, it emphasizes being lightweight, fast, keyboard-first, and privacy-friendly. NanoClip is a clipboard manager designed for macOS that integrates history, smart snippets, cloud syncing, and keyboard shortcuts. It is ideal for users who frequently copy and paste, organize information, and auto-fill content.",
     "tagline_en": "macOS Clipboard History Management",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/teleprompter-mac-crack.html": {
     "pubDate": "Sun, 13 Dec 2026 11:35:32 +0000",
@@ -5738,12 +5739,12 @@
     "tagline_en": "Organize iPhone Home Screen on Mac"
   },
   "https://macked.app/oil-studio-mac-crack.html": {
-    "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Oil Studio 是一款面向 macOS Apple 芯片设备的原生屏幕录制与视频编辑软件，也提供 Windows 11 测试版。它将录制、剪辑、字幕和导出整合在同一桌面应用中，可捕捉屏幕、窗口或指定区域，并录入摄像头、麦克风与系统音频；录制时自动追踪点击位置、平滑光标并生成缩放镜头，编辑时间线可调整缩放节奏、画面布局、速度与片段。软件使用本地 Whisper 转录语音，支持按文字选择句子并在词语边界剪切视频和字幕、一键清理停顿与口头填充词，字幕可烧录进视频或导出为 SRT。Claude Code 与 Codex 可通过本地 CLI 和开放技能读取项目、提出剪辑方案、校对字幕及添加章节，编辑内容默认等待用户审核。录制、编辑和转录等核心流程在设备本地运行，另有语音增强、背景音乐、皮肤平滑、头像、提词器、隐私遮挡和按键显示等工具；",
-    "title": "Oil Studio 0.3.92",
+    "title": "Oil Studio 0.3.93",
     "summary_en": "Oil Studio is a native screen recording and video editing software for macOS Apple silicon devices, with a Windows 11 beta version also available. It integrates recording, editing, subtitling, and exporting into a single desktop application. It can capture the screen, a window, or a specified area, and record from the camera, microphone, and system audio. Automatically tracks click positions, smooths the cursor, and generates zoom shots during recording. The editing timeline allows for adjustments to the zoom pace, screen layout, speed, and segments. The software uses local Whisper to transcribe speech, supports selecting sentences by text and cutting videos and subtitles at word boundaries, and one-click cleanup of pauses and filler words. Subtitles can be burned into the video or exported as an SRT file. Claude Code and Codex can read projects, propose editing plans, proofread subtitles, and add chapters through the local CLI and open skills. By default, edited content awaits user review. Core processes such as recording, editing, and transcription run locally on the device. Additional tools include voice enhancement, background music, skin smoothing, avatars, teleprompters, privacy blurring, and key display.",
     "tagline_en": "AI Screen Recording Software",
-    "rev": 6
+    "rev": 7
   },
   "https://macked.app/consonant-mac-crack.html": {
     "pubDate": "Thu, 10 Dec 2026 09:32:35 +0000",
@@ -6093,12 +6094,12 @@
     "rev": 2
   },
   "https://macked.app/compositor-mac.html": {
-    "pubDate": "Fri, 25 Dec 2026 09:51:27 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Compositor 是一款面向 Apple 芯片 Mac 的开源图像编辑器，采用熟悉的 Photoshop 式操作布局和可自定义快捷键，适合照片后期、图像合成与像素级修饰。它支持图层分组、混合模式、剪贴蒙版、调整图层和可随时修改的图层效果；移动、缩放、旋转或翻转图层时会保留原始分辨率。你可以用魔棒、对象选择和主体选择建立选区，用内容识别填充扩展画面，并通过污点修复、仿制图章和支持压感的笔刷处理细节。Camera Raw 滤镜将光线、色彩、曲线和镜头校正集中在画布旁，渐变、形状和文字在创建后仍可编辑。软件可导入 8 位 RGB 的 PSD 和 PSB 文件，尽可能保留图层结构，并在转换前显示报告；还能处理相机 RAW、多页 PDF 和动画 GIF，导出时可实时预览。项目采用由 PNG 图层和清单组成的 .comp 格式，也可通过 MCP 接入兼容的 AI 工具。",
-    "title": "Compositor 2.2.1",
+    "title": "Compositor 2.3.1",
     "summary_en": "Compositor is an open-source image editor for Macs with Apple chips. It features a familiar Photoshop-style interface and customizable shortcuts, making it ideal for photo post-processing, image compositing, and pixel-level retouching. It supports layer grouping, blend modes, clipping masks, adjustment layers, and layer effects that can be modified at any time. The original resolution is preserved when layers are moved, scaled, rotated, or flipped. You can create selections using the Magic Wand, Object Selection, and Subject Selection tools, expand the image with Content-Aware Fill, and refine details with the Spot Healing Brush, Clone Stamp, and pressure-sensitive brushes. The Camera Raw filter brings together lighting, color, curves, and lens correction alongside the canvas, and gradients, shapes, and text can still be edited after they are created. The software can import 8-bit RGB PSD and PSB files, preserving the layer structure as much as possible and displaying a report before conversion. It can also handle camera RAW files, multi-page PDFs, and animated GIFs, with real-time previews available during export. Projects use the .comp format, which consists of PNG layers and a manifest, and can also access compatible AI tools via MCP.",
     "tagline_en": "Open-source alternative image editing software to Photoshop",
-    "rev": 4
+    "rev": 5
   },
   "https://macked.app/digup-mac.html": {
     "pubDate": "Tue, 15 Dec 2026 14:11:26 +0000",
@@ -6481,12 +6482,12 @@
     "tagline_en": "macOS Menu Bar Network Monitor"
   },
   "https://macked.app/arcfolio-planner-mac-crack.html": {
-    "pubDate": "Thu, 24 Dec 2026 11:12:17 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Arcfolio Planner 是一款面向个人工作与生活目标的任务、项目和时间规划工具，可在 Mac、iPhone、iPad 与 Apple Watch 间协同使用。Today 视图集中呈现白天任务、晚间待办、日历事件、已安排时数和最长连续空闲时段，帮助合理安排每日计划；项目可按领域整理、拆分阶段与里程碑，并通过列表、看板和时间线查看进展，也能导出整洁的 PDF 项目计划。软件支持 Apple 提醒事项、Google Tasks 与 Google Calendar 集成，并可从快捷指令、组件、分享菜单或手表快速捕捉想法；任务支持清单、Markdown 笔记、截止日期、时间块、重复规则、依赖关系及文件和照片附件。番茄钟和自定义专注计时器可从任务直接启动。",
-    "title": "Arcfolio 1.1.2",
+    "title": "Arcfolio 1.2",
     "summary_en": "Arcfolio Planner is a task, project, and time planning tool for personal work and life goals that can be used seamlessly across Mac, iPhone, iPad, and Apple Watch. The Today view centrally displays daytime tasks, evening to-dos, calendar events, scheduled hours, and the longest continuous free periods to help you plan your day efficiently. Projects can be organized by area, broken down into phases and milestones, and progress can be viewed through lists, boards, and timelines. You can also export polished PDF project plans. The software supports integration with Apple Reminders, Google Tasks, and Google Calendar, and allows you to quickly capture ideas from Shortcuts, widgets, the Share menu, or your watch. Tasks support checklists, Markdown notes, due dates, time blocks, recurrence rules, dependencies, and file and photo attachments. The Pomodoro Timer and custom Focus Timer can be started directly from the task.",
     "tagline_en": "Project Planning Software for Mac",
-    "rev": 2
+    "rev": 3
   },
   "https://macked.app/fauxpause-freeze-your-camera-mac-crack.html": {
     "pubDate": "Thu, 24 Dec 2026 11:12:17 +0000",
@@ -6647,12 +6648,12 @@
     "rev": 2
   },
   "https://macked.app/voxcarrel-mac-crack.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "VoxCarrel 是一款面向 macOS 的本地数字藏书管理工具，可将有声书、电子书、漫画和散落在不同文件夹里的资料集中到同一书库。你可以复制导入文件，也可以保留原有目录就地建档；迁移 calibre 书库时可保留系列、封面、标签、评分和自定义列，不改动原书库。软件将同一本书的音频、电子书和配套 PDF 归在同一条目下，并区分不同语言或朗读者的版本。系列视图按阅读顺序标出缺卷，待整理清单集中呈现需要检查的条目，书名、封面等元数据可批量编辑并写回文件。Audible 和 Kindle 的已购书目可与本地藏书并列展示，但软件不会下载这些书，也不负责阅读或播放。核心书库开源，无需账号即可离线使用；Pro 支持与 Obsidian 双向同步、按语义搜索有声书转录文本，以及向兼容的阅读器和播放器提供书库访问。软件支持运行 macOS 15 或更新版本的 Apple 芯片和 Intel Mac。",
-    "title": "VoxCarrel 1.2.2",
+    "title": "VoxCarrel 1.3.0",
     "summary_en": "VoxCarrel is a local digital library management tool for macOS that consolidates audiobooks, e-books, comics, and materials scattered across different folders into a single library. You can copy and import files, or keep the original directory and create the library in place. When migrating a calibre library, you can retain series, covers, tags, ratings, and custom columns without changing the original library. The software groups the audio, e-book, and accompanying PDF of the same book under the same entry and distinguishes between versions in different languages or by different narrators. The series view indicates missing volumes in reading order, and the list of items to be organized centrally presents the items that need to be checked. Metadata such as book titles and covers can be edited in bulk and written back to the files. Books purchased on Audible and Kindle can be displayed alongside your local collection, but the software does not download these books, nor is it responsible for reading or playing them. The core library is open-source and can be used offline without an account. Pro supports two-way syncing with Obsidian, semantic search of audiobook transcripts, and library access for compatible readers and players. The software supports Apple silicon and Intel Macs running macOS 15 or later.",
     "tagline_en": "macOS eBook Management Software",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/dormer-mac-crack.html": {
     "pubDate": "Wed, 23 Dec 2026 10:04:34 +0000",
@@ -6850,12 +6851,12 @@
     "tagline_en": "Hide Mac Menu Bar Icon"
   },
   "https://macked.app/shiyin-mac.html": {
-    "pubDate": "Mon, 28 Dec 2026 16:44:55 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "Shiyin 拾音是一款面向 macOS 的开源会议记录软件，将会议录音、实时转写、本地语音识别、说话人区分与智能纪要整理整合在同一界面中。它支持录制麦克风和电脑音频，适用于线下讨论以及 Zoom、Google Meet、Teams 等在线会议，也能导入已有音视频、字幕和文字记录。录音结束后，软件在 Mac 上完成最终转写和说话人识别，并可调用 Claude、Codex、多种模型 API 或本地 Ollama、LM Studio，整理摘要、决策、待办事项与待确认问题。纪要条目附带可点击的时间戳，方便回听原始发言，还能通过自然语言检索单场或多场会议。软件提供声纹记忆、专业词汇表、转写纠错、录音书签、文件夹归档和多格式导出，并支持通过 MCP 向授权的 AI 工具开放会议内容。录音、转写和声纹默认在本地处理，使用云端总结时会向所选服务发送相关文本。",
-    "title": "Shiyin 6.5.0",
+    "title": "Shiyin 6.6.3",
     "summary_en": "Shiyin is an open-source meeting recording software for macOS that integrates meeting recording, real-time transcription, local speech recognition, speaker differentiation, and intelligent summary organization into a single interface. It supports recording microphone and computer audio, is suitable for in-person discussions as well as online meetings such as Zoom, Google Meet, and Teams, and can also import existing audio and video, subtitles, and transcripts. After the recording is finished, the software completes the final transcription and speaker identification on the Mac, and can call Claude, Codex, various model APIs, or local Ollama and LM Studio to organize summaries, decisions, to-do items, and questions to be confirmed. Minutes entries include clickable timestamps for easy playback of original statements, and single or multiple meetings can be searched using natural language. The software offers voiceprint memory, specialized glossaries, transcription error correction, recording bookmarks, folder archiving, and multi-format export. It also supports making meeting content available to authorized AI tools via MCP. By default, recordings, transcriptions, and voiceprints are processed locally. When using cloud-based summarization, the relevant text is sent to the selected service.",
     "tagline_en": "macOS Local Meeting Transcription",
-    "rev": 1
+    "rev": 2
   },
   "https://macked.app/openshelf-mac.html": {
     "pubDate": "Fri, 25 Dec 2026 09:51:27 +0000",
@@ -6914,11 +6915,12 @@
     "rev": 1
   },
   "https://macked.app/launchnow-tahoe-launchpad.html": {
-    "pubDate": "Sun, 27 Dec 2026 10:49:13 +0000",
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
     "summary": "LaunchNow是一款专为MacOS Tahoe设计的替代启动器应用程序，支持Tahoe风格和经典风格的界面。用户可以创建文件夹，重新排列图标，搜索应用程序，并通过键盘导航来方便使用。该应用是开源的，使用简单，只需下载应用并可选地将其添加到登录项中。用户可以通过拖动应用程序来自定义排序或创建文件夹，通过按键盘上的“向下箭头”或“回车”键启用完整的键盘导航，并通过滚动实现翻页。 LaunchNow是一款替代MacOS Tahoe的Launchpad应用程序，提供了多种实用功能，方便用户管理和查找应用。 支持Tahoe风格和经典风格 : LaunchNow兼容新旧界面风格，用户可以根据个人喜好自由切换。 创建文件夹 : 用户可以轻松创建文件夹，以便更好地组织和分类应用。 重新排列图标 : 应用图标可以根据需要自由拖放，用户能够自定义应用的显示顺序。",
-    "title": "LaunchNow 2.0.0-fix",
+    "title": "LaunchNow 2.0.1",
     "summary_en": "LaunchNow is an alternative launcher application designed specifically for macOS Tahoe, supporting both Tahoe-style and classic-style interfaces. Users can create folders, rearrange icons, search for applications, and navigate using the keyboard for ease of use. The app is open-source and easy to use. Simply download the app and optionally add it to your login items. Users can customize the order or create folders by dragging applications, enable full keyboard navigation by pressing the \"Down Arrow\" or \"Enter\" key on the keyboard, and scroll to turn pages. LaunchNow is a Launchpad application that replaces MacOS Tahoe and offers a variety of useful features to make it easy for users to manage and find applications. Support for Tahoe and Classic styles: LaunchNow is compatible with both the new and old interface styles, allowing users to switch freely according to their personal preferences. Create Folders: Users can easily create folders to better organize and categorize apps. Rearrange icons: App icons can be freely dragged and dropped as needed, allowing users to customize the display order of apps.",
-    "tagline_en": "Tahoe-style Launchpad"
+    "tagline_en": "Tahoe-style Launchpad",
+    "rev": 1
   },
   "https://macked.app/iconchanger-mac.html": {
     "pubDate": "Tue, 29 Dec 2026 16:04:37 +0000",
@@ -6996,5 +6998,89 @@
     "title": "Dockspace 1.1",
     "summary_en": "Dockspace is a native Dock enhancement tool for macOS that upgrades the traditional Dock into a desktop portal that integrates app launching, real-time information display, and quick actions. It supports music player components, allowing you to control the playback, pause, and track skipping of Spotify, Apple Music, and browser audio. The app collection feature enables you to group multiple apps into a single Dock location for quick launch via a pop-up panel. The timer and stopwatch make it easy to time focused work, cooking, or exercise. The Events widget can sync with Google Calendar or Reminders, while the Weather widget provides real-time weather and forecasts for the coming days. The software is natively developed in Swift and does not rely on Electron or web wrappers. It launches quickly, runs smoothly, uses less than 2% of CPU resources, and maintains a smooth experience through hardware acceleration. Dockspace requires no login, has no ads, and collects no data. It supports theme selection and extensive customization, and you can also add smart widgets such as weather, music, and system status. It is suitable for Mac users who want to improve desktop efficiency, maintain an attractive interface, and value privacy.",
     "tagline_en": "Mac Dock Beautification and Enhancement Software"
+  },
+  "https://macked.app/facet-launcher-mac-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "Facet 是一款面向 Apple 芯片 Mac 的应用启动器，支持 macOS 14 及更新版本。它以独立的全屏应用网格替代 Launchpad，而不是恢复苹果原有的功能。你可以用键盘搜索并启动应用，拖动图标调整顺序，多选应用批量建文件夹，并通过快速访问查看收藏和最近打开的应用。若当前 macOS 账户仍保留可读取的 Launchpad 数据库，Facet 可以导入原有的应用顺序和文件夹结构，但分页可能变化。布局支持以 JSON 文件备份和恢复，也支持一步撤销。Pro 版可为办公、设计、开发和休闲分别建立应用集合，并为每个模式设置外观和快捷键。切换模式只改变启动器显示的内容；主动运行启动集才会依次打开所选应用和项目资源。启动集最多可包含 12 个应用，还能保存其中最多 3 个应用的窗口位置、大小和所在显示器，方便在多屏环境中恢复常用工作布局。",
+    "title": "Facet Launcher 1.3.2",
+    "summary_en": "Facet is an app launcher for Macs with Apple silicon, supporting macOS 14 and later versions. It replaces Launchpad with a separate full-screen app grid, rather than restoring Apple's original functionality. You can use the keyboard to search for and launch apps, drag icons to rearrange them, select multiple apps to create folders in bulk, and use Quick Access to view your favorites and recently opened apps. If the current macOS account still retains a readable Launchpad database, Facet can import the original application order and folder structure, but the pagination may change. The layout supports backup and restoration as a JSON file, as well as one-step undo. The Pro version allows you to create separate app collections for work, design, development, and leisure, and to set the appearance and keyboard shortcuts for each mode. Switching modes only changes what the launcher displays; Only when the startup set is actively run will the selected applications and project resources be opened in sequence. A launch set can contain up to 12 applications and can also save the window positions, sizes, and displays of up to 3 of these applications, making it easy to restore common work layouts in multi-monitor environments.",
+    "tagline_en": "macOS26 Application Launcher Launchpad Alternative"
+  },
+  "https://macked.app/snapstate-mac-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "SnapState 是一款适用于 macOS 15.7 及更高版本的菜单栏工作区管理工具，可将应用、窗口的位置与大小、显示器配置、桌面空间和受支持浏览器中各窗口的标签页保存为命名工作区。切换项目或重启登录后，可以从菜单栏或用快捷键手动恢复；软件会重新启动未运行的应用，并按照记录摆放窗口、补开缺失的标签页，已经打开的标签页不会被重复打开。你也可以设置在 Mac 从睡眠中唤醒、外接显示器接入或断开、当前显示器组合符合已保存配置时自动恢复，并按场景选择完整恢复、仅恢复布局或仅打开应用。无需创建工作区，显示器记忆功能就能为不同屏幕组合记住已打开窗口的位置，适合在办公室和家中来回切换的 MacBook 用户。全屏窗口可恢复为全屏，其他桌面空间中的窗口会在切换到对应空间时归位。工作区数据以文件形式保存在本机，软件采用 Swift 原生开发，支持 Apple 芯片和 Intel Mac。",
+    "title": "SnapState 2.17.6",
+    "summary_en": "SnapState is a menu bar workspace management tool for macOS 15.7 and later that saves applications, window positions and sizes, display configurations, desktop spaces, and tabs in each window of supported browsers as named workspaces. After switching projects or restarting and logging in, you can manually restore them from the menu bar or using keyboard shortcuts. The software will restart applications that are not running, arrange windows according to the record, and open missing tabs. Tabs that are already open will not be opened again. You can also set automatic restoration when your Mac wakes up from sleep, when an external display is connected or disconnected, or when the current display configuration matches a saved configuration. You can also choose to fully restore, restore only the layout, or open only the applications, depending on the scenario. No need to create a workspace. The display's memory function can remember the positions of open windows for different screen combinations, making it ideal for MacBook users who switch between the office and home. Full-screen windows can be restored to full screen, and windows in other desktop spaces will return to their original positions when switching to the corresponding space. Workspace data is stored locally as files. The software is natively developed in Swift and supports both Apple silicon and Intel-based Macs.",
+    "tagline_en": "Mac Menu Bar Workspace Management Tool"
+  },
+  "https://macked.app/roost-mail-mac-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "Roost 是一款面向 Mac 的多账户邮件客户端，支持 Gmail、Outlook、iCloud、Yahoo、AOL、Yandex、Zoho、Fastmail 和标准 IMAP 邮箱。它将不同账户的邮件按时间汇入同一列表，用颜色标明来源，回复时默认选用原收件地址，减少工作邮箱与私人邮箱混用。邮件直接在设备和邮箱服务商之间同步，不经过 Roost 的邮件服务器；登录凭据保存在系统钥匙串，跨账户搜索优先使用本地索引，也能按需到邮箱服务器查找更早的邮件。登录验证码和受支持的登录链接可显示在屏幕顶部，发送、归档或删除后有五秒可撤销，离线待发邮件会留在发件箱。Roost 还集成 iCloud、Google 和 Outlook 日历，支持在邮件内回应邀请。兼容的 Mac 可通过 Apple Intelligence 在本机生成和改写草稿，也可配置自选模型；",
+    "title": "Roost 1.6.18",
+    "summary_en": "Roost is a multi-account email client for Mac that supports Gmail, Outlook, iCloud, Yahoo, AOL, Yandex, Zoho, Fastmail, and standard IMAP mailboxes. It compiles emails from different accounts into a single list, sorted by time, with colors indicating their source. When replying, it defaults to the original recipient's address, reducing the risk of mixing up work and personal email accounts. Emails are synchronized directly between the device and the email service provider, bypassing Roost's email server. Login credentials are stored in the system keychain. Cross-account searches prioritize local indexes, and earlier emails can also be searched on the email server as needed. Login verification codes and supported login links can be displayed at the top of the screen. You have five seconds to undo an action after sending, archiving, or deleting an email. Offline queued emails will remain in the Outbox. Roost also integrates with iCloud, Google, and Outlook calendars and supports responding to invitations within emails. Compatible Macs can use Apple Intelligence to generate and rewrite drafts natively, and can also be configured with custom models;",
+    "tagline_en": "AI-Powered Email Management for Multiple Accounts on Mac"
+  },
+  "https://macked.app/photopop-mac-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "PhotoPop 是一款 macOS 菜单栏照片浏览工具，按下 ⌃⌥⌘I 就能在当前应用上方打开苹果「照片」图库，无需切换应用。你可以在实时缩略图网格中浏览全部照片、个人收藏、最近项目、截屏、视频和各个相簿，也能把 Mac 上的常用文件夹固定到同一侧边栏。选中照片后，按空格键即可快速查看，检查器则可显示项目详情。照片可以作为实际文件拖到邮件、访达或文档中，默认复制，按住 Option 键则可移动；网页图片和本地视频也能直接拖入指定相簿或文件夹。内建设备端识别可按画面内容和照片内文字搜索，也支持为 iCloud 中的照片建立索引。地点名称搜索默认关闭，开启后仅向 Apple 发送坐标以查询地名。软件支持就地旋转照片，官网下载版还可将外部编辑器保存的修改以非破坏性编辑写回图库。界面可在菜单栏弹出面板、独立窗口和迷你模式之间切换。",
+    "title": "PhotoPop 1.23",
+    "summary_en": "PhotoPop is a macOS menu bar photo browsing tool. Press ⌃⌥⌘I to open the Apple \"Photos\" library over the current app without switching apps. You can browse all photos, personal favorites, recent items, screenshots, videos, and individual albums in a real-time thumbnail grid, and you can also pin frequently used folders on your Mac to the same sidebar. After selecting a photo, press the spacebar to quickly view it, and the Inspector will display the item details. Photos can be dragged as actual files into Mail, Finder, or Documents. They are copied by default, and you can move them by holding down the Option key. Web images and local videos can also be dragged directly into specified albums or folders. The built-in device-side recognition allows searching by image content and text within photos, and also supports indexing photos in iCloud. Location name search is disabled by default. When enabled, only coordinates are sent to Apple to query location names. The software supports rotating photos in place. The version downloaded from the official website can also write back the changes saved by external editors to the photo library as non-destructive edits. The interface can switch between the menu bar pop-up panel, the standalone window, and the mini mode.",
+    "tagline_en": "macOS Menu Bar Photo Viewer"
+  },
+  "https://macked.app/3rd-eye-mac-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "3rd Eye 是一款面向 macOS 的本地优先 AI 工具监控软件，运行在菜单栏中，帮助用户持续了解 Claude Code、Codex 及其他 AI 应用和命令行代理的运行状态、订阅额度与连接活动。它可以显示各项 AI 计划的剩余用量、续订日期和消费汇总，追踪当前运行中的代理、进程树、CPU 与内存占用，并提示等待用户操作的会话。软件还会展示代理访问的地址、数据收发量、MCP 服务器、工具调用、权限设置和敏感文件访问情况，在发现新目标或异常上传时发出提醒。通过 Calm、Watchful、Exposed 三档观察级别、分级关注清单和按天记录的历史日志，用户能够快速判断 AI 工具是否处于安全可控状态。3rd Eye 不读取提示词，API 密钥保存在 macOS 钥匙串中，也不内置分析或崩溃报告 SDK，支持可选的完整磁盘访问权限和 iCloud 设置同步。",
+    "title": "3rd Eye 0.10.7",
+    "summary_en": "3rd Eye is a native-first AI tool monitoring software for macOS that runs in the menu bar, helping users stay informed about the operational status, subscription limits, and connection activity of Claude Code, Codex, and other AI applications and command-line agents. It can display the remaining usage, renewal dates, and total consumption for each AI plan, track currently running agents, process trees, CPU and memory usage, and notify users of sessions awaiting their action. The software also displays the addresses accessed by agents, data sent and received, MCP servers, tool calls, permission settings, and sensitive file access, and sends alerts when new targets or abnormal uploads are detected. With three observation levels – Calm, Watchful, and Exposed – a tiered watchlist, and a daily historical log, users can quickly determine whether AI tools are in a safe and controllable state. 3rd Eye does not read prompts, API keys are stored in the macOS Keychain, and it does not include built-in analytics or crash reporting SDKs. It supports optional full disk access and iCloud settings sync.",
+    "tagline_en": "AI Subscription Quota Tracking Management Software"
+  },
+  "https://macked.app/paperrss-mac.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "PaperRss是一款面向macOS的现代纸感RSS阅读器，以阅读优先和克制智能化为核心理念，提供简约舒缓的沉浸式界面、稳定的三栏导航、衬线排版以及列表、时间线和杂志等多种阅读视图。软件支持双页杂志模式、拟真折纸翻页动效、文章大图提取、翻页音效和底部导读滑轨，适合长时间阅读资讯与学术文章。内置可选的AI摘要、双语翻译、标题翻译、划词翻译、解释和提问功能，支持OpenAI兼容接口、DeepSeek、Google Gemini及自定义端点，并可为不同功能分别选择模型。PaperRss还支持LaTeX数学公式渲染、本地文章存储、历史内容自动淘汰、未读与星标永久保留，以及本地账户、FreshRSS和Miniflux多账户接入与双向同步，兼顾阅读体验、数据管理和个性化配置。",
+    "title": "PaperRss 1.5.3",
+    "summary_en": "PaperRss is a modern paper-like RSS reader for macOS. With a core philosophy of prioritizing reading and exercising restraint in intelligence, it offers a minimalist, soothing, and immersive interface, stable three-column navigation, serif typography, and various reading views such as lists, timelines, and magazines. The software supports a double-page magazine mode, realistic page-turning animations with a folding effect, extraction of large images from articles, page-turning sound effects, and a bottom navigation bar, making it suitable for extended reading of news and academic articles. Built-in optional AI summarization, bilingual translation, headline translation, word selection translation, explanation, and question-asking features. Supports OpenAI-compatible APIs, DeepSeek, Google Gemini, and custom endpoints, with the ability to select different models for each feature. PaperRss also supports LaTeX mathematical formula rendering, local article storage, automatic expiration of historical content, permanent retention of unread and starred items, as well as multi-account access and two-way synchronization for local accounts, FreshRSS, and Miniflux, balancing reading experience, data management, and personalized configuration.",
+    "tagline_en": "Immersive RSS Reader"
+  },
+  "https://macked.app/qduo-mac.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "QDuo 是一款面向 macOS 的全局选中文字工具，选中任意应用中的文字后，光标旁会出现可自定义的动作面板，让翻译、润色、解释、搜索、朗读、文本转换和大模型问答都能在当前工作位置完成。它支持 DeepSeek、OpenAI、Anthropic、Gemini、豆包、通义千问、Ollama、Magpie 及自定义模型服务，可将结果显示在弹窗、对比后替换、直接写回原文、插入到文字后方或复制到剪贴板。软件还提供系统翻译、22种本地文本处理、截屏取字、网页预览、快捷指令、Shell脚本、历史记录、终端选择支持和动作分组，适合阅读、写作、编程与日常信息处理。选中文字、历史记录和本机处理内容可留在设备上，API Key 保存在 macOS 钥匙串中，并支持通过配置文件、命令行和 qduo URL 与其他工具联动。",
+    "title": "QDuo 26.12.41",
+    "summary_en": "QDuo is a global text selection tool for macOS. After selecting text in any application, a customizable action panel appears next to the cursor, allowing you to translate, refine, explain, search, read aloud, convert text, and use large language models for Q&A, all within your current workspace. It supports DeepSeek, OpenAI, Anthropic, Gemini, Doubao, Tongyi Qianwen, Ollama, Magpie, and custom model services. It can display results in a pop-up window, replace text after comparison, directly write back to the original text, insert text after the original, or copy to the clipboard. The software also offers system translation, 22 localized text processing options, screenshot text extraction, web page previews, shortcuts, shell scripts, history, terminal selection support, and action grouping, making it suitable for reading, writing, programming, and everyday information processing. Selected text, history, and locally processed content can remain on the device. The API key is stored in the macOS Keychain and supports integration with other tools via configuration files, command lines, and qduo URLs.",
+    "tagline_en": "macOS Text Selection Translation Text Processing Tool"
+  },
+  "https://macked.app/foldgit-mac.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "FoldGit是一款面向macOS的原生轻量Git客户端，将仓库管理、工作树操作、提交审查、代码差异查看和项目文档阅读集中在一个窗口中。它提供Git View与Source View两种核心视图，支持统一差异和并排差异、语法高亮、文件名或内容筛选、忽略空白以及标记已审查文件，方便开发者快速理解提交内容。用户可以通过行级变更、Blame和文件历史追踪代码来源，也能使用快捷搜索、命令面板和文件路径定位功能。Markdown文档支持大纲导航、Mermaid图表缩放、HTTPS图片、徽章、动画及历史版本预览。软件还覆盖仓库分组、分支与标签管理、推送拉取、暂存、冲突处理、提交恢复和工作树维护，并支持SVG图像差异预览、多语言界面、明暗主题以及应用内更新。",
+    "title": "FoldGit 0.7.3",
+    "summary_en": "FoldGit is a lightweight, native Git client for macOS that brings together repository management, working tree operations, commit reviews, code diff viewing, and project documentation reading in a single window. It offers two core views, Git View and Source View, and supports unified and side-by-side diffs, syntax highlighting, filtering by file name or content, ignoring whitespace, and marking reviewed files, making it easy for developers to quickly understand the content of commits. Users can track the source of code through line-level changes, Blame, and file history, and can also use quick search, the command panel, and file path navigation features. Markdown documents support outline navigation, Mermaid chart zooming, HTTPS images, badges, animations, and historical version previews. The software also covers repository grouping, branch and tag management, push and pull, staging, conflict resolution, commit recovery, and working tree maintenance, and supports SVG image diff previews, multilingual interfaces, light and dark themes, and in-app updates.",
+    "tagline_en": "Native Git Client for macOS"
+  },
+  "https://macked.app/neosimulator-mac.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "NeoSimulator是一款运行于macOS的轻量级模拟器管理应用，可用于查看和控制由Xcode提供的iPhone、iPad、Apple Watch、Apple TV以及Apple Vision Pro模拟器。它将多种苹果平台模拟设备集中到统一界面中，方便开发者启动模拟环境、观察设备状态并进行交互操作，适合日常应用开发、界面调试和功能测试使用。应用启动后会将自己设置为Xcode的首选显示主机，让模拟器窗口直接交由NeoSimulator管理；退出应用后该设置仍会保留，用户可以在设置的通用选项中恢复原始配置。软件提供后台服务控制能力，并列出可安全停止的服务，帮助用户处理模拟器相关资源。NeoSimulator采用Swift开发，支持通过DMG安装，项目以MIT许可证开源。",
+    "title": "NeoSimulator 0.10.3",
+    "summary_en": "NeoSimulator is a lightweight simulator management application that runs on macOS and can be used to view and control the iPhone, iPad, Apple Watch, Apple TV, and Apple Vision Pro simulators provided by Xcode. It brings together multiple Apple platform simulators into a single interface, making it easy for developers to launch simulation environments, monitor device statuses, and perform interactive operations. It is suitable for everyday app development, interface debugging, and functional testing. After the application is launched, it sets itself as Xcode's preferred display host, allowing the simulator window to be directly managed by NeoSimulator. This setting remains even after exiting the application, and users can restore the original configuration in the General settings. The software provides background service control capabilities and lists services that can be safely stopped to help users manage emulator-related resources. NeoSimulator is developed using Swift, supports installation via DMG, and the project is open-source under the MIT license.",
+    "tagline_en": "Simulator app for developers"
+  },
+  "https://macked.app/device-hub-pro-mac.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "Device Hub Pro 是一款面向 macOS 的 Android 与 iOS 设备管理和移动开发辅助工具，可将 Android 模拟器、Android 手机、iOS 模拟器和 iPhone 集中显示在同一个设备列表中。用户能够在 Mac 上镜像设备画面，以最高 60 fps 查看操作过程，并通过鼠标、键盘、旋转按钮和硬件按键完成交互，还可以使用分屏视图并排运行两台设备。软件支持调整深色模式、文字大小、网络、电池、定位和语言等设备控制项，实时查看经过筛选的应用日志、崩溃报告与系统状态，执行截图、录屏、应用安装、启动、清除数据和深层链接打开等操作。它能够在后台创建 Pixel 模拟器并下载系统镜像，也支持通过二维码将 Android 手机无线配对。",
+    "title": "Device Hub Pro 1.3.2",
+    "summary_en": "Device Hub Pro is an Android and iOS device management and mobile development support tool for macOS that centralizes Android emulators, Android phones, iOS emulators, and iPhones in a single device list. Users can mirror the device screen on their Mac to view the operation process at up to 60 fps and interact using the mouse, keyboard, rotary knob, and hardware buttons. They can also use split-screen view to run two devices side by side. The software supports adjusting device control settings such as dark mode, text size, network, battery, location, and language. It allows real-time viewing of filtered application logs, crash reports, and system status, and performs operations such as taking screenshots, recording screens, installing applications, launching applications, clearing data, and opening deep links. It can create a Pixel emulator in the background and download system images, and it also supports wireless pairing of Android phones via QR codes.",
+    "tagline_en": "Android and iOS Device Management"
+  },
+  "https://macked.app/iina-plus.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "IINA是一款专为现代macOS设计的媒体播放器，它以优雅的用户界面和支持最新技术（如Force Touch、触控栏和画中画）为特色，完全融入了macOS的后优胜美地设计语言。这款应用程序基于强大的开源媒体播放器mpv，支持几乎所有类型的媒体文件播放，并通过集成youtube-dl及浏览器扩展，实现方便的在线流播放功能。IINA为macOS 10.11及更高版本用户提供了丰富的功能，包括对字幕、播放列表和章节的支持，可定制的用户界面，独立音乐模式，视频缩略图，在线字幕搜索，以及无限播放历史记录等。IINA还提供了视频/音频过滤器的交互式设置，完全可自定义的控制选项（键盘、鼠标、触控板和手势），以及针对高级用户的mpv配置文件和脚本系统。iina还包括命令行工具和浏览器扩展，使其成为macOS上最佳的媒体播放解决方案之一。 提供视频和音乐所需的所有功能：字幕、播放列表、章节等等！",
+    "title": "IINA Plus 0.8.35",
+    "summary_en": "IINA is a media player designed for modern macOS. It features an elegant user interface and supports the latest technologies (such as Force Touch, Touch Bar, and Picture-in-Picture). It is fully integrated with the post-Yosemite design language of macOS. This application is based on the powerful open-source media player mpv. It supports playback of almost all types of media files and provides convenient online streaming functionality through the integration of youtube-dl and browser extensions. IINA is for macOS 10. Version 11 and later offer users a wealth of features, including support for subtitles, playlists, and chapters, a customizable user interface, a separate music mode, video thumbnails, online subtitle search, and an unlimited playback history, among others. IINA also offers interactive settings for video/audio filters, fully customizable control options (keyboard, mouse, trackpad, and gestures), and an mpv configuration file and scripting system for advanced users. IINA also includes command-line tools and browser extensions, making it one of the best media playback solutions on macOS. It offers all the features you need for videos and music: subtitles, playlists, chapters, and more!",
+    "tagline_en": "IINA Bullet Screen Playback Enhancement"
+  },
+  "https://macked.app/saneclip-2-3-31-paste-crack.html": {
+    "pubDate": "Wed, 30 Dec 2026 12:16:22 +0000",
+    "summary": "SaneClip是一款隶属SaneApps家族的极致隐私导向macOS剪贴板历史管理工具，专为macOS 14.0（Sonoma）及以上系统设计，仅需一次性付费5美元即可永久使用，它将所有复制内容完全存储于本地永不上云、无任何网络请求与遥测追踪，独家支持Touch ID生物识别锁定历史记录以保护敏感信息（如密码、密钥），提供闪电般的键盘快捷操作（⌘Shift+V呼出历史、⌘1-9直接粘贴）、重要条目永久置顶、自动按1小时/24小时/7天过期清理（置顶项永不过期）、右键即时转换文本大小写/标题格式/去除空格、粘贴队列批量顺序填充表单、应用来源图标显示、排除特定应用或自动跳过密码管理器内容、智能统计字数字符数、JSON格式完整导出历史（含时间戳/粘贴次数/来源），界面采用原生macOS玻璃毛玻璃效果、流畅动画与深色模式完美融合，相比Paste、Maccy、Pastebot、CopyClip等竞…",
+    "title": "SaneClip 2.3.31",
+    "summary_en": "SaneClip is an ultra-privacy-focused macOS clipboard history management tool from the SaneApps family, designed for macOS 14. Designed for macOS Sonoma and later, it requires only a one-time payment of $5 for permanent use. All copied content is stored entirely locally and never uploaded to the cloud, with no network requests or telemetry tracking. It exclusively supports Touch ID biometric locking of history to protect sensitive information (such as passwords and secret keys), offers lightning-fast keyboard shortcuts (⌘Shift+V to open history, ⌘1-9 to paste directly), and permanently pins important items. Automatic cleanup of expired items after 1 hour/24 hours/7 days (pinned items never expire), instant right-click conversion of text case/title format/removal of spaces, batch sequential filling of forms from the paste queue, display of app source icons, exclusion of specific apps or automatic skipping of password manager content, intelligent counting of words and characters, full export of history in JSON format (including timestamps/paste counts/sources). The interface features a native macOS frosted glass effect. seamlessly integrates fluid animations and dark mode, outperforming competitors like Paste, Maccy, Pastebot, CopyClip, etc.",
+    "tagline_en": "Clipboard History Management Tool"
   }
 }
